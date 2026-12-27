@@ -1,0 +1,3296 @@
+﻿1
+00:00:06,213 --> 00:00:08,380
+We assumed that Jian Yang's app
+was camera-based.
+
+2
+00:00:08,380 --> 00:00:10,547
+No, my app is a SeeFood.
+
+3
+00:00:10,547 --> 00:00:11,589
+Like a food...
+
+4
+00:00:11,881 --> 00:00:13,172
+-That you can see.
+-...that you can see.
+
+5
+00:00:13,172 --> 00:00:16,213
+Oh, "see food."
+S-E-E food.
+
+6
+00:00:17,589 --> 00:00:20,088
+SeeFood has to be great.
+My job depends on it.
+
+7
+00:00:20,297 --> 00:00:22,881
+Uh, you guys,
+Gavin Belson just got fired!
+
+8
+00:00:22,881 --> 00:00:25,839
+"Belson violated Hooli protocol
+in the acquisition
+
+9
+00:00:25,839 --> 00:00:28,881
+of a company that contained
+toxic assets."
+
+10
+00:00:28,881 --> 00:00:29,963
+Oh, that's us!
+
+11
+00:00:31,130 --> 00:00:33,797
+So, you're telling me
+that the perfect application
+
+12
+00:00:33,797 --> 00:00:37,213
+of my algorithm belongs
+to Gavin fucking Belson?
+
+13
+00:00:40,756 --> 00:00:43,047
+-Oh, hey.
+-Did you get into Stanford?
+
+14
+00:00:43,047 --> 00:00:44,797
+They said they liked my story.
+
+15
+00:00:45,213 --> 00:00:46,881
+Why is my name on the board?
+
+16
+00:00:47,088 --> 00:00:49,422
+--Oh, no...
+
+17
+00:01:06,797 --> 00:01:08,547
+I know it's the middle
+of the night.
+
+18
+00:01:08,547 --> 00:01:10,922
+I really just need
+five minutes of your time.
+
+19
+00:01:15,213 --> 00:01:16,213
+Okay.
+
+20
+00:01:18,630 --> 00:01:20,630
+- Holy shit.
+- What happened?
+
+21
+00:01:20,630 --> 00:01:23,005
+I was working
+through some issues.
+
+22
+00:01:23,005 --> 00:01:24,297
+Mind the glass.
+
+23
+00:01:29,130 --> 00:01:31,130
+What the fuck is this?
+
+24
+00:01:31,130 --> 00:01:33,297
+It's a license...
+
+25
+00:01:33,297 --> 00:01:35,630
+for your peer-to-peer
+computer communication patent.
+
+26
+00:01:35,630 --> 00:01:37,797
+It's-- It's very standard stuff.
+
+27
+00:01:37,797 --> 00:01:39,672
+Essentially, in exchange
+for your patent,
+
+28
+00:01:39,672 --> 00:01:42,714
+you would get
+a royalty and equity
+
+29
+00:01:42,714 --> 00:01:44,963
+in the new company
+that I'm starting up.
+
+30
+00:01:44,963 --> 00:01:46,839
+So if you just, uh,
+
+31
+00:01:46,839 --> 00:01:48,297
+sign there
+by the Post-It note,
+
+32
+00:01:48,297 --> 00:01:51,297
+and I will take it and leave,
+and you will never see me again.
+
+33
+00:01:52,714 --> 00:01:53,963
+Are you joking?
+
+34
+00:01:55,130 --> 00:01:57,047
+Uh, well, I guess
+we could hang out.
+
+35
+00:01:57,047 --> 00:01:58,756
+Richard, stop talking.
+
+36
+00:01:58,756 --> 00:02:00,797
+I was just ousted
+from my own company,
+
+37
+00:02:00,797 --> 00:02:02,672
+a company I built
+from the ground up.
+
+38
+00:02:02,672 --> 00:02:04,963
+My legacy is in ashes.
+
+39
+00:02:04,963 --> 00:02:07,339
+Oh. Come on, I wouldn't...
+I wouldn't say that.
+
+40
+00:02:07,339 --> 00:02:09,172
+Well, The Wall Street
+Journal  said that.
+
+41
+00:02:09,172 --> 00:02:12,005
+Oh?
+I lost everything
+because of something you did,
+
+42
+00:02:12,005 --> 00:02:15,047
+and you're here at 3:00 a.m.
+asking me for a favor?
+
+43
+00:02:15,047 --> 00:02:18,172
+Really? You're a mean person,
+Richard. Do you know that?
+
+44
+00:02:18,172 --> 00:02:19,839
+You are a bad guy.
+
+45
+00:02:19,839 --> 00:02:21,672
+No. No, no, no.
+I wouldn't say that.
+
+46
+00:02:21,672 --> 00:02:25,172
+I think, maybe,
+what's happening is that
+you're just not understanding
+
+47
+00:02:25,172 --> 00:02:26,630
+the technology
+I'm trying to build here.
+
+48
+00:02:26,630 --> 00:02:28,630
+Oh, so now I'm stupid, too?
+
+49
+00:02:28,630 --> 00:02:30,756
+I know what
+the technology is, Richard.
+
+50
+00:02:30,756 --> 00:02:31,963
+I have a patent on it.
+
+51
+00:02:31,963 --> 00:02:34,005
+What the fuck is
+a matter with you?
+
+52
+00:02:35,505 --> 00:02:37,172
+So you're not gonna sign it?
+
+53
+00:02:37,172 --> 00:02:38,672
+No, I'm not
+gonna sign this!
+
+54
+00:02:38,672 --> 00:02:41,172
+Jesus! You're a fucking sadist,
+you know that?
+
+55
+00:02:41,172 --> 00:02:42,339
+You're demented!
+
+56
+00:02:42,339 --> 00:02:44,088
+I'm almost tempted
+to let you have a run at it
+
+57
+00:02:44,088 --> 00:02:45,547
+just to watch you waste
+your fucking time.
+
+58
+00:02:45,547 --> 00:02:48,464
+This technology did not work
+when Peter theorized it,
+
+59
+00:02:48,464 --> 00:02:50,047
+and it doesn't work now.
+
+60
+00:02:54,172 --> 00:02:57,547
+It-It, um...
+It actually does work now.
+
+61
+00:02:57,547 --> 00:02:59,172
+It does.
+Oh, really?
+
+62
+00:02:59,172 --> 00:03:00,922
+When did the laws
+of physics change?
+
+63
+00:03:00,922 --> 00:03:04,505
+When I exceeded
+the theoretical limit
+of compression at TechCrunch.
+
+64
+00:03:04,505 --> 00:03:06,088
+You were there.
+I know I was there!
+
+65
+00:03:06,088 --> 00:03:08,756
+Thank you for bringing up
+that very painful memory!
+
+66
+00:03:13,839 --> 00:03:14,797
+Okay.
+
+67
+00:03:14,797 --> 00:03:17,339
+Can I...
+Can I just...
+
+68
+00:03:17,339 --> 00:03:19,130
+What?
+...draw on this?
+
+69
+00:03:19,130 --> 00:03:22,339
+Sure, why not?
+It's shattered,
+just like I am.
+
+70
+00:03:22,339 --> 00:03:25,255
+I read Peter's notes,
+all of them,
+
+71
+00:03:25,255 --> 00:03:30,172
+and he knew
+that a peer-to-peer Internet
+was possible in the future,
+
+72
+00:03:30,172 --> 00:03:32,881
+but he was
+also basing that on,
+
+73
+00:03:32,881 --> 00:03:34,505
+what,
+old desktop computers.
+
+74
+00:03:34,505 --> 00:03:38,547
+He never, ever foresaw
+the ubiquity or power
+
+75
+00:03:38,547 --> 00:03:41,088
+of all of our modern-day
+smartphones.
+
+76
+00:03:41,088 --> 00:03:43,922
+He was also dealing
+with a completely different
+Weissman limit.
+
+77
+00:03:45,047 --> 00:03:47,756
+So... uh, yeah.
+Yeah. Okay.
+
+78
+00:03:47,756 --> 00:03:50,589
+What is that?
+Is that number correct?
+
+79
+00:03:50,589 --> 00:03:52,839
+The delta
+in mean device efficiency?
+
+80
+00:03:52,839 --> 00:03:54,297
+Yeah, it is.
+
+81
+00:03:54,297 --> 00:03:56,714
+See, eventually,
+over time,
+
+82
+00:03:56,714 --> 00:03:59,422
+this will render
+every server
+
+83
+00:03:59,422 --> 00:04:01,797
+that Hooli
+operates obsolete,
+
+84
+00:04:01,797 --> 00:04:03,672
+which would make
+Jack Barker shit himself.
+
+85
+00:04:03,672 --> 00:04:05,339
+Holy shit!
+You know what?
+
+86
+00:04:05,339 --> 00:04:07,130
+Actually, I'm gonna...
+
+87
+00:04:11,047 --> 00:04:12,547
+Welcome
+to the future, Gavin.
+
+88
+00:04:13,881 --> 00:04:15,589
+Whoa!
+Oh, no. Oh, no.
+
+89
+00:04:15,589 --> 00:04:17,464
+Son of a bitch!
+I-- I'm sorry.
+
+90
+00:04:29,297 --> 00:04:32,130
+Wow, Dinesh,
+this front-end design
+looks great.
+
+91
+00:04:32,130 --> 00:04:33,922
+Thank you.
+Nice work.
+
+92
+00:04:33,922 --> 00:04:35,547
+What's in that?
+
+93
+00:04:35,547 --> 00:04:38,172
+That is a burrito
+for the test.
+
+94
+00:04:39,172 --> 00:04:40,714
+Good to know.
+Oh.
+
+95
+00:04:40,714 --> 00:04:42,505
+Let him have it.
+Gilfoyle thought
+
+96
+00:04:42,505 --> 00:04:44,297
+he was too good
+to work on SeeFood,
+
+97
+00:04:44,297 --> 00:04:46,130
+and now he's
+about to lose a fortune.
+
+98
+00:04:46,130 --> 00:04:48,422
+Okay. Ready for test.
+
+99
+00:04:48,422 --> 00:04:50,505
+After you, milady.
+
+100
+00:04:50,505 --> 00:04:53,297
+Oh, this is weird.
+Mia just texted me
+"Good luck with the demo."
+
+101
+00:04:53,297 --> 00:04:54,714
+Did any of you guys
+tell her about this?
+
+102
+00:04:54,714 --> 00:04:57,380
+Your hacker girlfriend
+wouldn't happen to know
+
+103
+00:04:57,380 --> 00:04:59,464
+the model of our router,
+would she?
+
+104
+00:04:59,464 --> 00:05:02,714
+Yeah, actually,
+she... complimented
+your choice.
+
+105
+00:05:03,797 --> 00:05:05,088
+Why didn't
+you say anything?
+
+106
+00:05:05,088 --> 00:05:07,547
+Why would I tell you she said
+something nice about you?
+
+107
+00:05:07,547 --> 00:05:08,756
+Damn it.
+
+108
+00:05:08,756 --> 00:05:10,339
+We have to assume
+she's everywhere.
+
+109
+00:05:13,339 --> 00:05:15,005
+Okay. It's ready.
+
+110
+00:05:16,005 --> 00:05:17,339
+Please, God.
+
+111
+00:05:17,339 --> 00:05:21,505
+What would you say
+if I told you there is
+an app on the ma--
+
+112
+00:05:21,505 --> 00:05:23,505
+We're past that part!
+Just demo it.
+
+113
+00:05:24,589 --> 00:05:27,213
+Okay. Let's start
+with a hot dog.
+
+114
+00:05:36,422 --> 00:05:38,172
+Oh shit.
+
+115
+00:05:38,172 --> 00:05:39,672
+- Yes! Oh!
+- It works.
+
+116
+00:05:39,672 --> 00:05:41,213
+- Motherfuck!
+- Huzzah!
+
+117
+00:05:41,213 --> 00:05:44,505
+Jian-Yang, my beautiful
+little Asiatic friend,
+
+118
+00:05:44,505 --> 00:05:47,213
+I'm going to buy you
+the palapa of your life.
+
+119
+00:05:47,213 --> 00:05:50,547
+We will have 12 posts,
+braided palm leaves.
+
+120
+00:05:50,547 --> 00:05:52,005
+You'll never
+feel exposed again.
+
+121
+00:05:52,005 --> 00:05:53,547
+I'm gonna be rich.
+
+122
+00:05:53,547 --> 00:05:54,797
+Fuck you, Gilfoyle.
+
+123
+00:05:54,797 --> 00:05:55,922
+Do pizza.
+Yes, do pizza.
+
+124
+00:05:55,922 --> 00:05:57,714
+- Yeah.
+- Do pizza.
+
+125
+00:05:57,714 --> 00:05:58,839
+Pizza.
+
+126
+00:06:04,756 --> 00:06:06,380
+"Not hot dog"?
+
+127
+00:06:06,380 --> 00:06:08,922
+Wait. What the fuck?
+Huh?
+
+128
+00:06:08,922 --> 00:06:10,213
+That's-- that's it?
+
+129
+00:06:10,213 --> 00:06:11,714
+It only does hot dogs?
+
+130
+00:06:11,714 --> 00:06:13,505
+No, and "not hot dog."
+
+131
+00:06:13,505 --> 00:06:15,881
+Give me that.
+Give it to me.
+
+132
+00:06:21,005 --> 00:06:23,963
+Jian-Yang.
+Motherfuck.
+
+133
+00:06:23,963 --> 00:06:26,255
+I gave you the ability
+to spin gold,
+
+134
+00:06:26,255 --> 00:06:28,422
+and instead,
+you've spun pubic hair
+
+135
+00:06:28,422 --> 00:06:31,589
+with shit in it,
+and gravel and corn--
+Hold on, hold on.
+
+136
+00:06:31,589 --> 00:06:34,464
+Jian-Yang's
+actually put together
+a pretty good classifier.
+
+137
+00:06:34,464 --> 00:06:36,881
+You know? I mean,
+the core tech is valid.
+
+138
+00:06:36,881 --> 00:06:38,922
+It just...
+It just needs
+to be trained.
+
+139
+00:06:38,922 --> 00:06:41,005
+So, what he did
+for hot dogs,
+
+140
+00:06:41,005 --> 00:06:44,130
+he needs to repeat
+for every food in existence?
+
+141
+00:06:44,130 --> 00:06:46,672
+No, that's very boring work.
+
+142
+00:06:46,672 --> 00:06:50,380
+That's scraping the Internet
+for thousands of food pictures.
+
+143
+00:06:50,380 --> 00:06:51,839
+You can--
+you can hire
+someone else.
+
+144
+00:06:51,839 --> 00:06:53,756
+We can't,
+because we just spent
+
+145
+00:06:53,756 --> 00:06:57,130
+a big fat stack of cash
+on little Dinesh over here.
+
+146
+00:06:57,130 --> 00:06:58,339
+And there are
+other expenses--
+
+147
+00:06:58,339 --> 00:07:01,047
+legal, marketing,
+operating fees,
+
+148
+00:07:01,047 --> 00:07:03,464
+those goddamn
+AWS charges.
+
+149
+00:07:03,464 --> 00:07:05,130
+Fucking Bezos.
+
+150
+00:07:07,130 --> 00:07:08,714
+And so,
+we do not have
+the funds
+
+151
+00:07:08,714 --> 00:07:11,380
+to hire scut workers
+to do your scraping for you.
+
+152
+00:07:11,380 --> 00:07:13,963
+And thus,
+you will scrape
+the Internet.
+
+153
+00:07:13,963 --> 00:07:15,464
+You and you alone.
+
+154
+00:07:15,464 --> 00:07:18,505
+I'm sorry, the time
+to back out was before
+you signed the term sheet.
+
+155
+00:07:18,505 --> 00:07:22,213
+I'm gonna tell Laurie that
+this was a smashing success.
+
+156
+00:07:22,213 --> 00:07:23,422
+Go make it one.
+
+157
+00:07:23,422 --> 00:07:26,672
+Erlich was right.
+You are a white witch.
+
+158
+00:07:28,422 --> 00:07:29,963
+Yeah, yeah,
+yeah, yeah.
+
+159
+00:07:39,172 --> 00:07:40,297
+Oh.
+
+160
+00:07:42,714 --> 00:07:44,672
+Good. Yes, you are all here.
+
+161
+00:07:44,672 --> 00:07:48,297
+Um, I think it's probably time
+we all had a chat.
+
+162
+00:07:50,547 --> 00:07:51,505
+About what?
+
+163
+00:07:51,505 --> 00:07:53,255
+Well, I'm pretty sure
+you're all...
+
+164
+00:07:53,255 --> 00:07:54,797
+wondering
+where I've been.
+
+165
+00:07:54,797 --> 00:07:55,797
+You were gone?
+
+166
+00:07:55,797 --> 00:07:57,756
+Yes, I was gone all week.
+
+167
+00:07:57,756 --> 00:07:59,672
+I saw you come out
+of the shower yesterday.
+
+168
+00:07:59,672 --> 00:08:03,339
+Okay. Well,
+obviously, I've been
+sleeping here at night,
+
+169
+00:08:03,339 --> 00:08:04,839
+but I've been gone
+during the day.
+
+170
+00:08:04,839 --> 00:08:06,505
+Pretty sure that shower
+was in the morning.
+
+171
+00:08:06,505 --> 00:08:07,839
+That's part
+of the day, Richard.
+
+172
+00:08:07,839 --> 00:08:10,297
+Okay, Gilfoyle, I-I-- I've been
+sleeping here at night,
+
+173
+00:08:10,297 --> 00:08:12,172
+and then I've been here
+for some mornings,
+
+174
+00:08:12,172 --> 00:08:14,255
+but I'm--
+I've left the house
+during the day.
+
+175
+00:08:14,255 --> 00:08:16,172
+We all leave the house
+during the day, Richard.
+
+176
+00:08:16,172 --> 00:08:17,630
+That's not weird.
+
+177
+00:08:17,630 --> 00:08:19,380
+I went to get coffee
+this morning.
+
+178
+00:08:19,380 --> 00:08:21,339
+Yeah, I went
+to the dispensary,
+
+179
+00:08:21,339 --> 00:08:23,881
+and then I'd smoked
+the weed before I got home,
+
+180
+00:08:23,881 --> 00:08:25,464
+so I went back
+to the dispensary.
+
+181
+00:08:25,464 --> 00:08:26,756
+You know what?
+
+182
+00:08:26,756 --> 00:08:29,714
+I just realized I haven't left
+the house in six days.
+
+183
+00:08:29,714 --> 00:08:31,881
+Now that's worth exploring.
+
+184
+00:08:31,881 --> 00:08:33,130
+Okay, I get it. Look.
+
+185
+00:08:33,130 --> 00:08:35,756
+Every day this week,
+I have been...
+
+186
+00:08:35,756 --> 00:08:37,630
+at Gavin Belson's house.
+
+187
+00:08:37,630 --> 00:08:41,255
+What?
+Gavin has offered to go
+into business together.
+
+188
+00:08:42,297 --> 00:08:44,505
+But, look,
+I just came there
+for the patent,
+
+189
+00:08:44,505 --> 00:08:46,630
+and he was
+the one who wanted
+to be full partners.
+
+190
+00:08:46,630 --> 00:08:49,380
+What did you say?
+
+191
+00:08:49,380 --> 00:08:50,922
+We talked about it,
+and we agreed
+
+192
+00:08:50,922 --> 00:08:52,547
+that it would be
+the best thing to do.
+
+193
+00:08:52,547 --> 00:08:55,672
+Oh, good Lord.
+Richard... no.
+
+194
+00:08:55,672 --> 00:08:57,047
+Guys, look,
+I have the patent.
+
+195
+00:08:57,047 --> 00:08:58,505
+I also have funding
+
+196
+00:08:58,505 --> 00:09:00,922
+and real, genuine insight
+to the whole thing.
+
+197
+00:09:00,922 --> 00:09:03,672
+Let's not forget here
+that Gavin is
+
+198
+00:09:03,672 --> 00:09:06,839
+a co-founder
+of a bajillion-dollar
+tech company.
+
+199
+00:09:06,839 --> 00:09:08,422
+Are you out
+of your fucking mind?
+
+200
+00:09:08,422 --> 00:09:12,672
+When you don
+the skin of the beast,
+the man within dies.
+
+201
+00:09:12,672 --> 00:09:13,922
+What is that? Nietzsche?
+
+202
+00:09:13,922 --> 00:09:16,380
+One of the boys
+at my group home
+always said that.
+
+203
+00:09:16,380 --> 00:09:17,380
+He died.
+
+204
+00:09:17,380 --> 00:09:19,088
+You're not pulling Dinesh
+off SeeFood.
+
+205
+00:09:19,088 --> 00:09:20,797
+And I am not
+leaving SeeFood
+
+206
+00:09:20,797 --> 00:09:22,630
+to go work
+for Gavin fucking Belson.
+
+207
+00:09:22,630 --> 00:09:25,797
+I'm not asking you to.
+You're not?
+
+208
+00:09:25,797 --> 00:09:27,797
+Guys, do you not remember
+the last time we talked
+
+209
+00:09:27,797 --> 00:09:30,255
+about us all working
+with Gavin Belson?
+
+210
+00:09:30,255 --> 00:09:33,630
+Gilfoyle, you told me
+to chortle your balls,
+
+211
+00:09:33,630 --> 00:09:35,922
+and everybody else
+walked out of the room.
+
+212
+00:09:35,922 --> 00:09:38,505
+I know how much
+you hate him,
+
+213
+00:09:38,505 --> 00:09:41,297
+which is exactly why
+I told Gavin if we were
+gonna do this thing,
+
+214
+00:09:41,297 --> 00:09:43,213
+that you guys
+wouldn't be coming with.
+
+215
+00:09:43,213 --> 00:09:46,213
+So we have hired
+a recruiter to...
+
+216
+00:09:47,088 --> 00:09:48,630
+find people
+to replace you guys.
+
+217
+00:09:48,630 --> 00:09:49,963
+Even me?
+
+218
+00:09:49,963 --> 00:09:51,088
+Uh, well, no.
+
+219
+00:09:51,088 --> 00:09:53,047
+You don't really need
+to be replaced.
+
+220
+00:09:53,047 --> 00:09:55,088
+True, I can't be replaced.
+
+221
+00:09:56,963 --> 00:09:58,922
+Well, when you left
+video chat,
+
+222
+00:09:58,922 --> 00:10:02,464
+you did keep the rights
+to the algorithm, so--
+
+223
+00:10:02,464 --> 00:10:03,630
+I mean, it's weird,
+
+224
+00:10:03,630 --> 00:10:05,630
+but I guess it's really
+none of our business.
+
+225
+00:10:05,630 --> 00:10:09,047
+It's my fucking business.
+I now own ten percent--
+
+226
+00:10:09,047 --> 00:10:10,464
+Five percent, actually.
+
+227
+00:10:10,464 --> 00:10:12,464
+What?
+Ten percent of my half
+
+228
+00:10:12,464 --> 00:10:14,213
+of the company
+is five percent.
+
+229
+00:10:14,213 --> 00:10:17,047
+But, I mean, look,
+your shares are gonna
+be worth a whole lot more
+
+230
+00:10:17,047 --> 00:10:21,130
+than they ever would,
+now with the patent and Gavin
+being involved, so...
+
+231
+00:10:22,213 --> 00:10:24,297
+So then we're all good here,
+I guess, right?
+
+232
+00:10:24,297 --> 00:10:25,464
+I think that's right.
+
+233
+00:10:26,797 --> 00:10:28,047
+Weird.
+
+234
+00:10:28,047 --> 00:10:30,297
+All right. Well,
+thanks for understanding.
+
+235
+00:10:30,297 --> 00:10:31,756
+Uh, you're welcome.
+
+236
+00:10:43,005 --> 00:10:45,255
+I don't think
+we need to be afraid
+of the Wi-Fi.
+
+237
+00:10:45,255 --> 00:10:46,839
+It's pronounced "wifey,"
+
+238
+00:10:46,839 --> 00:10:49,005
+and clearly
+you don't understand
+the threat level
+
+239
+00:10:49,005 --> 00:10:51,505
+of the person that you're
+sexually disappointing.
+
+240
+00:10:51,505 --> 00:10:52,756
+We're going hardwire.
+
+241
+00:10:52,756 --> 00:10:54,005
+What about for my phone?
+
+242
+00:10:54,005 --> 00:10:56,047
+You mean the thing
+that tracks your movement
+
+243
+00:10:56,047 --> 00:10:57,672
+and every interaction
+you have?
+
+244
+00:10:57,672 --> 00:10:59,464
+Literally,
+your fingerprint?
+
+245
+00:10:59,464 --> 00:11:00,839
+The second
+you're on Wi-Fi,
+
+246
+00:11:00,839 --> 00:11:02,963
+it's like you're
+leaving her alone
+with your phone.
+
+247
+00:11:04,756 --> 00:11:08,672
+So, actually
+leaving her alone
+with my phone...
+
+248
+00:11:09,756 --> 00:11:11,255
+that would be bad?
+
+249
+00:11:11,255 --> 00:11:13,213
+You fucking idiot.
+
+250
+00:11:13,213 --> 00:11:14,714
+I was in the bathroom.
+
+251
+00:11:14,714 --> 00:11:15,839
+For how long?
+
+252
+00:11:16,839 --> 00:11:17,839
+A while.
+
+253
+00:11:20,505 --> 00:11:21,630
+Really?
+
+254
+00:11:21,630 --> 00:11:22,672
+Who's that?
+
+255
+00:11:23,881 --> 00:11:25,756
+Oh, Richard's meeting
+with Brett Saxby.
+
+256
+00:11:25,756 --> 00:11:27,339
+From Hooli?
+
+257
+00:11:27,339 --> 00:11:29,505
+Formerly.
+The recruiter
+sent him over.
+
+258
+00:11:29,505 --> 00:11:31,881
+He's interviewing him
+for head of engineering.
+
+259
+00:11:34,255 --> 00:11:36,088
+Why? That guy sucks.
+
+260
+00:11:38,464 --> 00:11:40,297
+Why is Richard in there
+with Brett Saxby?
+
+261
+00:11:40,297 --> 00:11:42,756
+I mean, he was
+in Gavin's inner circle.
+
+262
+00:11:42,756 --> 00:11:43,922
+Is Richard aware of that?
+
+263
+00:11:43,922 --> 00:11:45,213
+Is anyone taking notes?
+
+264
+00:11:45,213 --> 00:11:47,047
+Does Richard
+even have a pen?
+
+265
+00:11:53,547 --> 00:11:55,839
+That is so funny.
+
+266
+00:11:55,839 --> 00:11:57,088
+It's 10:00 a.m.
+
+267
+00:11:58,172 --> 00:11:59,839
+Why are they drinking beer?
+
+268
+00:11:59,839 --> 00:12:01,422
+Because he sucks.
+
+269
+00:12:01,422 --> 00:12:03,589
+Did Dick say who else
+he was meeting with?
+
+270
+00:12:03,589 --> 00:12:06,714
+The recruiter sent him
+a whole big list right there.
+
+271
+00:12:09,422 --> 00:12:10,630
+Gonna be late
+for class.
+
+272
+00:12:10,630 --> 00:12:11,881
+Ooh, how's that going?
+
+273
+00:12:11,881 --> 00:12:13,756
+Oh, it's okay.
+I'm just a little nervous
+
+274
+00:12:13,756 --> 00:12:15,922
+I might run out
+of material soon.
+
+275
+00:12:15,922 --> 00:12:17,630
+We already watched
+the Facebook movie,
+
+276
+00:12:17,630 --> 00:12:20,213
+A.I., The Net,
+and half of Tron.
+
+277
+00:12:20,213 --> 00:12:21,422
+Which Tron?
+
+278
+00:12:21,422 --> 00:12:23,255
+What? No. Tron.
+
+279
+00:12:23,255 --> 00:12:24,756
+There's two Trons.
+
+280
+00:12:24,756 --> 00:12:26,630
+Oh, shit.
+That's awesome.
+
+281
+00:12:26,630 --> 00:12:30,005
+It should get me
+through another week. Thanks.
+
+282
+00:12:30,005 --> 00:12:33,213
+This entire list
+is a shit show of shitheads.
+
+283
+00:12:33,213 --> 00:12:34,756
+Why would
+Richard trust
+a recruiter
+
+284
+00:12:34,756 --> 00:12:37,130
+to source him recruits?
+It doesn't make sense.
+
+285
+00:12:37,130 --> 00:12:38,547
+Huh.
+What?
+
+286
+00:12:38,547 --> 00:12:40,172
+You guys seem
+like super invested
+
+287
+00:12:40,172 --> 00:12:43,630
+in who Richard hires to work
+with Gavin Belson, that's all.
+
+288
+00:12:43,630 --> 00:12:45,547
+Are you
+insinuating jealousy?
+
+289
+00:12:45,547 --> 00:12:48,172
+This is just concern
+for Richard's vision.
+Mm-hmm.
+
+290
+00:12:48,172 --> 00:12:51,297
+If Richard wants
+to saddle himself
+with mediocrity...
+
+291
+00:12:52,464 --> 00:12:53,547
+go for it.
+
+292
+00:12:53,547 --> 00:12:55,297
+You did not.
+
+293
+00:12:55,297 --> 00:12:57,797
+I swear to God, bro.
+I swear to God.
+
+294
+00:12:57,797 --> 00:12:59,464
+Well, I'll tell you what.
+Next time you bust out
+
+295
+00:12:59,464 --> 00:13:01,130
+the old Sea-Doo,
+give me a call.
+
+296
+00:13:01,130 --> 00:13:04,088
+Good.
+Guys, you know Brett.
+
+297
+00:13:04,088 --> 00:13:05,130
+Nope.
+
+298
+00:13:05,130 --> 00:13:06,756
+Uh, it's great
+to meet you guys.
+
+299
+00:13:06,756 --> 00:13:07,714
+We've met.
+
+300
+00:13:07,714 --> 00:13:10,630
+Uh, okay.
+Well, it has been
+a pleasure.
+
+301
+00:13:10,630 --> 00:13:13,464
+I shall walk you
+to your car.
+
+302
+00:13:13,464 --> 00:13:15,422
+All right.
+Uh, After me.
+Yeah.
+
+303
+00:13:15,422 --> 00:13:16,797
+Yeah, yeah.
+Okay.
+
+304
+00:13:21,547 --> 00:13:22,672
+I hate him.
+
+305
+00:13:22,672 --> 00:13:26,047
+Gentlemen, I just paid
+the palapa contractor.
+
+306
+00:13:26,047 --> 00:13:27,714
+The palapa piper,
+so to speak.
+
+307
+00:13:27,714 --> 00:13:29,339
+The dream is a reality.
+
+308
+00:13:29,339 --> 00:13:32,589
+We'll no longer be exposed...
+to the elements.
+
+309
+00:13:32,589 --> 00:13:34,422
+Hey, Erlich.
+
+310
+00:13:34,422 --> 00:13:36,547
+You wanna guess who's
+on this list of availables
+
+311
+00:13:36,547 --> 00:13:38,339
+that Richard just got
+from his recruiter?
+
+312
+00:13:38,339 --> 00:13:39,339
+Who?
+
+313
+00:13:39,339 --> 00:13:40,797
+Your boy, Jian-Yang.
+
+314
+00:13:42,047 --> 00:13:43,172
+What?
+What?
+
+315
+00:13:44,547 --> 00:13:46,047
+Jian-Yang!
+
+316
+00:13:46,047 --> 00:13:48,047
+You already have
+a fucking job, Jian-Yang.
+
+317
+00:13:48,047 --> 00:13:49,464
+You have
+to finish SeeFood.
+
+318
+00:13:49,464 --> 00:13:51,672
+Now get
+to food scraping.
+
+319
+00:13:51,672 --> 00:13:52,963
+I fucking hate SeeFood.
+
+320
+00:13:52,963 --> 00:13:55,005
+I have to look
+at different hot dogs.
+
+321
+00:13:55,005 --> 00:13:57,005
+There's Chinese hot dogs,
+
+322
+00:13:57,005 --> 00:13:59,797
+Polish hot dogs,
+Jewish hot dogs.
+It fucking stupid.
+
+323
+00:13:59,797 --> 00:14:02,380
+Well, here.
+Here's one more for you.
+
+324
+00:14:05,047 --> 00:14:07,922
+See? "Hot dog." It doesn't
+even fucking work right.
+
+325
+00:14:09,047 --> 00:14:11,380
+Then you should hire someone
+using company money,
+
+326
+00:14:11,380 --> 00:14:14,213
+not build a roof
+over nothing.
+
+327
+00:14:14,213 --> 00:14:16,547
+The palapa was budgeted for,
+Jian-Yang.
+
+328
+00:14:16,547 --> 00:14:17,922
+That's what you do
+when you get funding,
+
+329
+00:14:17,922 --> 00:14:20,797
+you upscale your workspace
+to help with recruiting.
+
+330
+00:14:20,797 --> 00:14:22,297
+You just said
+you recruit no one.
+
+331
+00:14:22,297 --> 00:14:24,047
+Because we spent
+all the money on upscaling.
+
+332
+00:14:24,047 --> 00:14:26,088
+Why... Why is this
+so confusing?
+
+333
+00:14:26,088 --> 00:14:29,963
+You're stealing.
+If you can steal,
+I can quit.
+
+334
+00:14:29,963 --> 00:14:34,213
+I have meetings
+at Periscope, Airbnb.
+
+335
+00:14:34,213 --> 00:14:35,547
+Good companies.
+
+336
+00:14:35,547 --> 00:14:37,881
+The fuck you do.
+
+337
+00:14:37,881 --> 00:14:41,547
+We still have $150,000
+of Raviga's money left.
+
+338
+00:14:41,547 --> 00:14:42,922
+That's three months
+of burn.
+
+339
+00:14:42,922 --> 00:14:46,797
+So, until we are
+dick up and flat broke,
+this is your life.
+
+340
+00:14:46,797 --> 00:14:47,797
+Get to it.
+
+341
+00:14:51,714 --> 00:14:53,672
+This is no life.
+
+342
+00:14:53,672 --> 00:14:55,130
+I want to live.
+
+343
+00:14:55,130 --> 00:14:57,255
+Erase that dick picture.
+
+344
+00:14:58,797 --> 00:15:01,589
+You've got mail.
+
+345
+00:15:01,589 --> 00:15:02,714
+Yes.
+
+346
+00:15:05,630 --> 00:15:07,297
+Those are
+very powerful words.
+
+347
+00:15:07,297 --> 00:15:08,339
+Sorry.
+
+348
+00:15:08,339 --> 00:15:09,714
+No, no. It's okay.
+
+349
+00:15:09,714 --> 00:15:12,505
+Your phone has
+technology inside it,
+
+350
+00:15:12,505 --> 00:15:14,255
+so you're double-learning.
+
+351
+00:15:14,255 --> 00:15:16,672
+♪ Run up on me and they'll
+wonder if u living ♪
+
+352
+00:15:16,672 --> 00:15:18,088
+♪ Tell u one thing
+and u better not... ♪
+
+353
+00:15:18,088 --> 00:15:20,047
+Jian-Yang,
+what in the good fuck is that?
+
+354
+00:15:20,047 --> 00:15:23,172
+It's called
+business expense.
+
+355
+00:15:23,172 --> 00:15:25,172
+♪ Tired of all these
+pocket watchers, niggas... ♪
+
+356
+00:15:25,172 --> 00:15:27,380
+You buy a hut.
+
+357
+00:15:27,380 --> 00:15:29,547
+I... buy a car.
+
+358
+00:15:29,547 --> 00:15:33,297
+You say,
+"Keep doing SeeFood
+until money is gone."
+
+359
+00:15:33,297 --> 00:15:36,130
+Now, the money is gone.
+
+360
+00:15:37,297 --> 00:15:38,297
+Dick...
+
+361
+00:15:39,422 --> 00:15:41,339
+is up.
+
+362
+00:15:41,339 --> 00:15:43,963
+Where'd you get
+those sunglasses?
+Did they come with the car?
+
+363
+00:15:45,589 --> 00:15:47,213
+These are
+from your mom.
+
+364
+00:15:47,213 --> 00:15:50,172
+Listen, Jian-Yang,
+you can't just blow the rest
+of our runway on a Corvette.
+
+365
+00:15:50,172 --> 00:15:52,339
+Who's gonna
+scrape the Internet?
+
+366
+00:15:52,339 --> 00:15:53,380
+Twelve-speaker sound system.
+
+367
+00:15:53,380 --> 00:15:55,380
+It's very loud,
+very expensive.
+
+368
+00:15:55,380 --> 00:15:56,963
+♪ Over there looking
+at me like mase now ♪
+
+369
+00:15:56,963 --> 00:15:58,714
+♪ Touch and tease me
+like case now ♪
+
+370
+00:15:58,714 --> 00:16:00,797
+♪ So Imma gone head
+and just break it down ♪
+
+371
+00:16:00,797 --> 00:16:02,297
+♪ Just bring it on back
+when u back around ♪
+
+372
+00:16:02,297 --> 00:16:03,630
+♪ Niggas talk worse
+than bitches ♪
+
+373
+00:16:03,630 --> 00:16:06,297
+♪ So u gotta watch
+who you kick it wit ♪
+
+374
+00:16:06,297 --> 00:16:08,505
+The fuck was that?
+
+375
+00:16:08,505 --> 00:16:10,797
+Oh, just three months
+of runway being driven off
+
+376
+00:16:10,797 --> 00:16:13,297
+by 90 pounds
+of asshole.
+
+377
+00:16:13,297 --> 00:16:17,047
+Spoken by a 280-pound
+pile of shit.
+
+378
+00:16:18,255 --> 00:16:19,672
+The fuck are
+you gonna do now?
+
+379
+00:16:21,255 --> 00:16:23,672
+Professor Bighetti,
+a word if you please?
+
+380
+00:16:25,047 --> 00:16:26,963
+Richard...
+
+381
+00:16:26,963 --> 00:16:29,839
+I know it's none
+of my business...
+
+382
+00:16:29,839 --> 00:16:32,505
+but I worked with that
+Brett Saxby fellow at Hooli.
+
+383
+00:16:32,505 --> 00:16:34,005
+He's a talented engineer,
+
+384
+00:16:34,005 --> 00:16:38,339
+but in an office environment,
+he can be both tardy and fresh.
+
+385
+00:16:38,339 --> 00:16:40,339
+Uh, I'm--
+I'm not hiring him.
+
+386
+00:16:40,339 --> 00:16:42,005
+He uses spaces not tabs.
+
+387
+00:16:42,005 --> 00:16:44,047
+I see. Okay.
+
+388
+00:16:44,047 --> 00:16:45,255
+Well, that's a relief.
+
+389
+00:16:45,255 --> 00:16:48,881
+But, Richard, what about
+the next Brett Saxby?
+
+390
+00:16:49,839 --> 00:16:52,130
+Or the Brett Saxby
+after that?
+
+391
+00:16:52,130 --> 00:16:53,881
+And even
+if you vet them all,
+
+392
+00:16:53,881 --> 00:16:56,172
+you are still
+in a room with Gavin.
+
+393
+00:16:56,172 --> 00:16:57,963
+So? We're partners.
+What's your point?
+
+394
+00:16:57,963 --> 00:16:59,881
+He and his--
+his posse
+
+395
+00:16:59,881 --> 00:17:01,963
+of-- of bandits
+and cutthroats
+
+396
+00:17:01,963 --> 00:17:03,630
+will turn on you
+in a second.
+
+397
+00:17:03,630 --> 00:17:05,213
+You need me...
+
+398
+00:17:05,213 --> 00:17:07,547
+the half-crazed,
+half-Apache
+
+399
+00:17:07,547 --> 00:17:09,380
+who will do anything
+to get your back.
+
+400
+00:17:09,380 --> 00:17:10,797
+I'll scalp Gavin
+if I have to,
+
+401
+00:17:10,797 --> 00:17:12,547
+and all the rest
+of those paleface
+sons of bitches.
+
+402
+00:17:12,547 --> 00:17:14,881
+I'll kill them with knives.
+I'll kill them with guns.
+
+403
+00:17:14,881 --> 00:17:16,213
+I'll kill them
+with my hands.
+
+404
+00:17:16,213 --> 00:17:18,505
+I'll talk them into suicide.
+It doesn't matter.
+
+405
+00:17:18,505 --> 00:17:22,839
+All right, Jared,
+I... I think what
+you're asking is...
+
+406
+00:17:22,839 --> 00:17:24,088
+you want a job?
+
+407
+00:17:24,088 --> 00:17:26,297
+If you think you can
+find a place for me--
+
+408
+00:17:26,297 --> 00:17:28,380
+Yeah, of course, Jared.
+Yeah?
+
+409
+00:17:28,380 --> 00:17:30,547
+You're more than welcome
+to work on this.
+
+410
+00:17:32,213 --> 00:17:35,589
+But just to be clear,
+you're not gonna stab
+anyone, are you?
+
+411
+00:17:38,255 --> 00:17:40,088
+Oh, it feels good
+to laugh.
+
+412
+00:17:41,797 --> 00:17:44,088
+So... So,
+that's a no then?
+
+413
+00:17:44,088 --> 00:17:47,047
+Richard.
+
+414
+00:17:49,922 --> 00:17:52,505
+So, we're not gonna finish
+the movie?
+
+415
+00:17:52,505 --> 00:17:56,756
+Yeah, sorry,
+but my colleague here
+was pretty adamant
+
+416
+00:17:56,756 --> 00:17:58,672
+that a better use
+of class time
+
+417
+00:17:58,672 --> 00:18:01,756
+might be to learn
+while accomplishing something.
+
+418
+00:18:01,756 --> 00:18:03,422
+Now take one, pass it
+all the way down.
+
+419
+00:18:03,422 --> 00:18:06,255
+We're supposed
+to scrape the Internet
+for thousands of food images?
+
+420
+00:18:06,255 --> 00:18:11,422
+Yeah. So you'll find, like,
+five or 30,000 pictures
+of your food,
+
+421
+00:18:11,422 --> 00:18:15,756
+and then put them in a folder
+with that food's name on it.
+
+422
+00:18:15,756 --> 00:18:18,714
+And it's good if you get,
+like, weird angles
+
+423
+00:18:18,714 --> 00:18:21,547
+or lighting of your food.
+So it should be pretty fun.
+
+424
+00:18:21,547 --> 00:18:23,797
+So we're gathering
+training data
+
+425
+00:18:23,797 --> 00:18:26,339
+to run through
+a convolutional neural net.
+
+426
+00:18:26,339 --> 00:18:27,839
+Like an image classifier?
+
+427
+00:18:27,839 --> 00:18:29,297
+Who wants broccoli?
+
+428
+00:18:29,297 --> 00:18:31,339
+Broccolini
+for the ladies?
+Broccoli.
+
+429
+00:18:31,339 --> 00:18:35,130
+Just so you know,
+this does not mean
+I don't trust her.
+
+430
+00:18:35,130 --> 00:18:39,297
+I'm just doing this
+so you'll, like, shut up
+and leave me alone.
+
+431
+00:18:39,297 --> 00:18:42,630
+Mia, if you're listening,
+you're so pretty.
+
+432
+00:18:43,797 --> 00:18:45,380
+Oh, you're both
+headed to Gavin's?
+
+433
+00:18:45,380 --> 00:18:47,839
+Indeed we are.
+Together again.
+
+434
+00:18:47,839 --> 00:18:50,630
+Butch Cassidy and his head
+of business development.
+
+435
+00:18:50,630 --> 00:18:52,881
+Oh, wow,
+another Western reference.
+
+436
+00:18:52,881 --> 00:18:55,714
+Yaw!
+Let's go.
+
+437
+00:18:58,380 --> 00:19:01,422
+You know,
+he'd hire you, too.
+What?
+
+438
+00:19:01,422 --> 00:19:04,130
+All you have to do is admit
+that you want the job.
+
+439
+00:19:05,339 --> 00:19:07,963
+And, like, get down
+on your knees and beg.
+
+440
+00:19:07,963 --> 00:19:10,005
+Says the guy
+who's romancing a woman
+
+441
+00:19:10,005 --> 00:19:12,130
+through a phone
+that isn't even on.
+
+442
+00:19:12,130 --> 00:19:14,672
+A woman that he described
+to me in private
+
+443
+00:19:14,672 --> 00:19:17,047
+as a skinny
+little fuck factory.
+
+444
+00:19:17,047 --> 00:19:19,672
+Oh, no, I didn't. God.
+
+445
+00:19:21,339 --> 00:19:23,213
+Mia, I would never do that.
+
+446
+00:19:24,547 --> 00:19:26,172
+Richard, Brett Saxby ran
+
+447
+00:19:26,172 --> 00:19:28,005
+my data analytics team
+for three years.
+
+448
+00:19:28,005 --> 00:19:30,464
+Respectfully,
+I think passing
+on him is a mistake.
+
+449
+00:19:30,464 --> 00:19:33,756
+Yes. Well, uh,
+I met with Brett Saxby,
+
+450
+00:19:33,756 --> 00:19:38,005
+and, um...
+to be honest...
+
+451
+00:19:40,839 --> 00:19:43,881
+To be honest, I don't--
+I don't think he's our man.
+
+452
+00:19:43,881 --> 00:19:46,839
+Fair enough.
+There are plenty of good
+alternatives on this list.
+
+453
+00:19:46,839 --> 00:19:50,756
+Although, I'm a little confused
+by your notes on some
+of these people.
+
+454
+00:19:50,756 --> 00:19:55,047
+"David Burnham.
+Annoying slob,
+fucked-up face.
+
+455
+00:19:55,047 --> 00:19:58,589
+I could write better Python
+with my asshole."
+
+456
+00:19:58,589 --> 00:20:01,172
+You know what? I think...
+I think you have my list.
+
+457
+00:20:01,172 --> 00:20:03,589
+Yes, I have
+a very weird shorthand.
+
+458
+00:20:03,589 --> 00:20:04,881
+Yeah.
+
+459
+00:20:07,213 --> 00:20:09,380
+Okay, next.
+
+460
+00:20:09,380 --> 00:20:10,672
+Becca Th--
+
+461
+00:20:10,672 --> 00:20:12,881
+No, guys,
+that goes in the--
+the sunroom.
+
+462
+00:20:12,881 --> 00:20:14,297
+I'll show you. All right.
+
+463
+00:20:14,297 --> 00:20:15,380
+Back in a flash.
+
+464
+00:20:15,380 --> 00:20:17,255
+Come this way,
+gentlemen. Here.
+
+465
+00:20:18,630 --> 00:20:21,213
+God, there are pages
+of graphic insults here.
+
+466
+00:20:21,213 --> 00:20:23,464
+Fucking Gilfoyle.
+Right?
+
+467
+00:20:25,630 --> 00:20:29,422
+Richard, would you be open
+to having Gilfoyle
+on the team?
+
+468
+00:20:29,422 --> 00:20:31,922
+Well, yeah, of course.
+I mean, I'd hire him
+in a second,
+
+469
+00:20:31,922 --> 00:20:33,922
+but he'd never do it.
+
+470
+00:20:33,922 --> 00:20:37,005
+Richard, Gilfoyle is
+a man of intense pride.
+
+471
+00:20:37,005 --> 00:20:39,922
+So, when he refers
+to a potential employee
+
+472
+00:20:39,922 --> 00:20:42,922
+as a "pig-faced
+fuck nose,"
+
+473
+00:20:42,922 --> 00:20:46,589
+what I hear is
+"I need to be needed."
+
+474
+00:20:46,589 --> 00:20:49,255
+Well, what I hear is
+"pig-faced fuck nose."
+
+475
+00:20:49,255 --> 00:20:51,297
+Exactly.
+I mean, Gilfoyle's insults
+
+476
+00:20:51,297 --> 00:20:54,130
+are normally well crafted,
+almost poetic.
+
+477
+00:20:54,130 --> 00:20:58,714
+Last week, he referred
+to me as "Frankenstein's
+bulimic daughter."
+
+478
+00:20:58,714 --> 00:21:01,339
+Yeah, I get
+what you mean.
+
+479
+00:21:01,339 --> 00:21:04,297
+So what do you want me
+to do, Jared, beg him?
+
+480
+00:21:04,297 --> 00:21:05,797
+Well, I... I think
+a little outreach
+
+481
+00:21:05,797 --> 00:21:07,589
+would be
+in the company's
+best interest.
+
+482
+00:21:09,464 --> 00:21:11,630
+Really? "Butt-dick"?
+
+483
+00:21:12,630 --> 00:21:14,005
+The man's in pain.
+
+484
+00:21:15,963 --> 00:21:19,005
+Hey, I know this system
+is super confusing,
+
+485
+00:21:19,005 --> 00:21:22,130
+but we don't see
+any completed assignments.
+
+486
+00:21:23,130 --> 00:21:25,380
+Cut the shit.
+Where's the work?
+
+487
+00:21:25,380 --> 00:21:28,963
+Well, we all got to talking
+the other day after class.
+
+488
+00:21:28,963 --> 00:21:32,047
+We couldn't figure out
+if you were, like, a TA
+
+489
+00:21:32,047 --> 00:21:34,130
+or why you were
+giving us assignments,
+
+490
+00:21:34,130 --> 00:21:36,297
+but we all agreed
+we didn't like the way
+
+491
+00:21:36,297 --> 00:21:38,005
+that you were speaking
+to Professor Bighetti.
+
+492
+00:21:38,005 --> 00:21:41,297
+I'm used to it.
+So we searched your name
+on PitchBook,
+
+493
+00:21:41,297 --> 00:21:44,839
+and that SeeFood app you got
+funded at Raviga popped up.
+
+494
+00:21:44,839 --> 00:21:47,005
+PitchBook?
+How do you have
+access to PitchBook?
+
+495
+00:21:47,005 --> 00:21:48,714
+Your idea was
+so simple.
+
+496
+00:21:48,714 --> 00:21:51,672
+It was like something
+you could come up with
+in the room during a meeting.
+
+497
+00:21:51,672 --> 00:21:54,255
+Which is what Garrett
+from Coleman Blair told us
+
+498
+00:21:54,255 --> 00:21:56,630
+at the CS undergrad mixer
+on Friday.
+
+499
+00:21:56,630 --> 00:21:58,047
+Hey, Erlich.
+
+500
+00:21:58,047 --> 00:22:00,339
+Here I am.
+Class of '06.
+
+501
+00:22:01,422 --> 00:22:03,505
+Go Cardinal.
+Go Cardinal.
+
+502
+00:22:03,505 --> 00:22:06,130
+Anyways, we founded our own
+Shazam-for-food company,
+
+503
+00:22:06,130 --> 00:22:08,422
+and he's funding us.
+Mm-hmm.
+
+504
+00:22:08,422 --> 00:22:10,589
+Whoa, congrats!
+Wait, that's stealing.
+
+505
+00:22:10,589 --> 00:22:14,047
+No. It's exactly
+what Mark Zuckerberg did
+to the Winkle guy
+
+506
+00:22:14,047 --> 00:22:16,714
+in that Facebook movie
+Professor Bighetti
+had us watch.
+
+507
+00:22:16,714 --> 00:22:18,172
+And he was the hero
+of that film.
+
+508
+00:22:18,172 --> 00:22:19,547
+And with all
+of us working together,
+
+509
+00:22:19,547 --> 00:22:20,922
+we'll easily
+beat you to market.
+
+510
+00:22:20,922 --> 00:22:23,547
+So, that's how
+it goes, huh? Hmm?
+
+511
+00:22:23,547 --> 00:22:26,547
+You steal a man's idea,
+rendering his company worthless.
+
+512
+00:22:29,172 --> 00:22:32,756
+I've read a number
+of disparaging articles
+about your generation
+
+513
+00:22:32,756 --> 00:22:35,797
+in The Atlantic
+and Slate.com summaries.
+
+514
+00:22:35,797 --> 00:22:37,047
+It's all true.
+
+515
+00:22:38,130 --> 00:22:39,922
+fuck you!
+
+516
+00:22:41,797 --> 00:22:43,714
+Professor Bighetti,
+I'll see you at home.
+
+517
+00:22:46,047 --> 00:22:47,963
+You apologize?
+
+518
+00:22:47,963 --> 00:22:50,505
+In this case,
+yes, I apologize.
+
+519
+00:22:50,505 --> 00:22:53,881
+Who am I to advise you
+on your very valuable company?
+
+520
+00:22:53,881 --> 00:22:55,839
+It's time to let you go,
+like a bird.
+
+521
+00:22:55,839 --> 00:22:58,213
+So, go out there
+without me.
+
+522
+00:22:58,213 --> 00:23:00,756
+Make your recipe app.
+Take your meetings.
+
+523
+00:23:00,756 --> 00:23:04,255
+Live.
+That being said...
+
+524
+00:23:04,255 --> 00:23:07,047
+...since there's no cash
+to buy me out,
+
+525
+00:23:07,047 --> 00:23:08,297
+I propose this:
+
+526
+00:23:08,297 --> 00:23:10,213
+allow me to keep
+the palapa
+
+527
+00:23:10,213 --> 00:23:12,797
+and give me the 'Vette.
+
+528
+00:23:12,797 --> 00:23:14,047
+You're cashing out?
+
+529
+00:23:15,088 --> 00:23:16,881
+Dinesh, stay out
+of this, please.
+
+530
+00:23:16,881 --> 00:23:19,213
+Car and hut
+for ten percent?
+
+531
+00:23:19,213 --> 00:23:20,464
+It's a palapa.
+
+532
+00:23:20,464 --> 00:23:22,088
+Okay. It's a deal.
+
+533
+00:23:23,589 --> 00:23:25,380
+You know,
+the car was a mistake.
+
+534
+00:23:25,380 --> 00:23:28,589
+I was driving next
+to a store window,
+
+535
+00:23:28,589 --> 00:23:31,297
+and I stop and look
+in my reflection.
+
+536
+00:23:32,464 --> 00:23:33,922
+I looked like an asshole.
+
+537
+00:23:33,922 --> 00:23:36,213
+Yes, I'm sure
+it was just the car.
+
+538
+00:23:36,213 --> 00:23:38,589
+A little piece of advice
+regarding American culture,
+
+539
+00:23:38,589 --> 00:23:42,464
+a Corvette takes
+a certain sort of man
+to be able to pull off.
+
+540
+00:23:42,464 --> 00:23:43,839
+Like a fedora.
+
+541
+00:23:43,839 --> 00:23:45,589
+Anyway, keys?
+
+542
+00:23:47,297 --> 00:23:49,630
+Oh, and now that
+I'm out of the company,
+
+543
+00:23:49,630 --> 00:23:52,963
+you'll need to tell Monica
+what transpired.
+
+544
+00:23:52,963 --> 00:23:54,005
+Thank you.
+
+545
+00:23:58,130 --> 00:24:02,255
+Gentlemen, I'm off to be
+out and about in the 'Vette.
+
+546
+00:24:02,255 --> 00:24:04,130
+Be back for supper,
+that is, of course,
+
+547
+00:24:04,130 --> 00:24:07,756
+unless I get fucked to death
+by the fairer sex.
+
+548
+00:24:12,756 --> 00:24:16,547
+Gilfoyle, Richard would like
+a moment, if you don't mind.
+
+549
+00:24:18,005 --> 00:24:19,922
+Do you guys need me
+to go somewhere else?
+
+550
+00:24:19,922 --> 00:24:23,297
+No, it's fine.
+You can stay.
+You can hear this.
+
+551
+00:24:23,297 --> 00:24:26,547
+Okay, well, Gilfoyle,
+I have reviewed
+the candidates,
+
+552
+00:24:26,547 --> 00:24:30,756
+and it is very clear
+to me that our company
+cannot succeed
+
+553
+00:24:30,756 --> 00:24:34,881
+without your unrivaled talents
+as a systems architect.
+
+554
+00:24:34,881 --> 00:24:37,922
+So, would you please,
+please, please...
+
+555
+00:24:37,922 --> 00:24:41,005
+please come work
+for Pied Piper?
+
+556
+00:24:42,963 --> 00:24:44,172
+Thanks for asking.
+
+557
+00:24:44,172 --> 00:24:48,005
+I'm going to put this
+as delicately as I know how.
+
+558
+00:24:48,005 --> 00:24:49,505
+You can chortle my balls.
+
+559
+00:24:51,714 --> 00:24:52,756
+Okay, well...
+
+560
+00:24:52,756 --> 00:24:55,922
+so who do we want
+to run front-end dev?
+
+561
+00:24:55,922 --> 00:24:58,839
+"Cunt-ass" or...
+"Fuck-jerk"?
+
+562
+00:25:00,005 --> 00:25:02,088
+Listen.
+
+563
+00:25:02,088 --> 00:25:04,172
+This thing with Gavin
+isn't gonna work without me,
+
+564
+00:25:04,172 --> 00:25:05,922
+so, because
+I feel bad for you
+
+565
+00:25:05,922 --> 00:25:07,756
+and I'd hate to see
+you fuck up good tech,
+
+566
+00:25:07,756 --> 00:25:10,172
+which will happen
+if I'm not there,
+
+567
+00:25:10,172 --> 00:25:11,630
+I'm willing to help you.
+
+568
+00:25:11,630 --> 00:25:13,464
+That's a beautiful gesture.
+
+569
+00:25:13,464 --> 00:25:16,213
+So, you're back aboard.
+
+570
+00:25:16,213 --> 00:25:18,505
+FYI, Becca Thorton is
+
+571
+00:25:18,505 --> 00:25:20,839
+a cancerous prolapsed anus
+of a human being,
+
+572
+00:25:20,839 --> 00:25:23,380
+but as a systems engineer,
+she's not all bad.
+
+573
+00:25:26,589 --> 00:25:27,589
+Laurie?
+
+574
+00:25:27,589 --> 00:25:29,380
+Oh! Yes.
+Monica, come in.
+
+575
+00:25:29,380 --> 00:25:30,881
+I just heard
+the good news.
+
+576
+00:25:30,881 --> 00:25:32,297
+About?
+
+577
+00:25:32,297 --> 00:25:34,505
+Jian-Yang's nimble pivot.
+
+578
+00:25:34,505 --> 00:25:37,005
+Back away
+from the glass, please.
+
+579
+00:25:37,005 --> 00:25:38,380
+Special occasion.
+
+580
+00:25:40,422 --> 00:25:43,380
+He told me
+the whole story.
+
+581
+00:25:43,380 --> 00:25:45,088
+His interview
+at Periscope,
+
+582
+00:25:45,088 --> 00:25:49,088
+his discovery of a photo
+of Bachman's genitals
+on his phone
+
+583
+00:25:49,088 --> 00:25:50,881
+when demonstrating
+the app,
+
+584
+00:25:50,881 --> 00:25:53,422
+and his eureka moment
+when it turned out
+
+585
+00:25:53,422 --> 00:25:55,797
+that his
+"not hot dog" technology
+
+586
+00:25:55,797 --> 00:25:58,756
+out-performed Periscope's
+own technology.
+
+587
+00:25:59,839 --> 00:26:01,589
+He said all that?
+
+588
+00:26:01,589 --> 00:26:03,005
+Not quickly.
+
+589
+00:26:03,005 --> 00:26:04,255
+The eventual point,
+
+590
+00:26:04,255 --> 00:26:06,797
+Jian-Yang unwittingly crafted
+
+591
+00:26:06,797 --> 00:26:08,839
+an amazing tool
+for the real-time detection
+
+592
+00:26:08,839 --> 00:26:11,839
+and filtering
+of penile imagery.
+
+593
+00:26:11,839 --> 00:26:14,422
+And Periscope does have
+a dick problem.
+
+594
+00:26:14,422 --> 00:26:16,213
+Monica.
+
+595
+00:26:17,130 --> 00:26:19,922
+Jian-Yang went
+to Periscope for a job
+
+596
+00:26:19,922 --> 00:26:23,172
+and walked out
+with a $4-million
+acquisition offer.
+
+597
+00:26:23,172 --> 00:26:25,005
+Given our
+liquidation preference,
+
+598
+00:26:25,005 --> 00:26:27,172
+we have 10 X'ed
+in two weeks,
+
+599
+00:26:27,172 --> 00:26:29,088
+so hats off...
+
+600
+00:26:29,088 --> 00:26:30,756
+Well, thank you
+so much.
+
+601
+00:26:30,756 --> 00:26:33,797
+...to Ed Chen
+for his shrewd call,
+
+602
+00:26:33,797 --> 00:26:37,714
+both to invest in this
+and make you lead.
+
+603
+00:26:37,714 --> 00:26:40,714
+He is quite astute,
+
+604
+00:26:40,714 --> 00:26:43,255
+which is why we have promoted
+him to senior partner.
+
+605
+00:26:43,255 --> 00:26:44,589
+Yeah.
+
+606
+00:26:47,088 --> 00:26:48,922
+Monica, you've got Erlich.
+
+607
+00:26:48,922 --> 00:26:50,255
+I'm here
+with Jian-Yang,
+
+608
+00:26:50,255 --> 00:26:52,589
+and he just told me
+that you traded
+
+609
+00:26:52,589 --> 00:26:56,963
+ten percent of the company
+for a used car and a...
+
+610
+00:26:56,963 --> 00:26:57,963
+A hut.
+
+611
+00:26:57,963 --> 00:26:59,380
+A hut?
+
+612
+00:26:59,380 --> 00:27:01,839
+A palapa, and so what?
+
+613
+00:27:03,839 --> 00:27:06,797
+What do you mean it's
+a half-a-million-dollar palapa?
+
+614
+00:27:08,630 --> 00:27:12,505
+Erlich, is the refrigerator
+running?
+
+615
+00:27:12,505 --> 00:27:15,672
+This is Mike Hunt,
+and he's rich.
+
+616
+00:27:19,881 --> 00:27:20,963
+Shit!
+
+617
+00:27:24,213 --> 00:27:26,963
+Oh, hey, when you begged
+Richard for the job,
+
+618
+00:27:26,963 --> 00:27:30,339
+did you actually, like,
+literally lick his boots,
+
+619
+00:27:30,339 --> 00:27:31,797
+or did you just go like,
+
+620
+00:27:31,797 --> 00:27:33,339
+"Pretty please, Richard.
+
+621
+00:27:33,339 --> 00:27:35,047
+Please can I have
+a job, Richard?"
+
+622
+00:27:35,047 --> 00:27:37,380
+Whatever I did,
+it was worth it
+
+623
+00:27:37,380 --> 00:27:39,672
+for the chance
+to work without you.
+
+624
+00:27:39,672 --> 00:27:43,672
+Speaking of, did your deal
+with Periscope ever close?
+
+625
+00:27:43,672 --> 00:27:48,380
+Yep. If I stay a year,
+I vest a big chunk
+of Twitter stock.
+
+626
+00:27:48,380 --> 00:27:50,255
+Great.
+Great.
+
+627
+00:27:50,255 --> 00:27:54,505
+And... what exactly
+are you working on?
+
+628
+00:27:54,505 --> 00:27:57,839
+Oh, you know,
+we're tuning...
+our algorithm.
+
+629
+00:27:57,839 --> 00:28:02,005
+We're reconfiguring our...
+classifier from food to...
+
+630
+00:28:04,630 --> 00:28:06,672
+another purpose.
+
+631
+00:28:06,672 --> 00:28:12,589
+Uh-huh. In other words,
+you sit around and look
+at dick pics all day long.
+
+632
+00:28:12,589 --> 00:28:14,047
+Don't let me stop you.
+
+633
+00:28:17,589 --> 00:28:19,172
+Wow.
+
+634
+00:28:19,172 --> 00:28:21,756
+I would say,
+"Not safe for work,"
+
+635
+00:28:21,756 --> 00:28:24,422
+but this is your work...
+
+636
+00:28:24,422 --> 00:28:26,422
+for a year...
+
+637
+00:28:26,422 --> 00:28:27,547
+at least.
+
+638
+00:28:32,088 --> 00:28:33,339
+Is that one...
+
+639
+00:28:34,505 --> 00:28:36,047
+actually a hot dog?
+
+640
+00:28:39,756 --> 00:28:40,756
+No.
+
+641
+00:28:42,130 --> 00:28:44,255
+Not hot dog.
+
+642
+00:28:46,797 --> 00:28:48,255
+♪ On my own ♪
+
+643
+00:28:51,380 --> 00:28:52,922
+♪ On my own ♪
+
+644
+00:28:52,922 --> 00:28:56,339
+♪ So I'm gonna
+see you later, nigga ♪
+
+645
+00:28:56,339 --> 00:28:58,172
+♪ I'm on my own ♪
+
+646
+00:28:58,172 --> 00:29:00,839
+♪ Bitch, I'm on my own ♪
+
+647
+00:29:00,839 --> 00:29:02,672
+♪ I'm on my own ♪
+
+648
+00:29:02,672 --> 00:29:04,422
+♪ Yeah, yeah, yeah ♪
+
+649
+00:29:04,422 --> 00:29:06,756
+♪ Drinks been paid for
+for that night ♪
+
+650
+00:29:06,756 --> 00:29:09,005
+♪ No dimes spent,
+you know that's right ♪
+
+651
+00:29:09,005 --> 00:29:11,505
+♪ Got a couple thick chicks
+that been on my side ♪
+
+652
+00:29:11,505 --> 00:29:14,005
+♪ Got a couple in the club
+done caught my eye ♪
+
+653
+00:29:14,005 --> 00:29:15,422
+♪ See you later ♪
+
+654
+00:29:15,422 --> 00:29:16,922
+♪ On my own ♪
+
+655
+00:29:18,130 --> 00:29:19,963
+♪ On my own,
+on my own ♪
+
+656
+00:29:19,963 --> 00:29:22,630
+♪ On my own,
+see you later ♪
+
+657
+00:29:22,630 --> 00:29:24,797
+♪ Said, "Bitch,
+I'm on my own" ♪
+
+658
+00:29:24,797 --> 00:29:27,088
+♪ I'll see you later ♪
+
+659
+00:29:27,088 --> 00:29:29,630
+♪ I said, "Bitch,
+I'm on my own" ♪
+
+660
+00:29:29,630 --> 00:29:32,422
+♪ Said I might
+see you later ♪
+
+661
+00:29:32,422 --> 00:29:35,005
+♪ On my own ♪
+
+662
+00:29:35,005 --> 00:29:37,130
+♪ Bye-bye,
+see you later ♪
+
+663
+00:29:37,130 --> 00:29:39,505
+♪ Bitch,
+I'm on my own ♪
+
+664
+00:29:39,505 --> 00:29:41,963
+♪ Bye-bye,
+see you later ♪
+
+665
+00:29:41,963 --> 00:29:44,630
+♪ Bitch,
+I'm on my own ♪
+
+666
+00:29:44,630 --> 00:29:47,088
+♪ Bye-bye, see you later ♪
+
+667
+00:29:47,088 --> 00:29:49,172
+♪ Bitch, I'm on my own ♪
+
+668
+00:29:49,172 --> 00:29:51,672
+♪ Bye-bye, see you later ♪
+
+669
+00:29:56,088 --> 00:29:57,839
+So in building this
+peer-to-peer internet,
+
+670
+00:29:58,088 --> 00:30:00,213
+-uh...
+-Everything okay?
+
+671
+00:30:00,213 --> 00:30:01,714
+I don't know. Is it?
+
+672
+00:30:01,714 --> 00:30:03,339
+Regular transfusions
+of the blood
+
+673
+00:30:03,339 --> 00:30:04,672
+of a physically fit donor
+
+674
+00:30:04,672 --> 00:30:06,881
+can significantly retard
+the aging process.
+
+675
+00:30:06,881 --> 00:30:08,839
+And Bryce is
+the picture of health.
+
+676
+00:30:08,839 --> 00:30:10,839
+He looks like
+a Nazi propaganda poster.
+
+677
+00:30:10,839 --> 00:30:11,839
+Oh.
+
+678
+00:30:13,213 --> 00:30:15,088
+Tequila shots
+at a baby shower.
+
+679
+00:30:15,088 --> 00:30:16,922
+Monica, this is not
+a baby shower.
+
+680
+00:30:16,922 --> 00:30:17,881
+This is a coup.
+
+681
+00:30:17,881 --> 00:30:19,339
+Get in before you get cut.
+
+682
+00:30:19,339 --> 00:30:20,505
+What are you talking about?
+
+683
+00:30:20,797 --> 00:30:22,505
+You said it yourself.
+You either bro down,
+
+684
+00:30:22,505 --> 00:30:23,505
+or you go down.
+
+685
+00:30:24,005 --> 00:30:26,005
+I didn't say anything
+close to that.
+
