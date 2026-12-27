@@ -1,0 +1,2364 @@
+﻿1
+00:00:06,840 --> 00:00:08,383
+Both my credit cards got shut down.
+
+2
+00:00:08,466 --> 00:00:10,385
+Everything was in those two accounts.
+
+3
+00:00:10,468 --> 00:00:11,469
+All our money tied up?
+
+4
+00:00:11,553 --> 00:00:12,554
+They've frozen it all.
+
+5
+00:00:12,637 --> 00:00:14,305
+-[Nick] Was it Stroud? -Well, it had to be, right?
+
+6
+00:00:14,389 --> 00:00:17,225
+You can't sell. I figured out how to get to a 100 million.
+
+7
+00:00:17,308 --> 00:00:18,393
+It's called "SELF."
+
+8
+00:00:18,476 --> 00:00:20,478
+The entire suite of services everybody's working on,
+
+9
+00:00:20,562 --> 00:00:22,731
+rolled into one app, powered by our network,
+
+10
+00:00:22,814 --> 00:00:24,357
+and that app is called SELF.
+
+11
+00:00:25,191 --> 00:00:26,401
+[Izzy speaking Spanish] I need WiFi.
+
+12
+00:00:26,484 --> 00:00:27,944
+You're Izzy Morales.
+
+13
+00:00:28,570 --> 00:00:29,404
+No.
+
+14
+00:00:30,113 --> 00:00:32,073
+Come to my shop, meet my team.
+
+15
+00:00:32,157 --> 00:00:34,534
+We have something like ArakNet.
+
+16
+00:00:34,617 --> 00:00:36,369
+[arguing]
+
+17
+00:00:38,079 --> 00:00:39,330
+[in English] Shit!
+
+18
+00:00:40,123 --> 00:00:42,667
+Special Agent Rebecca Stroud, National Security Agency.
+
+19
+00:00:42,751 --> 00:00:44,085
+-[gunshot] -[soldier] Contact!
+
+20
+00:00:44,919 --> 00:00:46,421
+[in Spanish] Where are the canisters?
+
+21
+00:00:47,213 --> 00:00:49,174
+[in English] Yo. We found something.
+
+22
+00:00:49,257 --> 00:00:53,094
+Your network is fomenting terrorist activity and illicit crime.
+
+23
+00:00:53,887 --> 00:00:57,182
+-[Stella] You sure about this? -The whole company will go down.
+
+24
+00:00:57,849 --> 00:00:58,683
+Okay.
+
+25
+00:01:00,852 --> 00:01:02,687
+[Scratch] ArakNet's done gone cold.
+
+26
+00:01:02,771 --> 00:01:04,189
+-Dead cold. -Damn.
+
+27
+00:01:04,272 --> 00:01:05,774
+We have five days of liquidity
+
+28
+00:01:05,857 --> 00:01:08,109
+before we start defaulting on paying our employees.
+
+29
+00:01:08,193 --> 00:01:09,069
+Where's everyone?
+
+30
+00:01:09,736 --> 00:01:11,362
+I think they quit, right?
+
+31
+00:01:43,978 --> 00:01:46,105
+[gas hissing]
+
+32
+00:01:57,450 --> 00:01:59,869
+[breathing heavily]
+
+33
+00:02:02,413 --> 00:02:04,415
+[indistinct speech on laptop]
+
+34
+00:02:29,691 --> 00:02:30,900
+[exhales nervously]
+
+35
+00:02:57,969 --> 00:02:58,887
+[gasps]
+
+36
+00:03:00,597 --> 00:03:02,599
+[panting]
+
+37
+00:03:08,396 --> 00:03:09,606
+[fabric tears]
+
+38
+00:03:25,121 --> 00:03:27,540
+[panting, gagging]
+
+39
+00:03:45,975 --> 00:03:47,977
+[theme music playing]
+
+40
+00:04:24,931 --> 00:04:26,349
+-Hi. Claudia? -Nick? Yeah.
+
+41
+00:04:26,432 --> 00:04:27,433
+-Hi, nice to meet you. -Nice to meet you.
+
+42
+00:04:27,517 --> 00:04:28,559
+Have a seat, please.
+
+43
+00:04:28,643 --> 00:04:30,228
+-Thank you. Yeah. -Thank you for coming.
+
+44
+00:04:30,603 --> 00:04:31,521
+What have you heard?
+
+45
+00:04:31,604 --> 00:04:35,942
+I'm just a little hesitant because I've heard some talk out there about ArakNet,
+
+46
+00:04:36,025 --> 00:04:37,777
+and it seems like it's a risky place to be.
+
+47
+00:04:37,860 --> 00:04:39,570
+It is. It's a very risky place to be.
+
+48
+00:04:39,654 --> 00:04:42,615
+But wait until you hear about our new product, it's called SELF.
+
+49
+00:04:42,699 --> 00:04:44,867
+And I heard you just got an offer from Facebook.
+
+50
+00:04:44,951 --> 00:04:45,952
+Yeah.
+
+51
+00:04:46,035 --> 00:04:47,829
+Well, look, Facebook's had its own share of issues.
+
+52
+00:04:47,912 --> 00:04:49,706
+I believe you know that, I certainly know it.
+
+53
+00:04:49,789 --> 00:04:50,832
+But I'm going to tell you something.
+
+54
+00:04:50,915 --> 00:04:52,875
+Being on the bleeding edge of tech, that's exhausting.
+
+55
+00:04:52,959 --> 00:04:56,004
+More than once, I've thought, "Hey, where's my offer from Facebook?"
+
+56
+00:04:56,087 --> 00:04:58,298
+And then I got one and then I turned it down. Here's why…
+
+57
+00:04:58,381 --> 00:04:59,841
+-Hi, how are you? -How are you?
+
+58
+00:05:00,258 --> 00:05:01,884
+-However you want it. Let's not… -Good to see you.
+
+59
+00:05:01,968 --> 00:05:02,927
+This is going to sound cliche,
+
+60
+00:05:03,011 --> 00:05:04,637
+but going in everyday
+
+61
+00:05:04,721 --> 00:05:06,306
+to create something like SELF,
+
+62
+00:05:06,389 --> 00:05:08,099
+to actually shape the future
+
+63
+00:05:08,182 --> 00:05:10,351
+and manifest change.
+
+64
+00:05:10,435 --> 00:05:11,811
+And it doesn't have to be here,
+
+65
+00:05:11,894 --> 00:05:13,021
+but if you get that opportunity,
+
+66
+00:05:13,104 --> 00:05:14,939
+it's gonna sound like a cliche, do it.
+
+67
+00:05:15,023 --> 00:05:16,607
+You won't be sorry, I promise.
+
+68
+00:05:16,691 --> 00:05:17,900
+Do not run away from it.
+
+69
+00:05:17,984 --> 00:05:21,529
+Because I will tell you, I am not sleepwalking through my career.
+
+70
+00:05:21,612 --> 00:05:23,323
+I am not sleepwalking through my career.
+
+71
+00:05:23,406 --> 00:05:24,991
+I am not sleepwalking through my career.
+
+72
+00:05:25,074 --> 00:05:26,617
+I'm not just sleepwalking through my career.
+
+73
+00:05:26,701 --> 00:05:28,661
+I'm not sleepwalking through my career.
+
+74
+00:05:28,745 --> 00:05:30,621
+I am wide awake.
+
+75
+00:05:30,997 --> 00:05:31,914
+You in?
+
+76
+00:05:32,540 --> 00:05:33,374
+I'm in.
+
+77
+00:05:33,458 --> 00:05:34,417
+Yeah, let's do it.
+
+78
+00:05:34,500 --> 00:05:35,543
+-All right. -Thank you.
+
+79
+00:05:35,626 --> 00:05:37,545
+-Let's do it. -You're not going to be sorry.
+
+80
+00:05:37,628 --> 00:05:38,463
+Thanks a lot.
+
+81
+00:05:38,546 --> 00:05:40,048
+We're going to put you to work.
+
+82
+00:05:55,855 --> 00:05:58,274
+[all chatting in Spanish]
+
+83
+00:06:31,808 --> 00:06:33,101
+What do you think?
+
+84
+00:06:36,813 --> 00:06:38,439
+You don't have to do that.
+
+85
+00:06:39,607 --> 00:06:41,025
+Somebody has to do it.
+
+86
+00:06:48,366 --> 00:06:49,575
+[Ferdinand] Bueno.
+
+87
+00:06:58,417 --> 00:06:59,627
+Too easy.
+
+88
+00:07:02,922 --> 00:07:04,132
+I won.
+
+89
+00:07:04,757 --> 00:07:06,175
+-I let you win. -Uh-huh.
+
+90
+00:07:07,885 --> 00:07:08,970
+Asshole.
+
+91
+00:07:12,265 --> 00:07:14,267
+Am I still invited to your mom's house?
+
+92
+00:07:18,312 --> 00:07:19,397
+Of course.
+
+93
+00:07:28,030 --> 00:07:29,949
+What if your mom doesn't like me?
+
+94
+00:07:31,033 --> 00:07:32,535
+You gonna dump me?
+
+95
+00:07:33,453 --> 00:07:34,662
+She's gonna love you.
+
+96
+00:07:37,623 --> 00:07:39,917
+I've never been good with introductions.
+
+97
+00:07:40,585 --> 00:07:42,378
+You've been introduced many times?
+
+98
+00:07:42,462 --> 00:07:43,546
+Never!
+
+99
+00:07:44,130 --> 00:07:45,214
+No.
+
+100
+00:07:46,090 --> 00:07:48,176
+[all chattering in Spanish]
+
+101
+00:07:48,259 --> 00:07:50,052
+[salsa playing on stereo]
+
+102
+00:07:52,388 --> 00:07:54,807
+Hola, hola! Buenas noches.
+
+103
+00:07:55,933 --> 00:07:58,352
+[continues in Spanish]
+
+104
+00:08:00,438 --> 00:08:01,981
+Finally, you arrived.
+
+105
+00:08:02,064 --> 00:08:04,358
+Deal with your nephew, he's driving me crazy!
+
+106
+00:08:04,442 --> 00:08:05,985
+Wait, wait…
+
+107
+00:08:06,068 --> 00:08:08,112
+I want you to meet Isabelle.
+
+108
+00:08:09,155 --> 00:08:10,406
+Ah, Isabelle.
+
+109
+00:08:10,490 --> 00:08:12,658
+I've been dying to meet you.
+
+110
+00:08:12,742 --> 00:08:14,744
+A pleasure to meet you.
+
+111
+00:08:15,786 --> 00:08:18,998
+This is Ariel and Juan.
+
+112
+00:08:19,081 --> 00:08:20,374
+Y'know… the family.
+
+113
+00:08:20,458 --> 00:08:23,294
+I've been telling Fer to bring you for ages.
+
+114
+00:08:23,377 --> 00:08:25,630
+I know… I've just been busy.
+
+115
+00:08:25,713 --> 00:08:28,883
+Busy busy. Look what she brought you.
+
+116
+00:08:29,425 --> 00:08:32,428
+Thank you! We'll have a toast.
+
+117
+00:08:33,429 --> 00:08:34,555
+Basta, basta.
+
+118
+00:08:35,765 --> 00:08:37,892
+[all chattering indistinctly]
+
+119
+00:09:11,092 --> 00:09:12,677
+What do think of the stew?
+
+120
+00:09:13,719 --> 00:09:14,929
+Very good.
+
+121
+00:09:17,223 --> 00:09:19,600
+Fer said you work with computers?
+
+122
+00:09:19,684 --> 00:09:21,310
+-Big time. -Uh oh!
+
+123
+00:09:21,394 --> 00:09:24,188
+She's in Cuba to work with computers?
+
+124
+00:09:24,272 --> 00:09:25,856
+I don't recommend it.
+
+125
+00:09:26,440 --> 00:09:28,526
+Well, I do work with computers…
+
+126
+00:09:28,609 --> 00:09:31,320
+…but right now, I'm taking a break.
+
+127
+00:09:31,404 --> 00:09:34,824
+Well, if you want a break from computers…
+
+128
+00:09:34,907 --> 00:09:36,242
+…you came to the right place.
+
+129
+00:09:36,909 --> 00:09:38,828
+Yes… Well…
+
+130
+00:09:39,412 --> 00:09:40,621
+…here I am.
+
+131
+00:09:52,592 --> 00:09:54,594
+[dancehall playing on stereo]
+
+132
+00:10:08,024 --> 00:10:09,317
+-Hey. -Hey.
+
+133
+00:10:09,859 --> 00:10:10,860
+Yo.
+
+134
+00:10:10,943 --> 00:10:12,153
+Smells good.
+
+135
+00:10:12,653 --> 00:10:14,113
+Thanks for doing this here, y'all.
+
+136
+00:10:14,196 --> 00:10:15,489
+Sure. I love ribs.
+
+137
+00:10:15,573 --> 00:10:18,367
+This ain't the kind of thing that we can discuss in the office.
+
+138
+00:10:18,451 --> 00:10:19,660
+Not yet.
+
+139
+00:10:19,744 --> 00:10:21,203
+[Mara clears throat]
+
+140
+00:10:22,121 --> 00:10:23,831
+You wanted my boys off the network.
+
+141
+00:10:24,457 --> 00:10:25,666
+This the only way.
+
+142
+00:10:28,419 --> 00:10:30,838
+Uh, did you intervene?
+
+143
+00:10:37,470 --> 00:10:38,554
+I had to, bruh.
+
+144
+00:10:38,638 --> 00:10:40,848
+[sighs] Ronald, this goes against everything.
+
+145
+00:10:40,931 --> 00:10:41,932
+Says who?
+
+146
+00:10:42,016 --> 00:10:42,975
+Says you?
+
+147
+00:10:43,643 --> 00:10:44,644
+Says me?
+
+148
+00:10:45,269 --> 00:10:46,687
+We make the rules.
+
+149
+00:10:49,231 --> 00:10:51,067
+Yeah, so, this hood that we in,
+
+150
+00:10:52,068 --> 00:10:53,903
+you know who this hood belong to?
+
+151
+00:10:57,615 --> 00:11:00,201
+I used to run this hood.
+
+152
+00:11:00,284 --> 00:11:01,786
+And the only reason why I'm sitting here,
+
+153
+00:11:01,869 --> 00:11:03,788
+only reason why my zos is still free
+
+154
+00:11:03,871 --> 00:11:06,040
+is 'cause I kept 'em in check, and the police know that.
+
+155
+00:11:06,123 --> 00:11:07,291
+So, they stay the hell out.
+
+156
+00:11:07,375 --> 00:11:08,709
+Now, this Stroud girl,
+
+157
+00:11:09,168 --> 00:11:10,878
+even if we do shake her,
+
+158
+00:11:11,754 --> 00:11:13,214
+they just going to keep coming.
+
+159
+00:11:13,297 --> 00:11:14,298
+CIA.
+
+160
+00:11:14,632 --> 00:11:15,883
+DEA.
+
+161
+00:11:15,966 --> 00:11:17,134
+FBI.
+
+162
+00:11:17,218 --> 00:11:20,388
+Because the bigger we get, the more of them gonna come.
+
+163
+00:11:20,930 --> 00:11:22,014
+Unless
+
+164
+00:11:23,224 --> 00:11:24,725
+we do their job for them.
+
+165
+00:11:25,768 --> 00:11:27,061
+And we do it better.
+
+166
+00:11:28,646 --> 00:11:33,609
+If we can figure out a way for us to police the network ourselves,
+
+167
+00:11:34,193 --> 00:11:36,612
+that way, when bad shit happen, we just call Stroud.
+
+168
+00:11:36,695 --> 00:11:39,782
+"Just call Stroud"? That is a terrible idea.
+
+169
+00:11:39,865 --> 00:11:41,367
+-Just think about it. -No.
+
+170
+00:11:41,450 --> 00:11:42,368
+Shit.
+
+171
+00:11:42,451 --> 00:11:44,203
+How else they ever going to leave us alone?
+
+172
+00:11:44,286 --> 00:11:46,497
+I don't know, but we do not play God, ever.
+
+173
+00:11:46,580 --> 00:11:48,124
+Even though you clearly already did.
+
+174
+00:11:48,207 --> 00:11:49,625
+-It is a very slippery slope. -Maybe.
+
+175
+00:11:49,708 --> 00:11:51,168
+No, not maybe. It is.
+
+176
+00:11:51,252 --> 00:11:52,545
+And it goes against everything.
+
+177
+00:11:52,628 --> 00:11:54,213
+It is what our company is built on.
+
+178
+00:11:54,296 --> 00:11:56,674
+Bro, I hear you, all right?
+
+179
+00:11:56,757 --> 00:11:58,676
+But if we don't make some changes right now,
+
+180
+00:11:58,759 --> 00:12:00,469
+we getting to a point where we ain't going to exist.
+
+181
+00:12:00,553 --> 00:12:02,847
+Ronald, Ronnie, I love you, man, but listen,
+
+182
+00:12:02,930 --> 00:12:04,723
+a lot of big companies have had to deal with this.
+
+183
+00:12:04,807 --> 00:12:06,976
+If we even pretend to police ourselves,
+
+184
+00:12:07,059 --> 00:12:09,019
+in the eyes of the law and the public,
+
+185
+00:12:09,103 --> 00:12:12,523
+we are going to be responsible for everything that happens on the network.
+
+186
+00:12:17,111 --> 00:12:18,446
+Mara, what do you think?
+
+187
+00:12:18,529 --> 00:12:19,947
+You can't be buying into all this.
+
+188
+00:12:20,030 --> 00:12:22,032
+-Ronnie, I… -This shit could sink us.
+
+189
+00:12:24,994 --> 00:12:25,995
+[Mara] I…
+
+190
+00:12:28,456 --> 00:12:30,291
+I just don't see how it can work.
+
+191
+00:12:36,964 --> 00:12:39,216
+Hey, Nick, is this because it's a bad idea?
+
+192
+00:12:40,217 --> 00:12:42,678
+-Or is it because it's my idea? -What?
+
+193
+00:12:42,761 --> 00:12:45,723
+'Cause this shit right here is starting to feel real familiar.
+
+194
+00:12:45,806 --> 00:12:47,475
+This feels "familiar" to you? It's a…
+
+195
+00:12:47,558 --> 00:12:49,351
+Take my word, it's a terrible idea.
+
+196
+00:12:51,228 --> 00:12:52,897
+-Ron. -Don't be so sensitive.
+
+197
+00:12:54,273 --> 00:12:56,692
+It goes against everything we stand for.
+
+198
+00:13:00,070 --> 00:13:03,282
+[door opens, closes]
+
+199
+00:13:04,783 --> 00:13:07,912
+If anyone finds out about what he did, we're fucked.
+
+200
+00:13:11,248 --> 00:13:12,875
+[Stroud] He's not going to cave that easy,
+
+201
+00:13:12,958 --> 00:13:14,543
+I can see it in his eyes.
+
+202
+00:13:16,712 --> 00:13:18,714
+Yeah, we'll keep tightening the screws.
+
+203
+00:13:20,090 --> 00:13:22,510
+No, she's still MIA.
+
+204
+00:13:24,428 --> 00:13:26,430
+But we still need someone on the inside.
+
+205
+00:13:26,931 --> 00:13:30,434
+Yes, to feed us intel, but also to get us a backdoor.
+
+206
+00:13:33,229 --> 00:13:35,231
+No, I've got some good candidates.
+
+207
+00:13:36,774 --> 00:13:37,775
+All right.
+
+208
+00:13:53,374 --> 00:13:57,127
+Oh, God. Are you going sober on me?
+
+209
+00:13:57,836 --> 00:14:00,464
+Ulcer. I think.
+
+210
+00:14:00,714 --> 00:14:02,132
+I don't know. Something.
+
+211
+00:14:03,926 --> 00:14:06,053
+Bitch is squeezing me from all sides, man.
+
+212
+00:14:06,595 --> 00:14:09,098
+I should've choked her out at that table when I had the chance,
+
+213
+00:14:09,181 --> 00:14:10,808
+-would've been worth it. -[Kelly sighs]
+
+214
+00:14:16,689 --> 00:14:19,316
+Baby, you know what I'm about to say.
+
+215
+00:14:19,400 --> 00:14:22,027
+Oh, come on, Kel, not now, please.
+
+216
+00:14:22,111 --> 00:14:23,112
+There's no other good option.
+
+217
+00:14:23,195 --> 00:14:24,947
+Kel, I'm not going to cut and run, okay?
+
+218
+00:14:25,906 --> 00:14:27,950
+Those guys from Saginaw, they're watching me.
+
+219
+00:14:28,033 --> 00:14:29,869
+Everybody's watching me, right.
+
+220
+00:14:29,952 --> 00:14:31,579
+They're waiting for me to fall on my face.
+
+221
+00:14:32,079 --> 00:14:33,581
+They don't think I got it anymore.
+
+222
+00:14:33,998 --> 00:14:37,960
+Well, you're going to fall a lot harder if you let the NSA gut you first.
+
+223
+00:14:40,087 --> 00:14:43,299
+Look, your domestic money, it's just a temporary freeze,
+
+224
+00:14:43,382 --> 00:14:45,217
+but your off-shores,
+
+225
+00:14:45,301 --> 00:14:47,928
+all she's got to do is kick that intel to FinCEN,
+
+226
+00:14:48,304 --> 00:14:50,139
+you'll never see any of that money again.
+
+227
+00:14:52,725 --> 00:14:55,519
+Just take the loss on ArakNet.
+
+228
+00:14:55,603 --> 00:14:57,104
+Live to fight another day.
+
+229
+00:14:57,354 --> 00:14:59,982
+How many more days do I got, Kelly, come on, really?
+
+230
+00:15:00,065 --> 00:15:01,483
+I mean, all the shit I've put in my body,
+
+231
+00:15:01,567 --> 00:15:02,985
+how many more days do I got?
+
+232
+00:15:03,068 --> 00:15:04,361
+This is my last stand.
+
+233
+00:15:04,737 --> 00:15:06,155
+This is the hill I die on.
+
+234
+00:15:06,655 --> 00:15:07,865
+ArakNet!
+
+235
+00:15:11,035 --> 00:15:12,119
+Or bust.
+
+236
+00:15:17,041 --> 00:15:18,125
+[Wes sighs]
+
+237
+00:15:22,546 --> 00:15:24,048
+We could homestead the money.
+
+238
+00:15:24,506 --> 00:15:26,383
+Just like you did with the island after the crash.
+
+239
+00:15:26,467 --> 00:15:29,178
+We could consolidate it all into Florida real estate.
+
+240
+00:15:29,261 --> 00:15:31,305
+It wouldn't solve your cash flow issues at ArakNet,
+
+241
+00:15:31,388 --> 00:15:33,515
+but it would keep you safe from the Feds.
+
+242
+00:15:34,475 --> 00:15:37,019
+But I got $11 million I got to spread around.
+
+243
+00:15:38,062 --> 00:15:39,730
+Plenty of properties here in Miami.
+
+244
+00:15:40,731 --> 00:15:41,649
+Yeah.
+
+245
+00:15:42,191 --> 00:15:44,526
+But you're going to have to be really discreet.
+
+246
+00:15:44,610 --> 00:15:47,029
+I mean, you cannot go through the normal channels.
+
+247
+00:15:48,614 --> 00:15:49,615
+I know.
+
+248
+00:15:51,367 --> 00:15:52,451
+I got a guy.
+
+249
+00:15:58,499 --> 00:15:59,500
+[barks]
+
+250
+00:16:01,919 --> 00:16:04,046
+Piss off, kid, piss off. Piss off, kid.
+
+251
+00:16:04,129 --> 00:16:05,130
+Wesley, come on.
+
+252
+00:16:05,214 --> 00:16:06,715
+Your dog's trying to blow me over here.
+
+253
+00:16:06,799 --> 00:16:08,676
+Wesley. Come.
+
+254
+00:16:08,759 --> 00:16:10,427
+-Here, boy, here you go. -Wesley?
+
+255
+00:16:11,136 --> 00:16:12,972
+-You named your dog after me, man? -Good boy.
+
+256
+00:16:13,055 --> 00:16:16,725
+-No, no, it's a rescue, it came with the name. -Ah.
+
+257
+00:16:16,809 --> 00:16:18,686
+Go inside, boy. Go inside. There you go.
+
+258
+00:16:19,395 --> 00:16:20,479
+Crazy coincidence.
+
+259
+00:16:20,562 --> 00:16:21,981
+Come here, you son of a bitch.
+
+260
+00:16:35,202 --> 00:16:37,079
+You really did good for yourself, Haggie.
+
+261
+00:16:37,538 --> 00:16:38,747
+Yeah, it's all right.
+
+262
+00:16:38,831 --> 00:16:41,250
+I got it off foreclosure actually, after '08.
+
+263
+00:16:42,918 --> 00:16:44,545
+You're still in the business, yeah?
+
+264
+00:16:45,587 --> 00:16:48,007
+You never really get out of real estate in Southern Florida.
+
+265
+00:16:52,469 --> 00:16:54,304
+Come here. That's a good boy, Wesley.
+
+266
+00:16:55,264 --> 00:16:56,557
+Who's a good boy?
+
+267
+00:17:01,061 --> 00:17:02,146
+[horse snorts]
+
+268
+00:18:20,557 --> 00:18:21,809
+[speaking Spanish] How's your hand?
+
+269
+00:18:23,227 --> 00:18:24,311
+How's your face?
+
+270
+00:18:25,604 --> 00:18:26,814
+Why'd you come back?
+
+271
+00:18:34,446 --> 00:18:35,656
+I don't know.
+
+272
+00:18:38,700 --> 00:18:40,119
+Leave your stuff here.
+
+273
+00:18:40,202 --> 00:18:41,411
+I want to show you something.
+
+274
+00:18:50,462 --> 00:18:51,672
+[Diego] Lock it behind you.
+
+275
+00:18:51,964 --> 00:18:53,465
+[Izzy] Is this a bad area?
+
+276
+00:18:54,424 --> 00:18:56,343
+[Diego] No, there's no crime in Havana.
+
+277
+00:18:56,426 --> 00:18:58,846
+It's the police you have to worry about.
+
+278
+00:19:11,358 --> 00:19:12,359
+Yo.
+
+279
+00:19:14,945 --> 00:19:16,029
+Wait…
+
+280
+00:19:16,780 --> 00:19:17,865
+How did you…
+
+281
+00:19:17,948 --> 00:19:19,867
+She came back, like I told you she would.
+
+282
+00:19:21,285 --> 00:19:22,703
+Is she going to…
+
+283
+00:19:22,786 --> 00:19:25,873
+We're going to convince her to help us.
+
+284
+00:19:31,837 --> 00:19:35,507
+The white and black are phone and electrical.
+
+285
+00:19:35,591 --> 00:19:37,801
+The green and blue are…
+
+286
+00:19:37,885 --> 00:19:38,886
+[Izzy in English] Ethernet.
+
+287
+00:19:39,344 --> 00:19:40,345
+[in Spanish] Right, obviously.
+
+288
+00:19:40,429 --> 00:19:43,140
+They run from house to house.
+
+289
+00:19:43,223 --> 00:19:45,851
+Bunch of gamers, about 10 years back…
+
+290
+00:19:45,934 --> 00:19:48,937
+…started it so they could play StarCraft.
+
+291
+00:19:49,021 --> 00:19:53,025
+Now it's a black network called S-NET.
+
+292
+00:19:53,108 --> 00:19:56,778
+Do people use it just for gaming or other things?
+
+293
+00:19:57,779 --> 00:19:58,780
+Now…
+
+294
+00:19:58,864 --> 00:20:00,365
+…the network has many services.
+
+295
+00:20:00,449 --> 00:20:01,450
+There's chat…
+
+296
+00:20:02,242 --> 00:20:03,243
+Social media.
+
+297
+00:20:03,327 --> 00:20:05,078
+E-mail.
+
+298
+00:20:05,162 --> 00:20:07,581
+But it's slow.
+
+299
+00:20:08,415 --> 00:20:10,209
+We get packet collisions…
+
+300
+00:20:10,292 --> 00:20:12,002
+…double NAT errors.
+
+301
+00:20:13,295 --> 00:20:16,298
+It's so slow it's impossible to stream.
+
+302
+00:20:17,966 --> 00:20:21,553
+I want to create an encrypted WiFi network.
+
+303
+00:20:22,304 --> 00:20:24,723
+That's what the boys and I are working on.
+
+304
+00:20:25,474 --> 00:20:26,600
+[in English] Nanostations.
+
+305
+00:20:26,683 --> 00:20:29,770
+[in Spanish] Yes. Expanding S-Net throughout the province.
+
+306
+00:20:29,853 --> 00:20:31,647
+Why stop there?
+
+307
+00:20:31,730 --> 00:20:32,689
+With S-Net.
+
+308
+00:20:32,773 --> 00:20:35,400
+Why not unlimited Internet?
+
+309
+00:20:35,484 --> 00:20:36,902
+No surveillance. Free.
+
+310
+00:20:36,985 --> 00:20:39,238
+I'm talking about the Internet outside.
+
+311
+00:20:39,905 --> 00:20:41,573
+I'd do it if I could.
+
+312
+00:20:41,657 --> 00:20:42,741
+Alba 1.
+
+313
+00:20:43,408 --> 00:20:46,245
+The fiber-optic cable from Venezuela.
+
+314
+00:20:46,787 --> 00:20:48,205
+Yeah, I know, but…
+
+315
+00:20:48,789 --> 00:20:50,207
+…it's all shit.
+
+316
+00:20:50,874 --> 00:20:53,085
+That's just what the government wants you to think.
+
+317
+00:20:53,168 --> 00:20:55,337
+They want to keep it for themselves.
+
+318
+00:20:56,004 --> 00:20:57,339
+What are you trying to say?
+
+319
+00:20:57,422 --> 00:20:59,591
+I can tap into Alba 1.
+
+320
+00:20:59,675 --> 00:21:01,593
+I can bring ArakNet to the island.
+
+321
+00:21:15,399 --> 00:21:16,483
+[elevator dings]
+
+322
+00:21:26,535 --> 00:21:29,162
+…restrictions, regulations, stuff like that.
+
+323
+00:21:29,246 --> 00:21:32,457
+But the point is, we want to be able to…
+
+324
+00:21:36,044 --> 00:21:37,879
+We want to be able to… [continues indistinctly]
+
+325
+00:21:48,724 --> 00:21:51,018
+-[Mara] Okay, so, let's just… -[Ron knocks]
+
+326
+00:21:51,101 --> 00:21:52,394
+-Hey. -Morning.
+
+327
+00:21:52,477 --> 00:21:53,395
+Hey. Morning.
+
+328
+00:21:53,770 --> 00:21:56,273
+Stella, can I talk to Nick for a second?
+
+329
+00:21:58,442 --> 00:21:59,651
+[Nick] I'll come find you.
+
+330
+00:22:00,402 --> 00:22:01,903
+Yeah. Yeah, that's fine.
+
+331
+00:22:04,906 --> 00:22:05,991
+Excuse me.
+
+332
+00:22:14,166 --> 00:22:15,375
+Who are all those people?
+
+333
+00:22:18,420 --> 00:22:19,504
+Those are our new hires.
+
+334
+00:22:19,921 --> 00:22:21,548
+-New hires? -Mm-hmm.
+
+335
+00:22:21,631 --> 00:22:24,426
+Hired by, uh, us.
+
+336
+00:22:24,509 --> 00:22:25,427
+Correct.
+
+337
+00:22:26,094 --> 00:22:27,512
+Paid with what exactly?
+
+338
+00:22:29,598 --> 00:22:30,599
+Gummy bears?
+
+339
+00:22:31,850 --> 00:22:32,851
+Nah.
+
+340
+00:22:33,310 --> 00:22:36,813
+We ain't got those 'cause we can't even afford to restock the damn kitchen.
+
+341
+00:22:37,731 --> 00:22:39,691
+How in the hell you think we going to pay for…
+
+342
+00:22:41,109 --> 00:22:43,153
+Six new hires?
+
+343
+00:22:43,236 --> 00:22:44,696
+Well, in fairness,
+
+344
+00:22:44,780 --> 00:22:47,449
+we cut 20 employees from the payroll last week,
+
+345
+00:22:47,532 --> 00:22:48,450
+so that freed up some funds.
+
+346
+00:22:48,533 --> 00:22:49,618
+You ain't cut shit, Nick.
+
+347
+00:22:49,701 --> 00:22:51,286
+They walked 'cause we weren't paying them.
+
+348
+00:22:51,369 --> 00:22:53,580
+And 'cause you was working them into the damn ground for free.
+
+349
+00:22:53,663 --> 00:22:54,623
+Does Jerry know about this?
+
+350
+00:22:54,706 --> 00:22:56,500
+'Cause there ain't no way Jerry know about this and he cool with it.
+
+351
+00:22:56,583 --> 00:22:58,710
+Well, no, Jerry knows, he, uh…
+
+352
+00:22:59,377 --> 00:23:00,754
+[clears throat] He quit, actually.
+
+353
+00:23:01,296 --> 00:23:02,714
+That's not true. I fired him.
+
+354
+00:23:02,798 --> 00:23:05,175
+Um… "Fire," that's harsh.
+
+355
+00:23:05,258 --> 00:23:07,385
+I didn't really fire him. What I said was,
+
+356
+00:23:07,803 --> 00:23:09,596
+"If you're not comfortable with what we're doing here,
+
+357
+00:23:09,679 --> 00:23:11,098
+you can go home and we'll understand."
+
+358
+00:23:11,181 --> 00:23:13,183
+I can't do this, man. I can't go on this way.
+
+359
+00:23:13,266 --> 00:23:14,392
+You trying to run shit without me.
+
+360
+00:23:14,476 --> 00:23:16,186
+I'm not trying to run anything without you.
+
+361
+00:23:16,269 --> 00:23:17,646
+Yes, you are, Nick, you wouldn't even hear my policing idea.
+
+362
+00:23:17,729 --> 00:23:20,607
+I'm trying to save this company from the brink of disaster.
+
+363
+00:23:20,690 --> 00:23:23,693
+Which I seem to be the only one doing anything about.
+
+364
+00:23:23,777 --> 00:23:26,446
+And I cannot launch SELF without those new hires.
+
+365
+00:23:26,530 --> 00:23:29,324
+You just trying to do like you always do,
+
+366
+00:23:29,407 --> 00:23:31,743
+and try to save all the goddamn glory for yourself.
+
+367
+00:23:31,827 --> 00:23:34,037
+I'm trying to do what is best for all of us.
+
+368
+00:23:34,121 --> 00:23:35,455
+[muffled shouting]
+
+369
+00:23:35,539 --> 00:23:37,791
+It's okay, they do this a lot.
+
+370
+00:23:37,874 --> 00:23:39,793
+It's fine. Just keep working.
+
+371
+00:23:40,127 --> 00:23:42,337
+I would have thought my co-CEO would've asked me
+
+372
+00:23:42,420 --> 00:23:44,214
+before breaking the golden rule of ArakNet.
+
+373
+00:23:44,297 --> 00:23:45,507
+Unique situation, bruh.
+
+374
+00:23:45,590 --> 00:23:48,135
+Interfering with the network, playing God.
+
+375
+00:23:48,218 --> 00:23:50,428
+It was a little more complicated than your ass might understand.
+
+376
+00:23:50,512 --> 00:23:52,931
+So is running a successful tech company.
+
+377
+00:24:28,758 --> 00:24:29,843
+[Wes grunts]
+
+378
+00:24:37,184 --> 00:24:38,560
+Jesus Christ.
+
+379
+00:24:38,643 --> 00:24:40,896
+Yeah, it's been on the market a while now.
+
+380
+00:24:41,438 --> 00:24:42,522
+You don't say.
+
+381
+00:24:43,106 --> 00:24:45,108
+Well, there's a lot of potential, you know.
+
+382
+00:24:45,192 --> 00:24:48,612
+You could keep it a golf course or whatever.
+
+383
+00:24:49,237 --> 00:24:50,906
+It's a mile from the ocean, Haggie.
+
+384
+00:24:50,989 --> 00:24:53,200
+The game has changed, Wes.
+
+385
+00:24:53,283 --> 00:24:55,619
+I mean, those places you used to move around,
+
+386
+00:24:55,702 --> 00:24:58,538
+I think they're out of your price range.
+
+387
+00:24:59,456 --> 00:25:00,540
+Mm-hmm.
+
+388
+00:25:01,249 --> 00:25:04,961
+Look, it's a great residential op,
+
+389
+00:25:05,045 --> 00:25:08,465
+or a premium development, a getaway from the city.
+
+390
+00:25:15,597 --> 00:25:16,681
+How much?
+
+391
+00:25:17,807 --> 00:25:19,017
+Nine and a half.
+
+392
+00:25:24,940 --> 00:25:26,566
+[sighs] All right, let's do it.
+
+393
+00:25:30,195 --> 00:25:31,529
+Hey, can I ask you something?
+
+394
+00:25:32,489 --> 00:25:33,323
+No.
+
+395
+00:25:34,741 --> 00:25:36,034
+Remember FinCEN?
+
+396
+00:25:36,451 --> 00:25:38,203
+Listen, they're coming down on everybody right now,
+
+397
+00:25:38,286 --> 00:25:39,955
+especially deals like this, really hard.
+
+398
+00:25:40,038 --> 00:25:41,998
+You don't want to mess with them, man.
+
+399
+00:25:42,082 --> 00:25:45,627
+I mean, if we're gonna do the thing that we used to do,
+
+400
+00:25:45,710 --> 00:25:49,214
+honestly, we got to take our time, we got to tread light,
+
+401
+00:25:49,297 --> 00:25:51,341
+we got to think about how we're moving the money,
+
+402
+00:25:51,424 --> 00:25:53,843
+-parcel it out… -Haggie, I love you.
+
+403
+00:25:54,427 --> 00:25:56,263
+Keep your nose out of my business.
+
+404
+00:25:56,346 --> 00:25:58,682
+You want to make a commission? Make the sale.
+
+405
+00:26:01,851 --> 00:26:03,061
+And do it fast.
+
+406
+00:26:32,841 --> 00:26:34,759
+-[in Spanish] Ready? -Yeah.
+
+407
+00:26:42,350 --> 00:26:44,269
+This is the main P.O.E. for Alba 1.
+
+408
+00:26:44,352 --> 00:26:45,437
+Exactly.
+
+409
+00:26:45,729 --> 00:26:47,647
+We'll need to run a patch from there.
+
+410
+00:26:49,816 --> 00:26:51,276
+Alberto can do our end.
+
+411
+00:26:51,359 --> 00:26:52,444
+Right.
+
+412
+00:26:52,944 --> 00:26:55,780
+[Diego] Ernesto will go there tonight and run the patch.
+
+413
+00:26:59,826 --> 00:27:01,161
+[siren approaching]
+
+414
+00:27:02,912 --> 00:27:03,997
+Pedrito.
+
+415
+00:27:07,417 --> 00:27:08,543
+Checking!
+
+416
+00:27:09,044 --> 00:27:10,128
+What's happening?
+
+417
+00:27:12,088 --> 00:27:13,173
+All clear.
+
+418
+00:27:15,175 --> 00:27:16,384
+It was nothing.
+
+419
+00:27:25,477 --> 00:27:26,478
+[Izzy] Okay, done.
+
+420
+00:27:27,020 --> 00:27:28,313
+Give this to Ernesto.
+
+421
+00:27:30,273 --> 00:27:31,733
+Alberto, come here!
+
+422
+00:27:32,442 --> 00:27:34,778
+We need to prep S-Net for the extra bandwidth.
+
+423
+00:27:34,861 --> 00:27:36,488
+Like this and this?
+
+424
+00:27:36,571 --> 00:27:37,697
+Yeah. Let's go!
+
+425
+00:27:58,802 --> 00:27:59,886
+Good!
+
+426
+00:28:08,895 --> 00:28:10,271
+Ready to go live?
+
+427
+00:28:10,355 --> 00:28:11,356
+[Izzy] Do it!
+
+428
+00:28:15,276 --> 00:28:16,486
+[in English] Come on. Come on…
+
+429
+00:28:17,862 --> 00:28:19,114
+[Alberto in Spanish] You guys doing it?
+
+430
+00:28:19,197 --> 00:28:20,407
+Alberto, come here.
+
+431
+00:28:20,490 --> 00:28:22,325
+[all exclaiming]
+
+432
+00:28:25,829 --> 00:28:28,915
+[Diego in English] Oh, yes, yes, yes, yes…
+
+433
+00:28:28,998 --> 00:28:30,500
+[all cheer]
+
+434
+00:28:39,968 --> 00:28:41,386
+[sniffles]
+
+435
+00:28:51,730 --> 00:28:52,939
+Mr. Mezza.
+
+436
+00:28:54,733 --> 00:28:55,734
+Yes.
+
+437
+00:28:55,817 --> 00:28:57,444
+Special Agent Rebecca Stroud.
+
+438
+00:28:59,988 --> 00:29:01,406
+Okay. Hello.
+
+439
+00:29:02,282 --> 00:29:03,700
+Doing okay there, Sal?
+
+440
+00:29:03,992 --> 00:29:05,827
+Yeah, just got a bad cold, you know.
+
+441
+00:29:10,165 --> 00:29:11,750
+Were you following me?
+
+442
+00:29:11,833 --> 00:29:13,042
+You're a smart kid.
+
+443
+00:29:14,669 --> 00:29:16,212
+Immigrant parents.
+
+444
+00:29:16,296 --> 00:29:17,797
+You got yourself a scholarship.
+
+445
+00:29:18,465 --> 00:29:21,176
+First college grad in your family, you love your country,
+
+446
+00:29:21,259 --> 00:29:22,761
+they must be real proud of you.
+
+447
+00:29:24,012 --> 00:29:27,265
+So, how'd you choose ArakNet
+
+448
+00:29:27,849 --> 00:29:30,268
+out of all the other major tech outfits?
+
+449
+00:29:33,480 --> 00:29:35,231
+I don't know, I'm just…
+
+450
+00:29:36,065 --> 00:29:37,484
+'Cause it was cool?
+
+451
+00:29:38,902 --> 00:29:41,070
+Yeah, maybe, it could be.
+
+452
+00:29:41,154 --> 00:29:43,072
+That's fine, they are cool.
+
+453
+00:29:43,406 --> 00:29:44,991
+And you wanted to be cool.
+
+454
+00:29:45,074 --> 00:29:46,993
+But you know what's even cooler?
+
+455
+00:29:48,119 --> 00:29:49,329
+Working for me.
+
+456
+00:29:52,916 --> 00:29:55,251
+Like NSA? Like official NSA?
+
+457
+00:29:55,752 --> 00:29:56,836
+Eventually, yes.
+
+458
+00:29:56,920 --> 00:29:59,506
+But I'd need you to hold on to that job you got at ArakNet
+
+459
+00:29:59,589 --> 00:30:01,508
+for a little bit longer if you catch my drift.
+
+460
+00:30:02,175 --> 00:30:05,970
+And I'm not going to sugarcoat it, it's going to be stressful.
+
+461
+00:30:06,054 --> 00:30:08,848
+I mean, you and I would have to work out a communication protocol.
+
+462
+00:30:08,932 --> 00:30:10,183
+And then you'd have to return to work
+
+463
+00:30:10,266 --> 00:30:12,393
+like this conversation never even happened.
+
+464
+00:30:13,812 --> 00:30:14,813
+Okay.
+
+465
+00:30:15,271 --> 00:30:16,272
+Okay.
+
+466
+00:30:17,524 --> 00:30:18,525
+Yeah.
+
+467
+00:30:19,567 --> 00:30:21,569
+Hey. Forget the generic.
+
+468
+00:30:22,862 --> 00:30:24,280
+You need the real deal.
+
+469
+00:30:26,366 --> 00:30:27,450
+Be in touch.
+
+470
+00:30:39,546 --> 00:30:40,755
+[sighs heavily]
+
+471
+00:30:40,839 --> 00:30:42,632
+[line ringing]
+
+472
+00:30:42,715 --> 00:30:44,342
+[on answering machine] Hey, this is Seymour Hagendorn.
+
+473
+00:30:44,425 --> 00:30:45,802
+I can't come to the phone right now.
+
+474
+00:30:45,885 --> 00:30:47,971
+So, please leave a message, and I'll get back to you.
+
+475
+00:30:48,054 --> 00:30:49,973
+[line ringing]
+
+476
+00:30:50,056 --> 00:30:51,599
+Hey, this is Seymour Hagendorn.
+
+477
+00:30:51,683 --> 00:30:53,017
+I can't come to the phone right now.
+
+478
+00:30:53,101 --> 00:30:54,143
+So, please leave a message…
+
+479
+00:30:54,227 --> 00:30:55,854
+[line ringing]
+
+480
+00:30:55,937 --> 00:30:57,188
+Hey, this is Seymour Hagendorn.
+
+481
+00:30:57,272 --> 00:30:58,648
+I can't come to the phone…
+
+482
+00:30:58,731 --> 00:30:59,858
+[line ringing]
+
+483
+00:30:59,941 --> 00:31:01,025
+Hey, this is Seymour…
+
+484
+00:31:01,109 --> 00:31:02,819
+-[line ringing] -Hey, this is…
+
+485
+00:31:18,251 --> 00:31:19,669
+[floorboard creaking]
+
+486
+00:31:22,630 --> 00:31:23,840
+[speaking Spanish] Stayin' over?
+
+487
+00:31:25,550 --> 00:31:26,759
+You tell me.
+
+488
+00:31:27,886 --> 00:31:29,512
+Yeah. If you want.
+
+489
+00:31:36,895 --> 00:31:37,979
+[sighs]
+
+490
+00:31:40,648 --> 00:31:42,066
+Fer, what's wrong?
+
+491
+00:31:53,912 --> 00:31:55,538
+You gonna tell me what's wrong?
+
+492
+00:31:59,500 --> 00:32:01,920
+I got a text from Jose. He saw you with Diego.
+
+493
+00:32:09,677 --> 00:32:11,512
+-Are you screwing him? -No.
+
+494
+00:32:13,181 --> 00:32:14,390
+Of course not.
+
+495
+00:32:22,148 --> 00:32:23,650
+Then why were you with him?
+
+496
+00:32:31,199 --> 00:32:33,034
+Is this not enough for you?
+
+497
+00:33:13,366 --> 00:33:14,784
+[engine starts]
+
+498
+00:33:24,669 --> 00:33:26,671
+[rooster crowing]
+
+499
+00:33:51,654 --> 00:33:52,739
+[in Spanish] What?
+
+500
+00:33:58,786 --> 00:34:00,204
+Isabelle Morales?
+
+501
+00:34:01,039 --> 00:34:01,956
+I'm sorry, Izzy.
+
+502
+00:34:02,999 --> 00:34:04,584
+[in English] You little bitch.
+
+503
+00:34:04,667 --> 00:34:06,461
+[soldiers yelling]
+
+504
+00:34:21,976 --> 00:34:23,186
+[exclaiming in Spanish]
+
+505
+00:34:32,403 --> 00:34:33,321
+[soldier groans]
+
+506
+00:34:39,911 --> 00:34:40,745
+[speaking Spanish]
+
+507
+00:34:50,046 --> 00:34:51,881
+[men speaking distantly]
+
+508
+00:35:22,328 --> 00:35:23,746
+[door opens]
+
+509
+00:35:47,854 --> 00:35:49,272
+What are you doing here?
+
+510
+00:35:52,066 --> 00:35:53,151
+Leave.
+
+511
+00:35:55,111 --> 00:35:56,529
+Go back to your family.
+
+512
+00:35:58,281 --> 00:36:00,199
+I'm sure they miss you very much.
+
+513
+00:36:03,911 --> 00:36:04,996
+Tell me…
+
+514
+00:36:05,538 --> 00:36:08,958
+…who is your foreign contact?
+
+515
+00:36:14,213 --> 00:36:15,298
+I'm by myself.
+
+516
+00:36:17,633 --> 00:36:19,552
+You're an American citizen.
+
+517
+00:36:20,219 --> 00:36:21,846
+Don't make me do this.
+
+518
+00:36:23,347 --> 00:36:24,473
+I was trying to help.
+
+519
+00:36:25,850 --> 00:36:26,934
+[Izzy groans]
+
+520
+00:36:30,271 --> 00:36:32,148
+-[doorbell ringing] -Come on, open the door, Haggie.
+
+521
+00:36:32,231 --> 00:36:34,483
+I see your stupid car parked out front, come on!
+
+522
+00:36:36,110 --> 00:36:37,361
+You're not answering my calls,
+
+523
+00:36:37,445 --> 00:36:40,072
+I'm sending you text messages, I'm calling you.
+
+524
+00:36:40,156 --> 00:36:41,699
+This deal should've gone through by now,
+
+525
+00:36:41,782 --> 00:36:44,327
+but I am standing here, I'm feeling like somebody fucked me.
+
+526
+00:36:44,869 --> 00:36:47,288
+Haggie, did you fuck me?
+
+527
+00:36:48,247 --> 00:36:49,749
+You fucked yourself, Wes.
+
+528
+00:36:50,583 --> 00:36:53,169
+I told you that was too much money to move so fast.
+
+529
+00:36:53,711 --> 00:36:55,087
+FinCEN jumped all over it.
+
+530
+00:36:55,463 --> 00:36:56,422
+You talked to your guy, right?
+
+531
+00:36:56,505 --> 00:36:57,798
+-Your finance guy? -I did.
+
+532
+00:36:57,882 --> 00:36:59,258
+He thought it was a bad idea, too.
+
+533
+00:36:59,342 --> 00:37:00,551
+So, why didn't you listen to him?
+
+534
+00:37:00,635 --> 00:37:03,763
+You said it had to be fast, it had to be all at once.
+
+535
+00:37:03,846 --> 00:37:06,098
+-You didn't listen to me. -Hey.
+
+536
+00:37:06,724 --> 00:37:09,018
+Don't take that tone with me after you lost all my money.
+
+537
+00:37:09,101 --> 00:37:11,312
+I didn't lose your money, Wes, you lost your money.
+
+538
+00:37:11,395 --> 00:37:12,396
+Ah!
+
+539
+00:37:12,480 --> 00:37:15,149
+No, and, hey, maybe I would feel sorry for you or something,
+
+540
+00:37:15,233 --> 00:37:16,484
+but you know what,
+
+541
+00:37:16,567 --> 00:37:17,902
+maybe you deserve this, huh?
+
+542
+00:37:17,985 --> 00:37:20,738
+Maybe this is what you get after years of using people,
+
+543
+00:37:20,821 --> 00:37:22,031
+bullying people.
+
+544
+00:37:22,406 --> 00:37:24,033
+You think I liked going through life
+
+545
+00:37:24,116 --> 00:37:25,284
+without being able to make a fist?
+
+546
+00:37:25,368 --> 00:37:26,911
+Hey! Look at this. Look at this, huh?
+
+547
+00:37:26,994 --> 00:37:29,622
+See, see, no fist, no fist!
+
+548
+00:37:30,373 --> 00:37:32,250
+And you thought that shit was funny.
+
+549
+00:37:32,333 --> 00:37:35,836
+What kind of sociopath thinks it's funny to stick a fork in someone?
+
+550
+00:37:35,920 --> 00:37:38,464
+Huh? Oh! That's right. You.
+
+551
+00:37:38,547 --> 00:37:43,803
+You do because you are a sad, arrogant megalomaniac.
+
+552
+00:37:44,553 --> 00:37:46,472
+You know what? Maybe instead of jumping all over me,
+
+553
+00:37:46,555 --> 00:37:49,141
+you should just go on home and take a good, hard look in the mirror, huh?
+
+554
+00:37:49,225 --> 00:37:50,434
+Why don't you do that?
+
+555
+00:37:51,143 --> 00:37:52,561
+[dog barking in distance]
+
+556
+00:37:54,230 --> 00:37:55,314
+[gate closes]
+
+557
+00:37:59,443 --> 00:38:00,444
+[door slams]
+
+558
+00:38:07,493 --> 00:38:09,954
+[man on radio] And the thing is, before you launch your product out there,
+
+559
+00:38:10,037 --> 00:38:11,539
+-you got to commit to it. -[man 2] Absolutely.
+
+560
+00:38:11,622 --> 00:38:13,291
+[man 1] You got to have patience, dedication.
+
+561
+00:38:13,374 --> 00:38:15,042
+You cannot let your users down.
+
+562
+00:38:15,126 --> 00:38:18,462
+[man 2] Right. I mean, I heard they worked on the SELF app for, what, a couple of weeks?
+
+563
+00:38:18,546 --> 00:38:20,381
+Or, like, two months, maybe? I mean, that's nothing.
+
+564
+00:38:20,464 --> 00:38:22,508
+-You okay? -I'm fine.
+
+565
+00:38:23,009 --> 00:38:24,677
+[man 1] Exactly, it's…
+
+566
+00:38:24,760 --> 00:38:27,013
+[Nick] So that's a million new users.
+
+567
+00:38:27,096 --> 00:38:28,264
+[Mara] Almost a million.
+
+568
+00:38:28,347 --> 00:38:30,349
+[Ron] Most of those on day one.
+
+569
+00:38:32,601 --> 00:38:33,811
+It could still catch.
+
+570
+00:38:35,313 --> 00:38:36,939
+It's been a week, bruh.
+
+571
+00:38:38,149 --> 00:38:39,734
+Mara's campaign is still ramping up.
+
+572
+00:38:40,359 --> 00:38:41,777
+People haven't seen it yet.
+
+573
+00:38:41,861 --> 00:38:44,238
+[Mara] Nick, awareness is solid.
+
+574
+00:38:44,322 --> 00:38:46,282
+The click-through numbers are good.
+
+575
+00:38:46,365 --> 00:38:48,284
+People just aren't downloading it.
+
+576
+00:38:51,329 --> 00:38:52,413
+I think it's over.
+
+577
+00:38:53,331 --> 00:38:54,415
+No, it isn't.
+
+578
+00:38:56,125 --> 00:38:57,543
+Give people a chance to figure out…
+
+579
+00:38:57,626 --> 00:39:00,046
+[Wes] Look, kid, just stop.
+
+580
+00:39:01,047 --> 00:39:02,131
+Let's get it straight.
+
+581
+00:39:04,008 --> 00:39:06,010
+I bought into your SELF bullshit.
+
+582
+00:39:06,469 --> 00:39:08,512
+Now Stroud's all the way up my ass.
+
+583
+00:39:09,096 --> 00:39:10,097
+But lucky for you,
+
+584
+00:39:11,349 --> 00:39:12,975
+this company's all I got left.
+
+585
+00:39:15,102 --> 00:39:17,521
+[yells] All my chips are in the middle.
+
+586
+00:39:19,315 --> 00:39:20,733
+So, it's got to succeed.
+
+587
+00:39:21,067 --> 00:39:22,151
+It's just got to.
+
+588
+00:39:25,446 --> 00:39:26,655
+But if it doesn't,
+
+589
+00:39:29,116 --> 00:39:31,035
+there is going to be hell to pay.
+
+590
+00:39:33,537 --> 00:39:34,747
+Are we clear?
+
+591
+00:40:40,438 --> 00:40:42,440
+[upbeat music playing]
+
