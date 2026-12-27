@@ -1,0 +1,3040 @@
+﻿1
+00:00:01,084 --> 00:00:02,419
+NARRATOR: Previously on Boston Legal...
+
+2
+00:00:02,502 --> 00:00:06,047
+Clarice. You're applying for the assistant position?
+
+3
+00:00:06,131 --> 00:00:08,466
+I have skills.
+
+4
+00:00:08,550 --> 00:00:09,884
+-Are you okay? -I walk down the street,
+
+5
+00:00:09,968 --> 00:00:12,721
+anything I pass in pants, I want to have sex.
+
+6
+00:00:12,804 --> 00:00:15,015
+-How engaged are you? -Very.
+
+7
+00:00:15,098 --> 00:00:16,433
+It's called friends with benefits.
+
+8
+00:00:16,516 --> 00:00:19,144
+I have never had that kind of friend before.
+
+9
+00:00:19,227 --> 00:00:21,438
+-Let me see your underwear, Denise. -Get out.
+
+10
+00:00:21,521 --> 00:00:23,648
+-I hear you're in heat. -It seems so.
+
+11
+00:00:23,732 --> 00:00:26,317
+I'm taking you to Nimmo Bay. What are you doing in my bed?!
+
+12
+00:00:26,401 --> 00:00:28,528
+-Take you to my spa. -Almost as good as fishing.
+
+13
+00:00:28,611 --> 00:00:29,863
+-Who are we? -Denny Crane.
+
+14
+00:00:29,946 --> 00:00:30,989
+Alan Shore.
+
+15
+00:00:48,006 --> 00:00:49,924
+-Alan. -You sent for me, Shirley.
+
+16
+00:00:50,008 --> 00:00:51,760
+-I did. -I'm not surprised.
+
+17
+00:00:51,843 --> 00:00:54,512
+You've had that look about you all day,
+
+18
+00:00:54,596 --> 00:00:59,267
+showing a few cracks and creases in your wall de résistance.
+
+19
+00:00:59,350 --> 00:01:00,477
+Maybe I should Botox.
+
+20
+00:01:00,560 --> 00:01:03,521
+So you wait till after hours, then summon me,
+
+21
+00:01:03,605 --> 00:01:09,444
+no doubt to go spelunking into your darkest, most loving place.
+
+22
+00:01:09,819 --> 00:01:11,654
+Alan, this is Vanessa Walker.
+
+23
+00:01:12,864 --> 00:01:14,115
+Interesting to meet you.
+
+24
+00:01:14,616 --> 00:01:15,950
+She's from our New York office.
+
+25
+00:01:16,034 --> 00:01:17,911
+She's handled cases all over the country,
+
+26
+00:01:17,994 --> 00:01:20,997
+many of them high-profile, as is the one that starts Wednesday.
+
+27
+00:01:21,081 --> 00:01:25,794
+Right, and what does this have to do with me and you?
+
+28
+00:01:25,877 --> 00:01:28,421
+She's of the impression she can't win this trial.
+
+29
+00:01:28,505 --> 00:01:31,716
+That's not completely accurate. I said it was a long shot.
+
+30
+00:01:31,800 --> 00:01:35,178
+And she's come to me because, well, she's heard of you.
+
+31
+00:01:35,261 --> 00:01:37,806
+I've heard you're a bit of a miracle worker with the underdog.
+
+32
+00:01:38,181 --> 00:01:40,934
+I need somebody to first establish my client
+
+33
+00:01:41,017 --> 00:01:43,269
+as an underdog, not easy because she's a doctor,
+
+34
+00:01:43,353 --> 00:01:45,772
+and then keep her out of prison.
+
+35
+00:01:45,855 --> 00:01:47,315
+What did she do, your client?
+
+36
+00:01:47,398 --> 00:01:48,983
+She euthanized five patients.
+
+37
+00:01:50,026 --> 00:01:51,528
+-Allegedly. -I'm sure.
+
+38
+00:01:51,611 --> 00:01:54,072
+And she's going on trial here in Boston?
+
+39
+00:01:54,155 --> 00:01:55,907
+-New Orleans. -This would be a road trip.
+
+40
+00:01:55,990 --> 00:01:56,825
+Hmm.
+
+41
+00:01:56,908 --> 00:01:59,494
+Her hospital lost all services after Katrina hit.
+
+42
+00:01:59,577 --> 00:02:02,372
+She had five patients faced with very painful deaths
+
+43
+00:02:02,455 --> 00:02:03,957
+if she didn't do something, so...
+
+44
+00:02:04,040 --> 00:02:06,126
+The flight will get you in tomorrow at 4:00.
+
+45
+00:02:06,209 --> 00:02:08,461
+You'll be using an office of local counsel while there.
+
+46
+00:02:08,545 --> 00:02:10,255
+I just heard. New Orleans!
+
+47
+00:02:10,713 --> 00:02:12,382
+My penis is already packed.
+
+48
+00:02:13,424 --> 00:02:15,468
+Denny, I would love for you to join,
+
+49
+00:02:15,552 --> 00:02:18,555
+but this particular excursion is a rather serious one.
+
+50
+00:02:18,638 --> 00:02:21,015
+-Maybe you and I could go another time. -Are you nuts?
+
+51
+00:02:21,099 --> 00:02:23,059
+That damn tornado wiped out half the place.
+
+52
+00:02:23,143 --> 00:02:25,019
+There's no time like the present.
+
+53
+00:02:25,103 --> 00:02:27,313
+Alan, we must seize the hookers, uh, the day.
+
+54
+00:02:27,730 --> 00:02:29,190
+You know, Denny, technically,
+
+55
+00:02:29,274 --> 00:02:31,901
+it wasn't so much a tornado as a hurricane,
+
+56
+00:02:31,985 --> 00:02:34,237
+and you're holding a kazoo.
+
+57
+00:02:34,320 --> 00:02:36,531
+Not just any kazoo, a trombone kazoo.
+
+58
+00:02:36,614 --> 00:02:40,493
+A go-to-New-Orleans-under-the-pretext of-some-legal-case-to-play-
+
+59
+00:02:40,577 --> 00:02:43,413
+with-a-Dixieland-band kazoo.
+
+60
+00:02:43,496 --> 00:02:44,831
+I only have two plane tickets.
+
+61
+00:02:44,914 --> 00:02:46,624
+Oh, gee, and I only have a Gulfstream.
+
+62
+00:02:46,708 --> 00:02:49,419
+I think Denny wants to come, Vanessa.
+
+63
+00:02:49,502 --> 00:02:50,420
+Denny Crane.
+
+64
+00:02:51,546 --> 00:02:52,755
+Down on the bayou.
+
+65
+00:02:54,382 --> 00:02:57,552
+(theme music playing)
+
+66
+00:02:57,635 --> 00:02:59,012
+♪ Uh-huh ♪
+
+67
+00:03:02,015 --> 00:03:03,349
+♪ All right ♪
+
+68
+00:03:04,726 --> 00:03:06,227
+♪ Come on ♪
+
+69
+00:03:09,522 --> 00:03:11,482
+♪ Come on, all right ♪
+
+70
+00:03:11,566 --> 00:03:12,442
+♪ Well, yeah ♪
+
+71
+00:03:14,736 --> 00:03:15,904
+♪ Well, yeah ♪
+
+72
+00:03:22,076 --> 00:03:23,578
+♪ Outlaw ♪
+
+73
+00:03:26,164 --> 00:03:30,210
+♪ This time I'm walkin' to New Orleans ♪
+
+74
+00:03:32,754 --> 00:03:36,132
+♪ I'm walkin' to New Orleans ♪
+
+75
+00:03:37,717 --> 00:03:41,221
+♪ I'm gonna need two pair of shoes ♪
+
+76
+00:03:41,304 --> 00:03:44,265
+♪ When I get through walkin' these blues ♪
+
+77
+00:03:44,349 --> 00:03:48,102
+♪ When I get back to New Orleans ♪
+
+78
+00:03:50,605 --> 00:03:53,942
+♪ I'm walkin' to New Orleans ♪
+
+79
+00:03:54,317 --> 00:03:58,112
+The hospital was becoming toxic from human waste piling up,
+
+80
+00:03:58,196 --> 00:03:59,572
+rotting corpses.
+
+81
+00:04:00,865 --> 00:04:04,535
+-What about the five patients who died? -They were in very bad shape.
+
+82
+00:04:05,328 --> 00:04:08,414
+I scrounged up some sedatives that the looters hadn't taken,
+
+83
+00:04:09,123 --> 00:04:12,085
+and I gave them enough to induce sleep.
+
+84
+00:04:13,544 --> 00:04:15,463
+I did what I could to manage their pain.
+
+85
+00:04:15,922 --> 00:04:18,549
+(whispering) Alan, is this gonna take long?
+
+86
+00:04:25,056 --> 00:04:26,975
+(in low voice) Denny, this is the client.
+
+87
+00:04:27,058 --> 00:04:29,018
+-The trial starts tomorrow. -I know.
+
+88
+00:04:31,396 --> 00:04:32,689
+But I feel ready. Don't you?
+
+89
+00:04:35,066 --> 00:04:39,070
+Tell you what, why don't you head over to Bourbon Street, check us in,
+
+90
+00:04:39,153 --> 00:04:40,613
+and I'll meet you there?
+
+91
+00:04:40,697 --> 00:04:42,073
+All right.
+
+92
+00:04:42,156 --> 00:04:45,368
+And if I'm not there, I'm, uh, out, uh, you know...
+
+93
+00:04:45,451 --> 00:04:48,162
+-Seizing the day. -(chuckles) Right! Shh!
+
+94
+00:04:52,125 --> 00:04:55,378
+Denny's going to get a jump on some... research.
+
+95
+00:04:55,461 --> 00:04:56,629
+(door closes)
+
+96
+00:04:58,131 --> 00:05:02,427
+Dr. Follette, when doctors induce a patient's death,
+
+97
+00:05:02,510 --> 00:05:06,055
+they tend to say they're managing pain.
+
+98
+00:05:06,639 --> 00:05:09,642
+I understand that. No doubt a jury will.
+
+99
+00:05:10,476 --> 00:05:12,687
+The problem here is
+
+100
+00:05:13,313 --> 00:05:17,817
+our whole case comes down to your moral integrity.
+
+101
+00:05:18,151 --> 00:05:23,489
+It would therefore be my advice to just come clean with the jury
+
+102
+00:05:23,573 --> 00:05:27,201
+and admit you euthanized some suffering patients.
+
+103
+00:05:29,078 --> 00:05:31,039
+I managed their pain.
+
+104
+00:05:47,930 --> 00:05:49,640
+(telephone ringing)
+
+105
+00:05:50,808 --> 00:05:53,311
+My phone keeps making that ringing noise,
+
+106
+00:05:53,394 --> 00:05:55,772
+-and there's nobody there to pick it up. -Sorry.
+
+107
+00:05:56,689 --> 00:05:59,317
+-Clarence, what are you doing? -Just reading. I'll get back.
+
+108
+00:06:00,193 --> 00:06:02,820
+You're reading up on Title IX cases?
+
+109
+00:06:03,321 --> 00:06:06,157
+You've been doing that all week. What is going on?
+
+110
+00:06:07,784 --> 00:06:10,787
+I, uh, got kicked out of my gym.
+
+111
+00:06:12,872 --> 00:06:14,165
+It's an all-girls gym.
+
+112
+00:06:15,166 --> 00:06:16,459
+I started going, you know,
+
+113
+00:06:16,542 --> 00:06:20,171
+as me instead of Clarice, and I got expelled.
+
+114
+00:06:20,380 --> 00:06:22,507
+Well, if it's an all-girls gym--
+
+115
+00:06:23,633 --> 00:06:25,635
+They knew Clarice was really...
+
+116
+00:06:27,678 --> 00:06:30,556
+So I think I should have some kind of estoppal claim.
+
+117
+00:06:31,432 --> 00:06:32,266
+All my friends...
+
+118
+00:06:36,562 --> 00:06:37,980
+I'm lonely as Clarence.
+
+119
+00:06:39,774 --> 00:06:40,733
+I want to sue.
+
+120
+00:06:40,817 --> 00:06:43,528
+But it's an all-girls gym.
+
+121
+00:06:44,862 --> 00:06:45,988
+I want to sue.
+
+122
+00:06:47,407 --> 00:06:48,574
+(sighs)
+
+123
+00:06:55,331 --> 00:06:58,209
+So, Denise, any New Year's resolutions?
+
+124
+00:06:58,292 --> 00:06:59,836
+-None. You? -Three, actually.
+
+125
+00:06:59,919 --> 00:07:02,922
+Eat right, exercise more, date you.
+
+126
+00:07:03,923 --> 00:07:06,384
+-I'm sorry. What was that last one? -Date you.
+
+127
+00:07:06,467 --> 00:07:08,803
+I think enough time has elapsed since Daniel Post's death.
+
+128
+00:07:10,430 --> 00:07:11,431
+Thoughts?
+
+129
+00:07:13,724 --> 00:07:15,351
+Uh, okay.
+
+130
+00:07:15,435 --> 00:07:17,728
+-First, and don't take this the wrong way. -Okay.
+
+131
+00:07:17,812 --> 00:07:19,105
+I don't like you.
+
+132
+00:07:21,941 --> 00:07:23,151
+-Not at all? -Not really.
+
+133
+00:07:23,234 --> 00:07:24,402
+Oh.
+
+134
+00:07:25,027 --> 00:07:27,864
+Well, most of the women I date don't like me, actually,
+
+135
+00:07:27,947 --> 00:07:30,450
+at least not at the beginning or the end,
+
+136
+00:07:31,117 --> 00:07:33,244
+but there is a middle part when things are great.
+
+137
+00:07:34,495 --> 00:07:38,166
+Think on it, sleep on it, pray on it. Let me know.
+
+138
+00:07:45,089 --> 00:07:47,592
+It's an all-girls gym.
+
+139
+00:07:47,675 --> 00:07:49,802
+Are you saying all these years
+
+140
+00:07:49,886 --> 00:07:51,888
+you thought Clarice was really a woman?
+
+141
+00:07:51,971 --> 00:07:55,349
+Yes. Maybe not biologically, but in every other way.
+
+142
+00:07:55,433 --> 00:07:58,686
+So you've known all along that you've been dealing with a biological male?
+
+143
+00:07:59,145 --> 00:08:01,647
+Look, we all love Clarice,
+
+144
+00:08:01,731 --> 00:08:04,025
+and as long as the male thing wasn't waved in our faces...
+
+145
+00:08:04,108 --> 00:08:06,027
+But when he shows up as a man...
+
+146
+00:08:06,110 --> 00:08:07,737
+So what? What's changed?
+
+147
+00:08:07,820 --> 00:08:09,906
+Well, what's changed is we'd have to let all men in.
+
+148
+00:08:10,490 --> 00:08:14,744
+He has been a member of this club, a valued member, for seven years.
+
+149
+00:08:14,952 --> 00:08:18,581
+You can't expect him to forfeit that just because he changed his appearance.
+
+150
+00:08:19,081 --> 00:08:19,916
+Well, I'm sorry.
+
+151
+00:08:20,291 --> 00:08:22,418
+Well, then, we're suing you.
+
+152
+00:08:23,085 --> 00:08:26,005
+-On what grounds? -Gender discrimination.
+
+153
+00:08:34,764 --> 00:08:38,559
+("When the Saints Go Marching In" playing)
+
+154
+00:08:48,402 --> 00:08:50,905
+I should have known. Trombone section.
+
+155
+00:08:51,822 --> 00:08:54,659
+(playing continues)
+
+156
+00:09:01,791 --> 00:09:02,792
+This way.
+
+157
+00:09:05,461 --> 00:09:08,631
+So what's Louisiana's pulse on assisted suicide?
+
+158
+00:09:08,881 --> 00:09:09,966
+Lousy.
+
+159
+00:09:10,049 --> 00:09:11,884
+The state is overwhelmingly against it,
+
+160
+00:09:11,968 --> 00:09:14,720
+and even if we tried to convince the jury on that issue,
+
+161
+00:09:15,137 --> 00:09:16,347
+we have another problem.
+
+162
+00:09:16,430 --> 00:09:17,306
+Me?
+
+163
+00:09:17,848 --> 00:09:21,644
+-Is everything always about you? -Shirley didn't tell you that part?
+
+164
+00:09:22,103 --> 00:09:24,814
+These patients didn't ask to die.
+
+165
+00:09:26,148 --> 00:09:28,609
+-What do you mean? -They wanted to be rescued.
+
+166
+00:09:28,693 --> 00:09:31,696
+They didn't ask to be pain-managed to another place.
+
+167
+00:09:31,779 --> 00:09:33,781
+There was no request on anyone's part
+
+168
+00:09:33,864 --> 00:09:35,324
+to be put out of one's misery?
+
+169
+00:09:35,408 --> 00:09:37,410
+No, these patients were either in too much pain
+
+170
+00:09:37,493 --> 00:09:39,912
+or too incoherent to make any request.
+
+171
+00:09:40,997 --> 00:09:41,956
+You didn't tell me this.
+
+172
+00:09:42,373 --> 00:09:43,916
+Well, I'm telling you now.
+
+173
+00:09:45,751 --> 00:09:48,462
+Vanessa, you need to round up some doctors who will say
+
+174
+00:09:48,546 --> 00:09:50,131
+they would have done exactly what Dr. Follette did.
+
+175
+00:09:50,631 --> 00:09:52,592
+On what relevance can we admit them?
+
+176
+00:09:52,675 --> 00:09:55,511
+Standard of care. You'll think of something.
+
+177
+00:09:57,179 --> 00:10:00,266
+We could always call him, put him up there with his kazoo.
+
+178
+00:10:00,349 --> 00:10:01,892
+(playing wildly)
+
+179
+00:10:01,976 --> 00:10:04,645
+Find me those doctors, or we may have to.
+
+180
+00:10:05,438 --> 00:10:06,439
+Ready now!
+
+181
+00:10:06,522 --> 00:10:10,943
+(playing off-tune)
+
+182
+00:10:19,619 --> 00:10:22,580
+The cheapest and most efficient way to do this,
+
+183
+00:10:22,663 --> 00:10:25,291
+if you're still serious, is to get injunctive relief.
+
+184
+00:10:25,708 --> 00:10:29,337
+Assuming your goal isn't about the money, but to get back into the club.
+
+185
+00:10:29,795 --> 00:10:30,963
+-Am I right? -Yes.
+
+186
+00:10:31,047 --> 00:10:34,759
+Okay, we take Sandy's deposition.
+
+187
+00:10:34,842 --> 00:10:37,261
+Then we go into court, and we try and get an order.
+
+188
+00:10:37,887 --> 00:10:39,430
+But here's where it gets a little tricky.
+
+189
+00:10:39,889 --> 00:10:41,766
+The club has no duty to Clarence.
+
+190
+00:10:41,849 --> 00:10:43,809
+Clarice is the one who had the membership.
+
+191
+00:10:44,352 --> 00:10:46,729
+-What's the difference? -A big one, actually.
+
+192
+00:10:47,313 --> 00:10:49,940
+Bottom line, for the purpose of this lawsuit,
+
+193
+00:10:50,024 --> 00:10:53,235
+-you will have to be Clarice again. -Okay.
+
+194
+00:10:53,569 --> 00:10:56,113
+Do not be calling the defendant a "ho."
+
+195
+00:10:58,616 --> 00:11:00,368
+May I ask, do you not like me
+
+196
+00:11:00,451 --> 00:11:03,454
+because I come off as kind of a slick snake oil salesman?
+
+197
+00:11:03,537 --> 00:11:05,081
+No, I've made my peace with that.
+
+198
+00:11:05,164 --> 00:11:08,292
+Is it because I sometimes get a dopey Baby Huey expression on my face?
+
+199
+00:11:08,376 --> 00:11:09,502
+That's actually kind of cute.
+
+200
+00:11:09,710 --> 00:11:10,961
+So what is it then?
+
+201
+00:11:11,045 --> 00:11:12,421
+What, that's it? You're giving up?
+
+202
+00:11:12,505 --> 00:11:13,881
+-The way I dress? -No.
+
+203
+00:11:13,964 --> 00:11:15,466
+-My hair? -Getting closer.
+
+204
+00:11:15,549 --> 00:11:17,635
+-The Elvis sideburns? -Ding, ding, ding, ding, ding.
+
+205
+00:11:17,718 --> 00:11:19,762
+So that's it. You don't like me just because of my sideburns.
+
+206
+00:11:19,845 --> 00:11:21,222
+It's not just the sideburns.
+
+207
+00:11:21,847 --> 00:11:22,682
+My nasal voice?
+
+208
+00:11:23,891 --> 00:11:25,601
+What is it? I've covered all the biggies--
+
+209
+00:11:25,685 --> 00:11:28,396
+slick, cocky, dopey, narcissistic, nasally.
+
+210
+00:11:28,479 --> 00:11:29,689
+Oh, a lummox?
+
+211
+00:11:29,772 --> 00:11:31,982
+I think it's just the whole package.
+
+212
+00:11:34,527 --> 00:11:36,654
+-I'm good in bed. -(chuckles) That's a nice line.
+
+213
+00:11:36,737 --> 00:11:38,197
+No, seriously. I'm really good.
+
+214
+00:11:39,448 --> 00:11:43,202
+I've had women loathe me, yet still be unable to give up the sex.
+
+215
+00:11:52,086 --> 00:11:55,840
+The postmortem evidence revealed that five of the victims had died
+
+216
+00:11:55,923 --> 00:11:58,759
+from a combination of morphine and midazolam.
+
+217
+00:11:59,051 --> 00:12:01,178
+Now these drugs are both painkillers, are they not, doctor?
+
+218
+00:12:01,262 --> 00:12:05,057
+Yes, but administered together in high doses, they're lethal.
+
+219
+00:12:05,391 --> 00:12:07,393
+They would most certainly result in death.
+
+220
+00:12:07,476 --> 00:12:09,437
+So this didn't strike you as an accidental overdose?
+
+221
+00:12:09,520 --> 00:12:12,565
+No. In my opinion, the administer of these drugs intended
+
+222
+00:12:12,940 --> 00:12:14,358
+for those patients to die.
+
+223
+00:12:14,442 --> 00:12:18,112
+Well, now, doctor, to be fair, these were pretty dire circumstances.
+
+224
+00:12:18,195 --> 00:12:21,657
+Which is when a patient most needs to count on his doctor to fight for him.
+
+225
+00:12:22,032 --> 00:12:24,994
+There never comes a time when things get so tough
+
+226
+00:12:25,077 --> 00:12:27,121
+we just kill them.
+
+227
+00:12:28,706 --> 00:12:32,835
+Doctor, you're aware of just how dire the circumstances were
+
+228
+00:12:32,918 --> 00:12:35,504
+-in that hospital after Katrina hit. -Yes.
+
+229
+00:12:35,588 --> 00:12:40,509
+No electricity, no water, 100-degree heat, no ventilation.
+
+230
+00:12:40,593 --> 00:12:45,723
+Can you state to a medical certainty that those five patients were not terminal
+
+231
+00:12:46,056 --> 00:12:48,100
+under those horrid conditions?
+
+232
+00:12:48,184 --> 00:12:49,977
+They could have survived.
+
+233
+00:12:50,060 --> 00:12:52,271
+Seventeen other patients,
+
+234
+00:12:52,354 --> 00:12:55,733
+many of them far less sick, had already died of dehydration.
+
+235
+00:12:55,816 --> 00:12:57,067
+-Do you know that? -I do.
+
+236
+00:12:57,151 --> 00:12:59,695
+-In excruciating pain. -I wasn't there. I can't know.
+
+237
+00:12:59,779 --> 00:13:00,946
+You can't know?
+
+238
+00:13:01,030 --> 00:13:04,742
+Well, correct me if I'm wrong, but when a person dies of dehydration,
+
+239
+00:13:04,825 --> 00:13:09,371
+the tongue swells and cracks, the urine becomes highly concentrated
+
+240
+00:13:09,455 --> 00:13:11,415
+and burns out the bladder, while the stomach lining
+
+241
+00:13:11,499 --> 00:13:13,626
+dries up, causing uncontrollable retching.
+
+242
+00:13:13,709 --> 00:13:15,586
+Finally, the brain cells dry out,
+
+243
+00:13:16,003 --> 00:13:18,255
+and the patient convulses until their heart seizes.
+
+244
+00:13:18,339 --> 00:13:19,799
+-Is that about right? -Yes.
+
+245
+00:13:19,882 --> 00:13:21,425
+And what if a patient starves to death?
+
+246
+00:13:21,509 --> 00:13:23,677
+-Would that be equally as gruesome? -Probably.
+
+247
+00:13:23,761 --> 00:13:26,222
+-And sepsis? -It would also be painful.
+
+248
+00:13:26,305 --> 00:13:29,391
+Thank you. And, doctor, when my client says
+
+249
+00:13:29,475 --> 00:13:36,190
+that those five patients were looking at that very type of excruciating death,
+
+250
+00:13:36,273 --> 00:13:39,443
+do you have any medical evidence to contradict that?
+
+251
+00:13:39,527 --> 00:13:41,487
+No, as I said, I wasn't there.
+
+252
+00:13:41,570 --> 00:13:44,907
+In fact, many doctors were not there. In fact, most doctors were not there.
+
+253
+00:13:45,324 --> 00:13:46,450
+Most got the hell out.
+
+254
+00:13:46,534 --> 00:13:49,161
+Dr. Follette, on the other hand, decided to stay
+
+255
+00:13:49,245 --> 00:13:51,580
+and do whatever she could.
+
+256
+00:13:51,664 --> 00:13:55,000
+Which was, in this case, to give her patients lethal injections.
+
+257
+00:13:55,084 --> 00:13:57,002
+Doctor, the drugs she injected
+
+258
+00:13:57,086 --> 00:13:59,213
+are commonly used together as an anesthetic.
+
+259
+00:13:59,296 --> 00:14:00,673
+You'll of course correct me if I'm wrong.
+
+260
+00:14:00,756 --> 00:14:03,259
+-At that dosage, they are lethal. -Always?
+
+261
+00:14:03,342 --> 00:14:04,802
+-Almost always. -"Almost"?
+
+262
+00:14:05,928 --> 00:14:08,639
+We like to get it exactly in a court of law, doctor.
+
+263
+00:14:08,722 --> 00:14:11,058
+-Objection. -Nothing further.
+
+264
+00:14:25,072 --> 00:14:28,033
+(up-tempo jazz music playing)
+
+265
+00:14:31,620 --> 00:14:34,123
+-Are you ready? -Ready for what?
+
+266
+00:14:34,206 --> 00:14:36,083
+-Pat O'Brien's. I got some reservations. -Oh, my God.
+
+267
+00:14:36,166 --> 00:14:39,795
+Denny, it's almost ten o'clock. We're at trial in the morning.
+
+268
+00:14:40,337 --> 00:14:44,174
+Hey, Alan, this is New Orleans, the city that laughs in the face of death.
+
+269
+00:14:45,968 --> 00:14:47,386
+And right now they need a good laugh.
+
+270
+00:14:48,262 --> 00:14:51,181
+Let's go to Pat's, and then we'll hit a few after-hours spots.
+
+271
+00:14:51,265 --> 00:14:52,308
+Denny...
+
+272
+00:14:54,143 --> 00:14:58,355
+I'm not gonna presume you were paying attention in court today.
+
+273
+00:14:58,439 --> 00:15:00,733
+-Were you? -In and out.
+
+274
+00:15:01,775 --> 00:15:03,611
+-You were hungover. -It happens.
+
+275
+00:15:06,071 --> 00:15:11,285
+From whatever you happened to notice, how do you think it went?
+
+276
+00:15:14,747 --> 00:15:15,581
+I think...
+
+277
+00:15:17,291 --> 00:15:20,502
+You're trying this case as if you were in Boston, and you're not.
+
+278
+00:15:22,546 --> 00:15:23,380
+What does that mean?
+
+279
+00:15:27,676 --> 00:15:29,428
+Up is down here, Alan.
+
+280
+00:15:30,846 --> 00:15:31,847
+Down is up.
+
+281
+00:15:33,098 --> 00:15:34,516
+That's how you try this case.
+
+282
+00:15:47,988 --> 00:15:49,198
+SHIRLEY: Penny for that thought.
+
+283
+00:15:50,908 --> 00:15:51,867
+Hi, Shirley.
+
+284
+00:15:52,785 --> 00:15:55,579
+-You okay? -Yeah. No. Uh...
+
+285
+00:15:57,122 --> 00:15:58,582
+Jeffrey Coho asked me out.
+
+286
+00:15:59,750 --> 00:16:00,876
+-Excuse me? -Yeah.
+
+287
+00:16:00,960 --> 00:16:05,506
+In the last month, Alan Shore, Jeffrey Coho, Brad, Still.
+
+288
+00:16:06,507 --> 00:16:08,884
+(sighs) I must be doing something right with my hair.
+
+289
+00:16:09,551 --> 00:16:12,554
+Are you going to go out with him-- Jeffrey?
+
+290
+00:16:12,638 --> 00:16:14,390
+Mm, I don't think so.
+
+291
+00:16:14,473 --> 00:16:17,059
+Honestly, I'm just not interested.
+
+292
+00:16:17,643 --> 00:16:20,688
+Although there is this rumor-- Jeffrey started it--
+
+293
+00:16:20,771 --> 00:16:27,277
+that physically, a relationship with him could be... quite rewarding.
+
+294
+00:16:27,361 --> 00:16:30,322
+Well, I'm sure you'll make the right decision.
+
+295
+00:16:30,406 --> 00:16:31,407
+Hmm.
+
+296
+00:16:43,085 --> 00:16:44,169
+Oh, hey, Brad.
+
+297
+00:16:44,253 --> 00:16:46,171
+Um, listen.
+
+298
+00:16:46,755 --> 00:16:50,134
+I'm, uh... I'm reluctant to ever involve myself
+
+299
+00:16:50,217 --> 00:16:53,262
+in the personal lives of others, unless, you know, I'm the one involved,
+
+300
+00:16:53,345 --> 00:16:58,809
+but I can't help but detect that you still harbor feelings for Denise.
+
+301
+00:16:58,892 --> 00:16:59,768
+Do you?
+
+302
+00:17:00,269 --> 00:17:02,271
+Well, Shirley, that's a personal question.
+
+303
+00:17:02,354 --> 00:17:04,523
+Oh, no, I know, I know that, but the reason I ask
+
+304
+00:17:04,606 --> 00:17:09,570
+is that I'm hearing that Jeffrey Coho has set his little antennae on Denise,
+
+305
+00:17:09,653 --> 00:17:13,907
+and I thought, if you were waiting for the appropriate amount of time to pass
+
+306
+00:17:13,991 --> 00:17:18,579
+after Daniel Post's death, just don't wait too long.
+
+307
+00:17:19,788 --> 00:17:20,622
+Okay?
+
+308
+00:17:26,795 --> 00:17:27,629
+(knocks on door)
+
+309
+00:17:27,713 --> 00:17:30,215
+Denny? Denny, are you...
+
+310
+00:17:31,133 --> 00:17:32,051
+Oh.
+
+311
+00:17:33,010 --> 00:17:36,013
+Well, I can see up is certainly down here.
+
+312
+00:17:36,305 --> 00:17:40,559
+Denny, I'm meeting Vanessa downstairs. Will you be joining us in court today?
+
+313
+00:17:40,642 --> 00:17:44,438
+-What? -I need to get to... court.
+
+314
+00:17:44,521 --> 00:17:46,815
+They followed me home. (chuckles)
+
+315
+00:17:46,899 --> 00:17:49,818
+Oh, have a good breakfast. I'm coming, I'm coming!
+
+316
+00:17:49,902 --> 00:17:51,403
+Vanessa, I was just on my way to meet you.
+
+317
+00:17:52,738 --> 00:17:54,198
+I thought I'd come up.
+
+318
+00:17:54,281 --> 00:17:56,533
+Well, as you can see, down is up.
+
+319
+00:17:59,328 --> 00:18:01,580
+I found eight doctors willing to testify for Donna,
+
+320
+00:18:01,663 --> 00:18:03,123
+saying under similar conditions,
+
+321
+00:18:03,207 --> 00:18:05,209
+-they may have done the same thing. -Really?
+
+322
+00:18:05,292 --> 00:18:07,002
+I've got a motion to amend our witness list,
+
+323
+00:18:07,086 --> 00:18:09,421
+and we're scheduled for chambers after this morning's session.
+
+324
+00:18:12,674 --> 00:18:14,301
+Did she sleep in your room?
+
+325
+00:18:18,972 --> 00:18:20,682
+You are not calling those witnesses.
+
+326
+00:18:21,058 --> 00:18:23,435
+They go directly to the medical decision-making
+
+327
+00:18:23,519 --> 00:18:24,978
+of my client, sir. If we don't have--
+
+328
+00:18:25,062 --> 00:18:27,147
+Counsel, what your client did was against the law.
+
+329
+00:18:27,648 --> 00:18:29,108
+The fact that you found eight other doctors
+
+330
+00:18:29,191 --> 00:18:30,901
+who say they, too, would have broken the law--
+
+331
+00:18:30,984 --> 00:18:32,027
+ALAN: I'm sorry.
+
+332
+00:18:32,111 --> 00:18:35,030
+Isn't the jury supposed to decide if a law was broken here?
+
+333
+00:18:36,031 --> 00:18:39,827
+We all know you plan to argue jury nullification, which is also illegal.
+
+334
+00:18:39,910 --> 00:18:43,622
+I will not allow you to call witnesses in support of that unlawful endeavor.
+
+335
+00:18:43,705 --> 00:18:45,707
+I see somebody's got his mind made up.
+
+336
+00:18:48,836 --> 00:18:52,172
+Let me tell you something, Mr. Boston, Mr. New England, Mr. Out-of-Towner,
+
+337
+00:18:52,256 --> 00:18:53,757
+let me tell you something about New Orleans.
+
+338
+00:18:53,841 --> 00:18:56,135
+-Up is down? -Y'all think we're a city
+
+339
+00:18:56,218 --> 00:18:57,886
+full of... of victims and looters.
+
+340
+00:18:57,970 --> 00:19:00,848
+We are neither, and as a person who grew up here,
+
+341
+00:19:00,931 --> 00:19:02,724
+I'm offended that the premise of your defense
+
+342
+00:19:02,808 --> 00:19:06,145
+is that these five victims need to be put out of their misery by this outlaw.
+
+343
+00:19:06,228 --> 00:19:07,855
+-Outlaw? -That's what you are, doctor.
+
+344
+00:19:07,938 --> 00:19:10,440
+I sympathize with your plight that day.
+
+345
+00:19:10,524 --> 00:19:13,152
+I will do everything I can to ensure you get a fair trial,
+
+346
+00:19:13,235 --> 00:19:16,071
+but what you did was outside the law,
+
+347
+00:19:16,446 --> 00:19:18,866
+and I will not allow other doctors to testify
+
+348
+00:19:18,949 --> 00:19:20,367
+that they, too, would have broken the law.
+
+349
+00:19:20,450 --> 00:19:21,827
+It's irrelevant.
+
+350
+00:19:21,910 --> 00:19:24,288
+But what if that were you lying in that hospital bed that day?
+
+351
+00:19:24,371 --> 00:19:27,457
+Then I wouldn't be here right now, would I?
+
+352
+00:19:36,258 --> 00:19:39,136
+Did any of the other members complain about Clarice?
+
+353
+00:19:39,219 --> 00:19:41,305
+No, I told you. They all loved her.
+
+354
+00:19:41,388 --> 00:19:43,473
+And we're still happy to have Clarice,
+
+355
+00:19:43,557 --> 00:19:45,517
+but as an all-girls gym, we can't take Clarence,
+
+356
+00:19:45,601 --> 00:19:47,269
+and I can't believe we're spending thousands of dollars
+
+357
+00:19:47,352 --> 00:19:49,605
+-to have this discussion. -Please just answer the questions, Sandy.
+
+358
+00:19:49,688 --> 00:19:52,441
+(in feminine voice) Oh, she's answering the questions, Mr. Peanut.
+
+359
+00:19:52,524 --> 00:19:54,067
+-Clarice... -Excuse me. What did he just--
+
+360
+00:19:54,151 --> 00:19:56,820
+'Cause the real answer here isn't so much in the facts
+
+361
+00:19:56,904 --> 00:19:57,779
+but the feelings.
+
+362
+00:19:58,322 --> 00:19:59,781
+You're emotional, child.
+
+363
+00:19:59,865 --> 00:20:01,491
+-We can hear it in your voice. -Clarice...
+
+364
+00:20:01,575 --> 00:20:04,328
+This is a fragile, emotional woman. I know it.
+
+365
+00:20:04,912 --> 00:20:06,580
+-You know I know it. -Clarice...
+
+366
+00:20:06,663 --> 00:20:10,626
+'Cause I've been there. I was there when your marriage ended.
+
+367
+00:20:11,210 --> 00:20:13,795
+-Whose shoulder were you crying on, girl? -Yours.
+
+368
+00:20:13,879 --> 00:20:16,298
+Damn right. So you just throw me out?
+
+369
+00:20:16,673 --> 00:20:18,008
+What, you got your life on track,
+
+370
+00:20:18,091 --> 00:20:20,761
+-so you just throw me out? -You walked!
+
+371
+00:20:20,844 --> 00:20:23,096
+I did not walk, ho! I'm sittin' right here!
+
+372
+00:20:23,180 --> 00:20:25,057
+-Clarice! -You might be sitting here now,
+
+373
+00:20:25,140 --> 00:20:26,600
+but I don't know who the hell that man is.
+
+374
+00:20:27,601 --> 00:20:28,727
+How do you think that feels, Clarice,
+
+375
+00:20:28,810 --> 00:20:31,104
+when your best friend just goes poof and disappears?
+
+376
+00:20:31,647 --> 00:20:35,359
+You just decide you want to be some guy who's so shy he doesn't even speak?
+
+377
+00:20:36,193 --> 00:20:38,487
+You quit this friendship, not me.
+
+378
+00:20:38,987 --> 00:20:40,489
+You quit this friendship.
+
+379
+00:20:45,535 --> 00:20:48,747
+I last spoke to my husband the morning before Katrina hit.
+
+380
+00:20:49,206 --> 00:20:51,416
+-And he was in the defendant's hospital? -Yes.
+
+381
+00:20:51,833 --> 00:20:55,337
+He had undergone a procedure to amputate both his legs.
+
+382
+00:20:56,129 --> 00:20:59,967
+He had advanced diabetes, and well, he was very overweight.
+
+383
+00:21:00,217 --> 00:21:02,135
+And what did you two talk about on the phone?
+
+384
+00:21:02,594 --> 00:21:05,264
+Oh, he was barking orders
+
+385
+00:21:05,347 --> 00:21:07,641
+about how I should get ready for the storm.
+
+386
+00:21:08,016 --> 00:21:09,142
+If you can imagine it,
+
+387
+00:21:09,226 --> 00:21:11,770
+here the man has had both his legs cut off,
+
+388
+00:21:11,853 --> 00:21:15,065
+and he's telling me how to fight a hurricane. (chuckles)
+
+389
+00:21:16,149 --> 00:21:17,401
+(voice breaks) But that was Elliot,
+
+390
+00:21:18,860 --> 00:21:19,820
+a fighter.
+
+391
+00:21:20,404 --> 00:21:23,865
+And when was the next time you heard from Elliot, Mrs. Babineaux?
+
+392
+00:21:25,909 --> 00:21:27,661
+I never heard from him again.
+
+393
+00:21:29,454 --> 00:21:33,458
+I lost contact after the storm hit, and I couldn't get to the hospital.
+
+394
+00:21:35,502 --> 00:21:39,047
+Ten days later I found out he was dead.
+
+395
+00:21:40,590 --> 00:21:44,136
+-And did you learn how he died, ma'am? -No.
+
+396
+00:21:46,430 --> 00:21:47,973
+No, that was three weeks later
+
+397
+00:21:49,224 --> 00:21:52,060
+when the police detective told me what she did.
+
+398
+00:21:52,644 --> 00:21:56,690
+Mrs. Babineaux, the defendant claims that under the circumstances--
+
+399
+00:21:56,773 --> 00:21:59,860
+My husband survived Vietnam and prostate cancer.
+
+400
+00:22:00,193 --> 00:22:03,155
+He'd have battled this, too. He never would have given up,
+
+401
+00:22:05,115 --> 00:22:07,909
+but she decided he didn't even deserve the chance.
+
+402
+00:22:09,661 --> 00:22:11,204
+Ma'am, if you had been there,
+
+403
+00:22:11,705 --> 00:22:13,915
+and the doctors convinced you that, in fact,
+
+404
+00:22:13,999 --> 00:22:15,667
+your husband would die over the next two days--
+
+405
+00:22:15,751 --> 00:22:19,296
+She couldn't convince me of anything. She wasn't even my husband's doctor.
+
+406
+00:22:19,379 --> 00:22:21,048
+But suppose you were convinced,
+
+407
+00:22:21,381 --> 00:22:24,009
+and the choice was between two days of suffering
+
+408
+00:22:24,092 --> 00:22:26,636
+versus a more humane end to the pain,
+
+409
+00:22:27,304 --> 00:22:28,597
+which would you choose?
+
+410
+00:22:31,391 --> 00:22:33,101
+Well, of course, I would choose the latter,
+
+411
+00:22:34,561 --> 00:22:36,646
+but I don't accept your hypothetical.
+
+412
+00:22:37,314 --> 00:22:40,817
+I told you, my husband was a survivor, and it wasn't her call.
+
+413
+00:22:40,901 --> 00:22:42,861
+She had never even met my husband.
+
+414
+00:22:43,820 --> 00:22:46,573
+Where was your husband's treating physician? Do you know?
+
+415
+00:22:49,868 --> 00:22:51,203
+He'd left.
+
+416
+00:22:51,286 --> 00:22:52,245
+He got out.
+
+417
+00:22:53,872 --> 00:22:57,459
+A lot of doctors fled, but Dr. Follette,
+
+418
+00:23:00,212 --> 00:23:01,630
+she chose to stay.
+
+419
+00:23:03,757 --> 00:23:05,175
+I wish she hadn't.
+
+420
+00:23:18,063 --> 00:23:21,691
+("Jambalaya" playing)
+
+421
+00:23:21,775 --> 00:23:24,152
+♪ Goodbye, Joe, we gotta go ♪
+
+422
+00:23:24,236 --> 00:23:26,446
+♪ Me, oh, my, oh ♪
+
+423
+00:23:27,406 --> 00:23:32,494
+♪ Me gotta go Pole the pirogue down the Bayou ♪
+
+424
+00:23:32,577 --> 00:23:33,870
+Will she consider a plea?
+
+425
+00:23:33,954 --> 00:23:38,208
+Never, and the fact that you ask, Alan, I don't think you really get it.
+
+426
+00:23:38,917 --> 00:23:40,585
+Why does everybody say that?
+
+427
+00:23:41,169 --> 00:23:45,549
+You know, I wish people, instead of watching 30 seconds of coverage,
+
+428
+00:23:45,632 --> 00:23:48,135
+saying "isn't it awful?" and then changing the station,
+
+429
+00:23:48,218 --> 00:23:52,389
+I wish they'd turn their televisions off, sit in the dark for a minute
+
+430
+00:23:52,472 --> 00:23:55,600
+and truly try to imagine what it must have been like.
+
+431
+00:24:00,313 --> 00:24:02,023
+For her testimony, you can't protect her.
+
+432
+00:24:02,482 --> 00:24:03,650
+The district attorney will come hard.
+
+433
+00:24:03,733 --> 00:24:05,944
+She's gotta fight back. We can't protect her.
+
+434
+00:24:06,278 --> 00:24:07,112
+She's ready.
+
+435
+00:24:09,156 --> 00:24:10,532
+Now let's address your closing.
+
+436
+00:24:11,199 --> 00:24:12,993
+-Are you ready? -No.
+
+437
+00:24:13,410 --> 00:24:14,995
+I don't know what to say, frankly.
+
+438
+00:24:15,454 --> 00:24:16,580
+Well, you better figure that out.
+
+439
+00:24:17,789 --> 00:24:22,252
+♪ Son of a gun We'll have big fun on the Bayou ♪
+
+440
+00:24:24,421 --> 00:24:25,714
+Why are you dressed like a nun?
+
+441
+00:24:26,548 --> 00:24:29,968
+(in feminine voice) I was thinking about what Sandy said,
+
+442
+00:24:30,051 --> 00:24:31,011
+and it's true.
+
+443
+00:24:31,094 --> 00:24:33,305
+She is my best friend.
+
+444
+00:24:34,473 --> 00:24:36,391
+I'm gonna drop the lawsuit and go back to the club.
+
+445
+00:24:36,683 --> 00:24:39,227
+But many of those girls like girls. Know what I'm saying?
+
+446
+00:24:39,311 --> 00:24:41,688
+They probably like me in a girlie way.
+
+447
+00:24:41,938 --> 00:24:45,192
+I gotta send a message I'm there platonic, all celibate-like.
+
+448
+00:24:45,275 --> 00:24:48,445
+-That way no signals get mixed. -I see.
+
+449
+00:24:48,528 --> 00:24:51,406
+Were signals getting mixed before with Sandy?
+
+450
+00:24:52,449 --> 00:24:55,869
+Sandy's heterosexual. She likes men.
+
+451
+00:24:55,952 --> 00:24:59,539
+She even liked her deadbeat bony-assed husband till she smartened up.
+
+452
+00:25:00,165 --> 00:25:02,876
+It's all platonic 'tween me and Sandy.
+
+453
+00:25:02,959 --> 00:25:05,295
+And if that's all it is, then--
+
+454
+00:25:05,378 --> 00:25:06,379
+-Then what? -Well--
+
+455
+00:25:06,463 --> 00:25:09,174
+-Are you interested in Sandy? -(scoffs)
+
+456
+00:25:09,257 --> 00:25:10,675
+Take off the habit, Clarice.
+
+457
+00:25:10,759 --> 00:25:13,386
+This here's a contract 'tween me and God, bitch.
+
+458
+00:25:13,470 --> 00:25:15,347
+Yeah, take off the habit!
+
+459
+00:25:23,230 --> 00:25:26,691
+Clarence, do you have feelings for Sandy?
+
+460
+00:25:26,775 --> 00:25:27,984
+(laughs softly)
+
+461
+00:25:28,735 --> 00:25:32,280
+Look, you have nobody else to talk to, okay?
+
+462
+00:25:32,364 --> 00:25:33,698
+You might as well fill me in.
+
+463
+00:25:35,575 --> 00:25:38,119
+(in normal voice) I tried to be me with her.
+
+464
+00:25:38,954 --> 00:25:40,038
+She didn't want that.
+
+465
+00:25:41,289 --> 00:25:43,083
+She just wants to be with Clarice.
+
+466
+00:25:44,000 --> 00:25:47,254
+All Clarice is is Clarence.
+
+467
+00:25:47,712 --> 00:25:49,089
+Not the alter ego,
+
+468
+00:25:49,172 --> 00:25:52,217
+but the ego that's just too shy to come out.
+
+469
+00:25:54,302 --> 00:25:56,930
+I think she would like Clarence,
+
+470
+00:25:57,847 --> 00:26:00,016
+and I think you should ask her out.
+
+471
+00:26:00,100 --> 00:26:02,852
+Oh, no, no. (clears throat) I could never do that.
+
+472
+00:26:02,936 --> 00:26:04,062
+Yes, you can.
+
+473
+00:26:04,145 --> 00:26:05,689
+That's where you were headed.
+
+474
+00:26:05,772 --> 00:26:08,358
+That's the reason you went back to that club as Clarence,
+
+475
+00:26:08,441 --> 00:26:10,318
+so Sandy could meet you,
+
+476
+00:26:11,111 --> 00:26:14,531
+and maybe you two could go out.
+
+477
+00:26:15,907 --> 00:26:18,410
+Don't lie to me in a nun suit, Clarence.
+
+478
+00:26:21,204 --> 00:26:23,748
+I gave them the injections to relieve their suffering.
+
+479
+00:26:24,124 --> 00:26:26,543
+Did I know that it could possibly hasten their death?
+
+480
+00:26:26,835 --> 00:26:29,671
+Yes, but they were gonna die anyway.
+
+481
+00:26:29,754 --> 00:26:31,381
+Do you make room for the possibility
+
+482
+00:26:31,464 --> 00:26:34,092
+that any of those five patients could have survived?
+
+483
+00:26:34,175 --> 00:26:36,011
+Well, I suppose anything's possible,
+
+484
+00:26:36,094 --> 00:26:40,307
+but the reality was, they were looking at dehydration, sepsis, toxic shock.
+
+485
+00:26:40,390 --> 00:26:43,310
+They were gonna die in almost unimaginably painful ways.
+
+486
+00:26:43,685 --> 00:26:45,353
+I just couldn't let that happen.
+
+487
+00:26:47,564 --> 00:26:49,816
+Can you tell us what those days were like?
+
+488
+00:26:49,899 --> 00:26:52,068
+Well, we had no electricity.
+
+489
+00:26:52,152 --> 00:26:53,528
+By Tuesday, when the levees broke,
+
+490
+00:26:53,612 --> 00:26:55,572
+the water started to pour into the hospital.
+
+491
+00:26:55,655 --> 00:26:57,365
+We were without generator power by then.
+
+492
+00:26:57,824 --> 00:27:01,369
+And the heat, it was probably 110 degrees.
+
+493
+00:27:01,453 --> 00:27:02,871
+We had no drinking water.
+
+494
+00:27:02,954 --> 00:27:05,665
+The hospital was like a death camp. It smelled like it,
+
+495
+00:27:05,749 --> 00:27:08,084
+human waste, decomposing bodies.
+
+496
+00:27:08,960 --> 00:27:09,878
+And the patients...
+
+497
+00:27:13,298 --> 00:27:14,132
+They knew.
+
+498
+00:27:14,841 --> 00:27:16,217
+They knew they were dying,
+
+499
+00:27:17,010 --> 00:27:18,428
+and they were in agony.
+
+500
+00:27:18,970 --> 00:27:20,680
+And there was nothing we could do.
+
+501
+00:27:22,390 --> 00:27:24,059
+And what was the lowest point?
+
+502
+00:27:24,768 --> 00:27:27,937
+The lowest point was when we realized nobody was coming.
+
+503
+00:27:28,271 --> 00:27:31,191
+We were clinging to the idea that help was on its way,
+
+504
+00:27:31,274 --> 00:27:34,736
+but we heard on the radio, which was our only source of information,
+
+505
+00:27:35,153 --> 00:27:37,238
+we heard that nobody was coming.
+
+506
+00:27:37,864 --> 00:27:42,661
+So those people who could get out, including medical personnel, did.
+
+507
+00:27:43,036 --> 00:27:44,412
+The rest of us stayed
+
+508
+00:27:44,996 --> 00:27:47,791
+to at least try to make the patients comfortable.
+
+509
+00:27:48,375 --> 00:27:51,628
+-These five patients, were they coherent? -Two were, three weren't.
+
+510
+00:27:52,379 --> 00:27:56,549
+And did you get consent before hastening their deaths?
+
+511
+00:27:56,633 --> 00:27:59,386
+They consented to being medicated. In fact, they were begging for it.
+
+512
+00:27:59,469 --> 00:28:00,929
+Did they consent to dying?
+
+513
+00:28:01,012 --> 00:28:03,181
+They were dying no matter what, Mr. Mersel.
+
+514
+00:28:03,264 --> 00:28:05,475
+So you decided to speed it up without telling them?
+
+515
+00:28:05,558 --> 00:28:07,769
+Many doctors would have done exactly as I did.
+
+516
+00:28:07,852 --> 00:28:09,312
+Well, many also condemned what you did.
+
+517
+00:28:09,396 --> 00:28:10,397
+None that were there.
+
+518
+00:28:10,480 --> 00:28:13,525
+You hear Ms. Georgina Babineaux talk about her husband's will to live?
+
+519
+00:28:13,608 --> 00:28:15,235
+He was 320 pounds.
+
+520
+00:28:15,318 --> 00:28:17,654
+There was no one to lift him, even if we could get him out.
+
+521
+00:28:17,737 --> 00:28:19,030
+So you decided to play God.
+
+522
+00:28:19,114 --> 00:28:21,491
+-I decided to play doctor. -By ending his life.
+
+523
+00:28:21,574 --> 00:28:23,576
+By ending his suffering!
+
+524
+00:28:23,660 --> 00:28:26,037
+All right, I think both sides have made their points.
+
+525
+00:28:38,550 --> 00:28:40,635
+Jeffrey Coho, how are you?
+
+526
+00:28:40,719 --> 00:28:41,761
+-Well-- -I'm not interested.
+
+527
+00:28:41,845 --> 00:28:43,930
+So you're asking Denise Bauer out, I hear.
+
+528
+00:28:44,013 --> 00:28:45,724
+-Where did you hear that? -From Denise.
+
+529
+00:28:45,807 --> 00:28:47,767
+The last time I checked, you were asking me out.
+
+530
+00:28:47,851 --> 00:28:49,018
+Yeah, and you stiffed me.
+
+531
+00:28:49,102 --> 00:28:51,104
+I was kidnapped.
+
+532
+00:28:51,187 --> 00:28:53,064
+Don't tell me you take that personally.
+
+533
+00:28:53,148 --> 00:28:57,819
+Shirley, it took a lot of courage for me to put myself out there like that.
+
+534
+00:28:57,902 --> 00:29:01,322
+Now I get enough rejection around here without signing up for more.
+
+535
+00:29:01,698 --> 00:29:03,199
+I was kidnapped.
+
+536
+00:29:03,825 --> 00:29:06,995
+So let's reschedule Denise? Dinner?
+
+537
+00:29:07,912 --> 00:29:10,457
+Denise, listen, I, uh...
+
+538
+00:29:11,499 --> 00:29:13,418
+Well, I'm just gonna say it, okay?
+
+539
+00:29:15,044 --> 00:29:17,172
+I would like to start seeing you.
+
+540
+00:29:18,131 --> 00:29:18,965
+Oh.
+
+541
+00:29:20,300 --> 00:29:21,718
+I mean, I never stopped.
+
+542
+00:29:21,801 --> 00:29:25,180
+I know you know, I just don't date engaged women.
+
+543
+00:29:25,263 --> 00:29:26,639
+But now that you're not engaged anymore,
+
+544
+00:29:26,723 --> 00:29:29,058
+and you and I were very compatible together...
+
+545
+00:29:29,434 --> 00:29:31,936
+Brad, um, I'm not gonna date any man
+
+546
+00:29:32,020 --> 00:29:35,648
+unless I think there's a chance for a serious relationship.
+
+547
+00:29:35,940 --> 00:29:39,736
+-And you see no such chance with me? -None.
+
+548
+00:29:43,072 --> 00:29:44,157
+Could I ask why?
+
+549
+00:29:45,909 --> 00:29:48,161
+Our values. Our politics.
+
+550
+00:29:48,244 --> 00:29:49,662
+Look, when we did actually go out to dinner,
+
+551
+00:29:49,746 --> 00:29:52,165
+it's not like the conversation exactly flowed.
+
+552
+00:29:59,339 --> 00:30:02,342
+Maybe we should just be the other then.
+
+553
+00:30:04,302 --> 00:30:05,470
+Friends with benefits?
+
+554
+00:30:11,893 --> 00:30:15,188
+Only if nobody finds out. If anybody does, it's over.
+
+555
+00:30:34,999 --> 00:30:36,417
+DENNY: What are you doing?
+
+556
+00:30:36,501 --> 00:30:37,752
+We should be in court...
+
+557
+00:30:38,837 --> 00:30:39,754
+or with hookers.
+
+558
+00:30:41,089 --> 00:30:43,466
+I'm just trying to imagine what it must have been like
+
+559
+00:30:44,884 --> 00:30:46,928
+in that hospital, in this city.
+
+560
+00:30:47,887 --> 00:30:50,390
+Think of it, Denny. Water pouring down the streets.
+
+561
+00:30:51,474 --> 00:30:52,642
+I bet the fishing was good.
+
+562
+00:30:53,768 --> 00:30:55,979
+The truth is, I can't imagine it, not really.
+
+563
+00:30:56,187 --> 00:30:57,981
+Of course you can't. That's the whole point.
+
+564
+00:30:58,064 --> 00:31:00,108
+You keep trying to apply norms here.
+
+565
+00:31:00,775 --> 00:31:03,278
+You think you should be able to relate or get other people to relate.
+
+566
+00:31:06,781 --> 00:31:09,284
+What happened here was off the radar, man.
+
+567
+00:31:11,452 --> 00:31:13,872
+Yours, mine.
+
+568
+00:31:17,458 --> 00:31:20,253
+-Denny, I think you're absolutely right. -Of course I'm right.
+
+569
+00:31:23,923 --> 00:31:25,383
+Let's go get the hookers.
+
+570
+00:31:41,983 --> 00:31:43,776
+This isn't a complicated case.
+
+571
+00:31:44,152 --> 00:31:48,197
+The defendant lethally injected five people,
+
+572
+00:31:48,990 --> 00:31:50,450
+causing their deaths.
+
+573
+00:31:50,742 --> 00:31:53,328
+Might they have died anyway? Maybe.
+
+574
+00:31:53,870 --> 00:31:54,996
+So what?
+
+575
+00:31:55,580 --> 00:31:57,582
+That doesn't give this doctor the right
+
+576
+00:31:57,665 --> 00:32:01,711
+to take the law, and more importantly, their lives into her hands.
+
+577
+00:32:01,794 --> 00:32:04,923
+Physician-assisted suicide isn't even lawful in this state.
+
+578
+00:32:05,006 --> 00:32:08,217
+To kill a patient without his consent,
+
+579
+00:32:09,427 --> 00:32:13,014
+do I really need to stand here and argue the illegality of that?
+
+580
+00:32:14,057 --> 00:32:16,768
+And even should you be inclined to engage
+
+581
+00:32:16,851 --> 00:32:19,812
+in the moral debate defense counsel would like you to,
+
+582
+00:32:20,229 --> 00:32:25,443
+you have to apply the law as it stands today,
+
+583
+00:32:25,526 --> 00:32:28,112
+and as it stands today, when you knowingly,
+
+584
+00:32:28,196 --> 00:32:31,616
+intentionally cause the death of another human being,
+
+585
+00:32:33,576 --> 00:32:34,452
+that's murder.
+
+586
+00:32:35,495 --> 00:32:36,913
+No matter how bad things get,
+
+587
+00:32:36,996 --> 00:32:39,123
+this is still the United States of America,
+
+588
+00:32:39,207 --> 00:32:40,792
+not some third-world nation,
+
+589
+00:32:40,875 --> 00:32:42,961
+and we don't permit people to kill other people.
+
+590
+00:32:43,544 --> 00:32:48,257
+If we forgive that kind of lawlessness, if we tolerate that kind of anarchy,
+
+591
+00:32:48,341 --> 00:32:50,551
+we cease being
+
+592
+00:32:52,220 --> 00:32:54,222
+the United States of America.
+
+593
+00:33:14,117 --> 00:33:17,453
+I read an article in the New York Times magazine not too long ago.
+
+594
+00:33:17,537 --> 00:33:21,040
+It was about how the elephants in Africa are going mad,
+
+595
+00:33:21,541 --> 00:33:24,085
+raping rhinoceroses, killing people,
+
+596
+00:33:24,168 --> 00:33:26,754
+attacking one another, stampeding without provocation.
+
+597
+00:33:26,838 --> 00:33:33,636
+These intelligent, sensitive giants have become very, very disturbed.
+
+598
+00:33:33,886 --> 00:33:35,680
+And the cause, they believe,
+
+599
+00:33:35,763 --> 00:33:38,474
+is overwhelming, unrelenting trauma, stress.
+
+600
+00:33:38,558 --> 00:33:41,644
+Be it poachers shooting at them and their families
+
+601
+00:33:41,728 --> 00:33:45,023
+or land development squeezing and destroying their habitats.
+
+602
+00:33:45,106 --> 00:33:47,734
+Profound and irreversible changes
+
+603
+00:33:47,817 --> 00:33:49,485
+to everything they know about their world,
+
+604
+00:33:49,569 --> 00:33:52,113
+everything about what it means to be an elephant,
+
+605
+00:33:52,196 --> 00:33:53,364
+and it's driving them mad.
+
+606
+00:33:53,823 --> 00:33:56,242
+Elephants aren't being elephants anymore.
+
+607
+00:33:57,660 --> 00:33:59,787
+Up is suddenly down.
+
+608
+00:34:00,955 --> 00:34:03,249
+That's what New Orleans was like
+
+609
+00:34:03,332 --> 00:34:05,710
+during and in the aftermath of Hurricane Katrina.
+
+610
+00:34:05,793 --> 00:34:08,504
+Up suddenly became down. Down was up.
+
+611
+00:34:09,297 --> 00:34:11,466
+This wasn't the United States of America that week.
+
+612
+00:34:11,549 --> 00:34:14,260
+It wasn't the third world. It was utter chaos.
+
+613
+00:34:14,343 --> 00:34:16,471
+The set of norms and logic
+
+614
+00:34:16,554 --> 00:34:20,349
+that we apply to everyday life were gone and everything was wrong.
+
+615
+00:34:21,017 --> 00:34:23,436
+A friend of mine told me that when he was finally able
+
+616
+00:34:23,519 --> 00:34:25,271
+to get out of the city three days after the hurricane,
+
+617
+00:34:25,354 --> 00:34:27,231
+he drove by a body lying on the sidewalk
+
+618
+00:34:27,315 --> 00:34:29,901
+right up the road here, a body of a man partially clothed
+
+619
+00:34:29,984 --> 00:34:31,402
+being eaten by an alligator,
+
+620
+00:34:31,903 --> 00:34:33,362
+and my friend wasn't shocked.
+
+621
+00:34:33,446 --> 00:34:35,656
+He wasn't even surprised. He was just fleeing.
+
+622
+00:34:36,157 --> 00:34:40,244
+This was not the United States of America, nor anyplace else for that matter.
+
+623
+00:34:40,328 --> 00:34:41,621
+During that horrendous week,
+
+624
+00:34:41,704 --> 00:34:44,457
+the United States of America was nowhere to be found.
+
+625
+00:34:45,458 --> 00:34:49,629
+My client, Dr. Follette, was to be found.
+
+626
+00:34:51,255 --> 00:34:52,131
+She was there.
+
+627
+00:34:52,840 --> 00:34:54,884
+When the storm hit
+
+628
+00:34:55,676 --> 00:34:59,097
+and when the devastating effects started to become clear
+
+629
+00:34:59,764 --> 00:35:04,018
+and then dire and then desperate,
+
+630
+00:35:04,811 --> 00:35:05,686
+she stayed.
+
+631
+00:35:07,271 --> 00:35:11,192
+Even when so many others around her were leaving, she stayed
+
+632
+00:35:11,484 --> 00:35:13,444
+with those five patients,
+
+633
+00:35:13,528 --> 00:35:16,823
+each facing an inevitable, imminent and excruciating death
+
+634
+00:35:16,906 --> 00:35:20,493
+surrounded by pain and suffering and degradation
+
+635
+00:35:20,576 --> 00:35:22,870
+unfathomable to those of us who were not there.
+
+636
+00:35:22,954 --> 00:35:26,916
+She stayed and helped and cared and watched
+
+637
+00:35:26,999 --> 00:35:30,753
+as those five patients slipped quietly
+
+638
+00:35:31,379 --> 00:35:32,463
+into the good night.
+
+639
+00:35:33,881 --> 00:35:38,344
+In a setting that was punishing,
+
+640
+00:35:39,554 --> 00:35:42,306
+cruel and unusual,
+
+641
+00:35:44,100 --> 00:35:46,185
+her actions were humane.
+
+642
+00:35:53,568 --> 00:35:57,113
+Like those elephants in Africa,
+
+643
+00:35:57,196 --> 00:36:01,200
+so many people, during that terrible time
+
+644
+00:36:01,284 --> 00:36:04,620
+of chaos and desperation, seemed to lose...
+
+645
+00:36:07,165 --> 00:36:08,166
+themselves,
+
+646
+00:36:08,916 --> 00:36:14,130
+seemed to lose their innate sense of humanity.
+
+647
+00:36:18,092 --> 00:36:20,344
+Dr. Follette never did.
+
+648
+00:36:23,639 --> 00:36:24,724
+She never did.
+
+649
+00:36:48,873 --> 00:36:51,417
+So you're dropping the lawsuit,
+
+650
+00:36:51,500 --> 00:36:52,960
+-just like that? -Yes.
+
+651
+00:36:53,419 --> 00:36:54,253
+No.
+
+652
+00:36:55,546 --> 00:36:58,257
+On one condition. That, uh...
+
+653
+00:36:59,091 --> 00:36:59,926
+You...
+
+654
+00:37:01,177 --> 00:37:02,011
+You have dinner...
+
+655
+00:37:03,638 --> 00:37:04,597
+with me.
+
+656
+00:37:05,640 --> 00:37:08,184
+-Why? -(chuckles)
+
+657
+00:37:09,560 --> 00:37:10,561
+Because...
+
+658
+00:37:11,687 --> 00:37:15,942
+Because I would like to ask you...
+
+659
+00:37:16,734 --> 00:37:17,985
+Out.
+
+660
+00:37:20,988 --> 00:37:23,783
+"Out," like on a date?
+
+661
+00:37:27,787 --> 00:37:29,121
+Clarice is me.
+
+662
+00:37:38,547 --> 00:37:39,548
+Clarence...
+
+663
+00:37:42,927 --> 00:37:44,470
+I'd love to have dinner with you.
+
+664
+00:37:46,138 --> 00:37:48,599
+-Really? -(soft chuckles) Really.
+
+665
+00:37:55,231 --> 00:37:58,150
+-Denise, tonight, 10:00, my place? -You're on.
+
+666
+00:38:00,444 --> 00:38:01,279
+Denise.
+
+667
+00:38:01,362 --> 00:38:02,822
+Jeffrey, I've been thinking,
+
+668
+00:38:02,905 --> 00:38:04,865
+I don't want to have a relationship with you.
+
+669
+00:38:04,949 --> 00:38:07,451
+You're just not what I'm looking for in a partner.
+
+670
+00:38:07,535 --> 00:38:11,289
+But do you know what the term "friends with benefits" means?
+
+671
+00:38:12,081 --> 00:38:13,165
+You slut.
+
+672
+00:38:13,541 --> 00:38:18,087
+One condition, nobody finds out. If anybody does, it's over.
+
+673
+00:38:29,724 --> 00:38:30,891
+Shirley...
+
+674
+00:38:30,975 --> 00:38:34,353
+What is this "friends with benefits"? Have you heard of that?
+
+675
+00:38:34,937 --> 00:38:37,315
+It's basically an arrangement for casual sex.
+
+676
+00:38:37,398 --> 00:38:38,899
+(chuckles) Why?
+
+677
+00:38:38,983 --> 00:38:42,862
+I, uh, just overheard Denise and Jeffrey Coho
+
+678
+00:38:42,945 --> 00:38:45,698
+-making such an arrangement. -Really?
+
+679
+00:38:46,240 --> 00:38:49,285
+Should we intervene? He's a partner.
+
+680
+00:38:49,368 --> 00:38:50,661
+She's an associate.
+
+681
+00:38:52,038 --> 00:38:55,791
+They're both also two consenting adults. We stay clear.
+
+682
+00:38:57,668 --> 00:38:58,753
+Huh.
+
+683
+00:38:59,670 --> 00:39:01,547
+"Friends with benefits."
+
+684
+00:39:02,757 --> 00:39:03,841
+I can't keep up.
+
+685
+00:39:09,472 --> 00:39:12,558
+Would you ever make such an arrangement?
+
+686
+00:39:13,851 --> 00:39:14,685
+No!
+
+687
+00:39:15,686 --> 00:39:16,604
+Would you?
+
+688
+00:39:18,272 --> 00:39:19,273
+Of course not.
+
+689
+00:39:33,954 --> 00:39:34,872
+Thank you
+
+690
+00:39:36,248 --> 00:39:37,666
+for believing what you said.
+
+691
+00:39:38,667 --> 00:39:42,254
+Let's just hope it's what the 12 people in the jury room believe.
+
+692
+00:39:42,630 --> 00:39:44,882
+Can I ask you a question? I want you to be honest with me.
+
+693
+00:39:46,092 --> 00:39:46,967
+Okay.
+
+694
+00:39:47,718 --> 00:39:49,887
+Can you and I get naked in a Jacuzzi tonight?
+
+695
+00:39:52,640 --> 00:39:56,060
+When Shirley made the offer, it came with two disclaimers--
+
+696
+00:39:56,143 --> 00:39:58,187
+you and you.
+
+697
+00:39:58,270 --> 00:39:59,438
+What offer?
+
+698
+00:39:59,522 --> 00:40:02,483
+She invited me to join Crane, Poole & Schmidt Boston.
+
+699
+00:40:02,733 --> 00:40:03,776
+And you accepted?
+
+700
+00:40:03,859 --> 00:40:07,947
+-Mm, I could still change my mind. -That was my idea, that offer.
+
+701
+00:40:08,739 --> 00:40:10,199
+I'm a big fan of diversity.
+
+702
+00:40:10,491 --> 00:40:12,410
+I date midgets, you know? Ask him.
+
+703
+00:40:12,493 --> 00:40:14,495
+-And their mothers. -(door opens)
+
+704
+00:40:15,246 --> 00:40:16,330
+Jury's back.
+
+705
+00:40:25,756 --> 00:40:28,884
+-Mr. Foreman, have you reached a verdict? -We have, Your Honor.
+
+706
+00:40:28,968 --> 00:40:29,802
+What say you?
+
+707
+00:40:31,846 --> 00:40:34,223
+"In the case of Orleans Parish vs. Follette
+
+708
+00:40:34,515 --> 00:40:36,934
+"on the charges of murder in the first degree
+
+709
+00:40:37,017 --> 00:40:41,188
+we find the defendant Donna Follette not guilty."
+
+710
+00:40:41,272 --> 00:40:42,690
+(gallery murmurs)
+
+711
+00:40:42,773 --> 00:40:44,191
+JUDGE: Ladies and gentlemen and of the jury,
+
+712
+00:40:44,275 --> 00:40:45,484
+thank you for your service.
+
+713
+00:40:45,568 --> 00:40:48,070
+You're dismissed, and this court is adjourned.
+
+714
+00:40:49,280 --> 00:40:50,322
+I don't believe it!
+
+715
+00:40:50,406 --> 00:40:51,490
+Neither do I.
+
+716
+00:40:52,783 --> 00:40:54,243
+Thank you. Oh.
+
+717
+00:40:55,453 --> 00:40:56,579
+Still undefeated.
+
+718
+00:40:56,829 --> 00:40:59,665
+("Auld Lang Syne" playing)
+
+719
+00:41:03,544 --> 00:41:04,795
+You won the day, Denny.
+
+720
+00:41:05,212 --> 00:41:06,213
+Up is down.
+
+721
+00:41:06,714 --> 00:41:07,715
+You won it.
+
+722
+00:41:07,798 --> 00:41:09,800
+And you didn't want to bring me along.
+
+723
+00:41:10,384 --> 00:41:14,638
+Using the hooker in the "up is down" demonstrative was a deft touch.
+
+724
+00:41:14,722 --> 00:41:15,806
+It's all in the details.
+
+725
+00:41:18,392 --> 00:41:22,188
+I tried closing my eyes again to imagine.
+
+726
+00:41:22,730 --> 00:41:23,606
+I couldn't.
+
+727
+00:41:25,107 --> 00:41:27,526
+Nobody could, I suppose, unless they were there.
+
+728
+00:41:28,152 --> 00:41:29,403
+I was there.
+
+729
+00:41:30,654 --> 00:41:33,449
+Well, I flew over it in my Gulfstream.
+
+730
+00:41:34,033 --> 00:41:36,202
+-Doesn't that count? -To some.
+
+731
+00:41:39,246 --> 00:41:41,499
+-Can we talk about something else? -What?
+
+732
+00:41:43,042 --> 00:41:45,002
+-Vanessa. -(chuckles)
+
+733
+00:41:45,085 --> 00:41:46,629
+Oh, she's nasty,
+
+734
+00:41:46,712 --> 00:41:50,382
+in a prudy, puritanical, judgmental way.
+
+735
+00:41:50,799 --> 00:41:53,052
+On a scale of one to ten, what do you give my chances?
+
+736
+00:41:53,886 --> 00:41:54,803
+A minus-two.
+
+737
+00:41:54,887 --> 00:41:56,138
+(chuckles)
+
+738
+00:41:56,972 --> 00:42:00,434
+Denny Crane loves a challenge.
+
+739
+00:42:02,770 --> 00:42:04,772
+May old acquaintances be forgot.
+
+740
+00:42:04,855 --> 00:42:06,524
+And replaced with new ones.
+
+741
+00:42:09,109 --> 00:42:10,361
+Happy New Year, my friend.
+
+742
+00:42:11,237 --> 00:42:12,988
+-Looking up. -Looking up.
+
+743
+00:42:13,072 --> 00:42:14,240
+It's gonna be the best one yet.
+
+744
+00:42:14,323 --> 00:42:17,368
+("Auld Lang Syne" continues playing)
+
+745
+00:42:30,422 --> 00:42:31,632
+NARRATOR: Next on Boston Legal...
+
+746
+00:42:31,715 --> 00:42:33,342
+Who are you having sex with, Denise?
+
+747
+00:42:33,968 --> 00:42:35,010
+You are out of your mind.
+
+748
+00:42:35,094 --> 00:42:37,137
+It smells like Brad. Is it Brad?
+
+749
+00:42:37,221 --> 00:42:39,473
+How could he possibly know unless you told somebody?
+
+750
+00:42:39,557 --> 00:42:40,558
+I didn't tell anybody.
+
+751
+00:42:40,641 --> 00:42:43,519
+-What? -This time I detect both Brad and Jeffrey.
+
+752
+00:42:43,602 --> 00:42:44,853
+Want to pull out your three-wood?
+
+753
+00:42:44,937 --> 00:42:46,939
+-I got detained at the airport. -Why?
+
+754
+00:42:47,022 --> 00:42:48,566
+According to their records, I'm a terrorist.
+
+755
+00:42:48,649 --> 00:42:50,901
+-What would you like me to do? -We blow 'em up.
+
+756
+00:42:50,985 --> 00:42:54,655
+I will ask you nicely to put Denny's name on the fly list
+
+757
+00:42:54,738 --> 00:42:57,533
+or I will complicate your life in federal court.
+
+758
+00:42:57,616 --> 00:42:59,201
+You're talking to Homeland Security.
+
+759
+00:42:59,285 --> 00:43:00,369
+Let me shoot him.
+
+760
+00:43:02,121 --> 00:43:04,748
+(theme music playing)
+
