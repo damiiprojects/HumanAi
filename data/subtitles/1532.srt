@@ -1,0 +1,3437 @@
+﻿1
+00:00:06,252 --> 00:00:07,461
+Is that our P2P protocol?
+
+2
+00:00:07,753 --> 00:00:09,544
+-Yeah, I'm just hacking for fun.
+-Videochat?
+
+3
+00:00:09,544 --> 00:00:13,252
+-Boom.
+-Yes! I can... see you now.
+
+4
+00:00:13,252 --> 00:00:15,544
+It's me. Pakistani Denzel.
+
+5
+00:00:17,503 --> 00:00:19,753
+From the ashes
+will rise the phoenix
+
+6
+00:00:19,753 --> 00:00:22,503
+that shall be known as
+"Bachmanity."
+
+7
+00:00:22,795 --> 00:00:24,503
+That's what you're gonna
+call your company?
+
+8
+00:00:24,753 --> 00:00:28,294
+Coleman Blair partners
+would like to offer Pied Piper
+
+9
+00:00:28,294 --> 00:00:30,002
+six million dollars.
+
+10
+00:00:30,002 --> 00:00:32,252
+We'll just need
+your John Hancock.
+
+11
+00:00:32,252 --> 00:00:34,002
+-I can't.
+-Why the fuck not?!
+
+12
+00:00:34,002 --> 00:00:35,086
+Because the numbers are fake!
+
+13
+00:00:35,586 --> 00:00:38,753
+We bought fake users
+from a Bangladeshi click farm.
+
+14
+00:00:39,419 --> 00:00:40,586
+Laurie wants out.
+
+15
+00:00:40,836 --> 00:00:43,586
+Even a whiff of fraud
+is a mortal sin for VCs.
+
+16
+00:00:43,586 --> 00:00:44,795
+- Ow.
+
+17
+00:00:45,169 --> 00:00:47,669
+Pied Piper and all of its assets
+are now officially
+
+18
+00:00:47,669 --> 00:00:49,503
+the property of Bachmanity LLC.
+
+19
+00:00:49,503 --> 00:00:52,419
+-Did you just say "Bachmanity?"
+-They had the highest bid?
+
+20
+00:00:52,419 --> 00:00:54,252
+--Bachmanity it is then.
+
+21
+00:00:55,586 --> 00:00:57,294
+Richard, you pulled us
+out of a nosedive.
+
+22
+00:00:57,461 --> 00:01:01,252
+Of course, inevitably we will
+plummet towards the earth,
+
+23
+00:01:01,252 --> 00:01:03,628
+but in the meantime
+we are flying high.
+
+24
+00:01:15,461 --> 00:01:18,169
+No, I'll get
+my car tomorrow.
+I had too many.
+
+25
+00:01:18,169 --> 00:01:19,920
+Got an Uber coming.
+Thank you.
+
+26
+00:01:23,044 --> 00:01:24,252
+That was fast.
+
+27
+00:01:24,252 --> 00:01:26,628
+Hello. For Jim?
+
+28
+00:01:26,628 --> 00:01:27,669
+Yep.
+
+29
+00:01:29,169 --> 00:01:32,544
+Oh, would you--
+would you care
+for a water?
+
+30
+00:01:33,795 --> 00:01:35,336
+Why are
+your fingers orange?
+
+31
+00:01:35,336 --> 00:01:37,002
+It's-- It's iodine.
+
+32
+00:01:37,002 --> 00:01:38,461
+I've been...
+biting my nails,
+
+33
+00:01:38,461 --> 00:01:40,169
+so I put this on there
+to stop me from doing it.
+
+34
+00:01:40,169 --> 00:01:42,336
+Looks like Cheetos,
+tastes like asshole.
+
+35
+00:01:43,961 --> 00:01:46,127
+So, what do you do?
+
+36
+00:01:46,127 --> 00:01:49,002
+Venture capital
+over at Wood Opal.
+
+37
+00:01:49,002 --> 00:01:50,544
+Wow.
+
+38
+00:01:50,544 --> 00:01:52,127
+Wow. Good.
+
+39
+00:01:52,127 --> 00:01:54,336
+Mm-hmm.
+
+40
+00:01:54,336 --> 00:01:56,503
+Uh, can I take this?
+
+41
+00:01:56,503 --> 00:01:58,002
+Sure.
+All right.
+
+42
+00:01:59,336 --> 00:02:00,544
+Hello, hi!
+
+43
+00:02:00,544 --> 00:02:02,211
+My goodness,
+this video chat app
+
+44
+00:02:02,211 --> 00:02:05,336
+is light-years ahead
+of anything else out there
+on the market.
+
+45
+00:02:05,336 --> 00:02:06,378
+I agree.
+
+46
+00:02:06,378 --> 00:02:09,669
+Yes, and you can add
+multiple concurrent users
+
+47
+00:02:09,669 --> 00:02:13,378
+with no loss
+in picture quality,
+even on conventional 3G.
+
+48
+00:02:13,378 --> 00:02:15,711
+Let's see what happens
+when we add more friends.
+
+49
+00:02:16,711 --> 00:02:18,669
+Hi, friend.
+What's up?
+
+50
+00:02:18,669 --> 00:02:20,378
+Hello, friend.
+
+51
+00:02:20,378 --> 00:02:23,002
+Hey, should we add
+another friend?
+
+52
+00:02:23,002 --> 00:02:24,252
+Yeah, we should.
+
+53
+00:02:24,252 --> 00:02:27,127
+How many friends can we
+conference at the same time?
+
+54
+00:02:27,127 --> 00:02:30,378
+Well, thanks to the amazing
+new TURN server,
+
+55
+00:02:30,378 --> 00:02:31,669
+as many as you like.
+
+56
+00:02:31,669 --> 00:02:35,044
+What if someone is in an area
+with poor cellular reception?
+
+57
+00:02:35,044 --> 00:02:36,544
+I doubt it would even work.
+
+58
+00:02:36,544 --> 00:02:39,086
+And if it did, the lag,
+the video quality...
+
+59
+00:02:39,086 --> 00:02:40,211
+...that would
+be horrible.
+
+60
+00:02:40,211 --> 00:02:41,795
+Well, let's find out.
+
+61
+00:02:41,795 --> 00:02:43,378
+Could you keep your eyes
+on the road, please?
+
+62
+00:02:43,378 --> 00:02:44,961
+Yeah, got it.
+I'm on it.
+
+63
+00:02:44,961 --> 00:02:46,127
+Hey, friends.
+
+64
+00:02:46,127 --> 00:02:48,753
+Wow! Look at that.
+The image is so clear.
+
+65
+00:02:48,753 --> 00:02:50,628
+We all look amazing,
+don't we?
+
+66
+00:02:50,628 --> 00:02:52,169
+Yeah, we really do.
+Yes.
+
+67
+00:02:52,169 --> 00:02:54,378
+Is that really just on
+a cell signal?
+
+68
+00:02:54,378 --> 00:02:55,378
+Uh, yes.
+
+69
+00:02:55,378 --> 00:02:57,711
+This is the amazing
+new company PiperChat.
+
+70
+00:02:59,419 --> 00:03:00,920
+Wait a minute.
+
+71
+00:03:00,920 --> 00:03:04,044
+I saw you at TechCrunch.
+You're Richard Hendricks.
+
+72
+00:03:04,044 --> 00:03:06,378
+The very same. Yeah.
+You're the fucking guy
+
+73
+00:03:06,378 --> 00:03:08,252
+that tried to walk
+into Coleman Blair
+
+74
+00:03:08,252 --> 00:03:09,252
+with fraudulent numbers.
+
+75
+00:03:09,252 --> 00:03:10,419
+- No!
+Uh-oh.
+
+76
+00:03:10,419 --> 00:03:12,211
+- That was my fault.
+- Yes, but no.
+
+77
+00:03:12,211 --> 00:03:14,711
+I mean, that--
+that's the old thing.
+This is the new thing,
+
+78
+00:03:14,711 --> 00:03:16,252
+and I can assure you,
+it's very, very real.
+
+79
+00:03:16,252 --> 00:03:19,086
+You're not even my driver.
+This says Sandeep
+in an Escalade.
+
+80
+00:03:19,086 --> 00:03:21,378
+Ah, shit.
+Look, look.
+
+81
+00:03:21,378 --> 00:03:23,586
+No one will even talk to us,
+which is crazy.
+
+82
+00:03:23,586 --> 00:03:26,252
+We just surpassed 120,000
+daily active users
+
+83
+00:03:26,252 --> 00:03:30,169
+and we're growing at a rate
+of 18 percent, organically,
+week over week.
+
+84
+00:03:30,169 --> 00:03:32,086
+Richard, that's
+Facebook-level growth.
+
+85
+00:03:32,086 --> 00:03:33,419
+- Pull over now.
+- That is great!
+
+86
+00:03:33,419 --> 00:03:34,961
+Richard, Richard,
+do not pull over.
+
+87
+00:03:34,961 --> 00:03:37,336
+You will never see him again
+if he gets out.
+I am not involved!
+
+88
+00:03:37,336 --> 00:03:38,628
+Richard,
+can you hear me?
+
+89
+00:03:38,628 --> 00:03:40,211
+Okay, for real, Richard.
+You have to pull over.
+
+90
+00:03:40,211 --> 00:03:42,628
+Richard, do not--
+do not pull over.
+You'll never see him again.
+
+91
+00:03:42,628 --> 00:03:44,503
+Hey, are you
+on the shitter?
+Pull the fuck over.
+
+92
+00:03:45,628 --> 00:03:47,044
+- Richard!
+- Okay.
+
+93
+00:03:47,044 --> 00:03:49,461
+What the fuck? Are you seriously
+trying to kidnap me right now?
+
+94
+00:03:49,461 --> 00:03:51,795
+No. It's the locks.
+I-- I don't know.
+It's not my car.
+
+95
+00:03:51,795 --> 00:03:53,211
+Child locks are on.
+
+96
+00:03:53,211 --> 00:03:55,252
+I was babysitting my friend
+Gloria's great-granddaughter.
+
+97
+00:03:55,252 --> 00:03:56,544
+It's on the left.
+
+98
+00:03:56,544 --> 00:03:59,294
+Got it. Look, look, look.
+God damn it!
+
+99
+00:03:59,294 --> 00:04:01,002
+Come on. Listen to me.
+
+100
+00:04:01,002 --> 00:04:03,211
+We are desperate.
+We need funding.
+
+101
+00:04:03,211 --> 00:04:04,419
+You need funding?
+Yes.
+
+102
+00:04:05,503 --> 00:04:07,294
+Hit a million
+daily active users
+
+103
+00:04:07,294 --> 00:04:09,336
+while sustaining
+the same kind of growth,
+
+104
+00:04:09,336 --> 00:04:12,586
+then everybody in town
+will be trying to kidnap you.
+
+105
+00:04:12,586 --> 00:04:13,878
+Problem solved.
+
+106
+00:04:13,878 --> 00:04:15,294
+Yeah,
+easy for you to say.
+
+107
+00:04:15,294 --> 00:04:17,503
+Can you imagine how much
+these servers are costing me
+
+108
+00:04:17,503 --> 00:04:19,169
+just to keep
+this ship afloat?
+
+109
+00:04:19,169 --> 00:04:22,252
+Right, and every new user
+increases our server cost.
+
+110
+00:04:22,252 --> 00:04:24,503
+Really? I'm sorry.
+
+111
+00:04:24,503 --> 00:04:27,002
+Is it hard
+to become a billionaire?
+
+112
+00:04:27,002 --> 00:04:29,669
+Welcome to the Valley,
+assholes.
+
+113
+00:04:30,669 --> 00:04:32,169
+Fuck.
+
+114
+00:04:32,169 --> 00:04:35,211
+What a dick.
+Well, assuming
+we don't get arrested,
+
+115
+00:04:35,211 --> 00:04:36,795
+looks like we have
+to work our asses off
+
+116
+00:04:36,795 --> 00:04:38,628
+to reduce
+our hosting bill.
+
+117
+00:04:40,336 --> 00:04:41,544
+Hi.
+Hi.
+
+118
+00:04:41,544 --> 00:04:44,002
+If you actually get
+to a million users...
+
+119
+00:04:44,920 --> 00:04:47,002
+call me.
+My cell's on the back.
+
+120
+00:04:47,002 --> 00:04:48,044
+Oh, okay.
+
+121
+00:04:59,211 --> 00:05:00,252
+Did you finish?
+
+122
+00:05:00,252 --> 00:05:01,753
+Yeah, I just pushed my code.
+
+123
+00:05:01,753 --> 00:05:03,086
+Took me
+two fucking days,
+
+124
+00:05:03,086 --> 00:05:05,836
+but I broke up
+our entire code base
+into parallel services.
+
+125
+00:05:05,836 --> 00:05:07,586
+You know, this whole job
+would've been a lot easier
+
+126
+00:05:07,586 --> 00:05:10,127
+if you hadn't
+designed sloppy services
+in the first place.
+
+127
+00:05:10,127 --> 00:05:11,086
+Oh, silly me.
+
+128
+00:05:11,086 --> 00:05:12,669
+I guess when
+I hacked together
+
+129
+00:05:12,669 --> 00:05:14,336
+the video chat
+as an in-house tool,
+
+130
+00:05:14,336 --> 00:05:17,002
+I didn't foresee
+that hundreds of thousands
+of people
+
+131
+00:05:17,002 --> 00:05:20,086
+would shit themselves over
+how fucking awesome it was.
+
+132
+00:05:20,086 --> 00:05:22,461
+I'll never underestimate
+my talents again.
+
+133
+00:05:22,461 --> 00:05:25,378
+Don't worry.
+I'll continue
+to do it for you.
+
+134
+00:05:25,378 --> 00:05:27,169
+Less talk,
+more work, boys.
+
+135
+00:05:27,169 --> 00:05:29,378
+I'm not paying you
+to coffee klatsch
+
+136
+00:05:29,378 --> 00:05:31,044
+like a bunch
+of fucking yentas.
+
+137
+00:05:31,044 --> 00:05:32,294
+You're not paying us at all.
+
+138
+00:05:32,294 --> 00:05:34,628
+I'm not paying you
+because you're not
+the one
+
+139
+00:05:34,628 --> 00:05:37,211
+getting fucked face-first
+by your credit card company
+
+140
+00:05:37,211 --> 00:05:39,419
+because of massive
+AWS hosting fees.
+
+141
+00:05:39,419 --> 00:05:42,002
+Well, you should
+bear 100 percent
+of the company's cost,
+
+142
+00:05:42,002 --> 00:05:44,920
+seeing as you do own
+100 percent of the company.
+
+143
+00:05:44,920 --> 00:05:47,252
+What's taking you so long
+to give us our fucking shares?
+
+144
+00:05:47,252 --> 00:05:49,711
+Recapping
+a company is complex.
+
+145
+00:05:49,711 --> 00:05:52,711
+But I assure you,
+Big Head and I are
+on the case.
+
+146
+00:05:52,711 --> 00:05:54,961
+You better be.
+We're not gonna
+work for free forever.
+
+147
+00:05:56,753 --> 00:05:59,086
+Hey, the Karachi Kid
+and I finished.
+
+148
+00:05:59,086 --> 00:06:00,294
+Did you push your code?
+
+149
+00:06:01,378 --> 00:06:02,628
+Uh...
+
+150
+00:06:02,628 --> 00:06:03,795
+actually, no.
+
+151
+00:06:03,795 --> 00:06:06,086
+Well, Your Highness,
+could you please push
+your code?
+
+152
+00:06:06,086 --> 00:06:07,586
+Well, I couldn't
+push that code,
+
+153
+00:06:07,586 --> 00:06:10,169
+because I didn't
+write that code.
+
+154
+00:06:10,169 --> 00:06:12,753
+What? We stayed up
+for two fucking days.
+
+155
+00:06:12,753 --> 00:06:14,086
+Why didn't you write
+your code?
+
+156
+00:06:14,086 --> 00:06:17,211
+Well, because I was working
+on something much better.
+
+157
+00:06:18,753 --> 00:06:22,461
+So, I started to optimize
+our code to handle higher tr...
+
+158
+00:06:24,628 --> 00:06:26,753
+You're supposed
+to follow me.
+
+159
+00:06:26,753 --> 00:06:27,961
+Oh.
+
+160
+00:06:27,961 --> 00:06:30,628
+I, uh, I started
+to optimize our code
+
+161
+00:06:30,628 --> 00:06:31,878
+to handle
+higher traffic.
+
+162
+00:06:31,878 --> 00:06:34,461
+Then it occurred to me,
+why rewrite our old code
+
+163
+00:06:34,461 --> 00:06:36,961
+when I can build
+a new encoder
+
+164
+00:06:36,961 --> 00:06:40,294
+that doesn't strip away
+a ton of channels and metadata.
+
+165
+00:06:41,419 --> 00:06:44,628
+So, I extended
+my compression algorithm
+
+166
+00:06:44,628 --> 00:06:48,086
+to support-- get this--
+12-bit color.
+
+167
+00:06:50,461 --> 00:06:53,628
+Okay, so our users will be
+able to experience
+
+168
+00:06:53,628 --> 00:06:56,127
+a 10 percent increase
+in image quality
+
+169
+00:06:56,127 --> 00:06:59,795
+with absolutely no increase
+in server load whatsoever.
+
+170
+00:06:59,795 --> 00:07:02,044
+Just-Just-Just--
+Just watch this.
+
+171
+00:07:02,044 --> 00:07:03,836
+Before.
+
+172
+00:07:03,836 --> 00:07:04,878
+After.
+
+173
+00:07:04,878 --> 00:07:06,294
+Before.
+
+174
+00:07:06,294 --> 00:07:07,669
+After.
+
+175
+00:07:07,669 --> 00:07:10,419
+Richard, I'm trying
+very hard
+
+176
+00:07:10,419 --> 00:07:12,878
+not to completely
+lose my shit right now.
+
+177
+00:07:12,878 --> 00:07:14,002
+I get it. I get it.
+
+178
+00:07:14,002 --> 00:07:16,836
+After every VC in town
+turned us down,
+
+179
+00:07:16,836 --> 00:07:20,044
+we decided
+that the best way
+to stay alive
+
+180
+00:07:20,044 --> 00:07:24,836
+until we got to a million users
+was to cut server usage.
+
+181
+00:07:24,836 --> 00:07:25,961
+Remember that?
+
+182
+00:07:25,961 --> 00:07:27,878
+The whole reason
+that Gilfoyle and I
+
+183
+00:07:27,878 --> 00:07:30,336
+stayed up for 48
+fucking straight hours
+
+184
+00:07:30,336 --> 00:07:33,669
+was to decrease
+server load,
+
+185
+00:07:33,669 --> 00:07:35,669
+not keep it the same.
+
+186
+00:07:35,669 --> 00:07:37,795
+Technically, the reason
+why we stayed up for two days
+
+187
+00:07:37,795 --> 00:07:40,461
+was to maximize our ability
+to get a million users,
+
+188
+00:07:40,461 --> 00:07:42,044
+and I just did that.
+
+189
+00:07:42,044 --> 00:07:45,586
+Because who doesn't want
+10 percent better image quality?
+
+190
+00:07:45,586 --> 00:07:47,669
+Who doesn't want it?
+Everyone.
+
+191
+00:07:47,669 --> 00:07:49,044
+Everyone doesn't want it!
+
+192
+00:07:49,044 --> 00:07:50,920
+We already have
+the best video chat.
+
+193
+00:07:50,920 --> 00:07:52,503
+People are using this
+on their cellphones.
+
+194
+00:07:52,503 --> 00:07:54,753
+They're not gonna be able
+to tell the fucking difference.
+
+195
+00:07:54,753 --> 00:07:56,544
+Guys, this is
+a better product,
+
+196
+00:07:56,544 --> 00:07:59,544
+and I'm the CEO, and I'm gonna
+say this is where we go.
+
+197
+00:07:59,544 --> 00:08:01,628
+You fucking prick.
+Whoa.
+
+198
+00:08:01,628 --> 00:08:04,336
+Guys...
+please be civil.
+
+199
+00:08:04,336 --> 00:08:06,711
+You hate the video chat.
+I don't hate
+the video chat, Dinesh.
+
+200
+00:08:06,711 --> 00:08:09,211
+You've always
+hated the video chat,
+because it's my thing,
+
+201
+00:08:09,211 --> 00:08:11,169
+and you wanna rewrite it
+to make it all about you.
+
+202
+00:08:11,169 --> 00:08:12,878
+You're fucking jealous.
+
+203
+00:08:12,878 --> 00:08:14,503
+Jealous? Jealous?
+
+204
+00:08:14,503 --> 00:08:16,711
+You built the video chat,
+I'll give you that. Okay.
+
+205
+00:08:16,711 --> 00:08:19,544
+You did, but you did it
+using my algorithm.
+
+206
+00:08:19,544 --> 00:08:21,795
+Right, like when Picasso
+painted a masterpiece,
+
+207
+00:08:21,795 --> 00:08:23,461
+the guy who made
+the brushes and the paint
+
+208
+00:08:23,461 --> 00:08:24,836
+deserved all the credit, right?
+
+209
+00:08:24,836 --> 00:08:26,002
+So you're Picasso now?
+
+210
+00:08:26,002 --> 00:08:28,086
+I think I need to... leave,
+
+211
+00:08:28,086 --> 00:08:29,378
+but I love you guys.
+
+212
+00:08:29,378 --> 00:08:30,586
+Dinesh, I'm sorry,
+
+213
+00:08:30,586 --> 00:08:32,920
+but I think we should be
+doing a little bit more
+
+214
+00:08:32,920 --> 00:08:34,920
+with this revolutionary
+compression algorithm
+
+215
+00:08:34,920 --> 00:08:36,211
+than passable video chat.
+
+216
+00:08:36,211 --> 00:08:38,586
+But we already
+did more, Richard.
+
+217
+00:08:38,586 --> 00:08:40,419
+It was called
+"the platform."
+
+218
+00:08:40,419 --> 00:08:42,252
+And it was exactly
+what you wanted to make,
+
+219
+00:08:42,252 --> 00:08:44,086
+and it fucking failed, okay?
+
+220
+00:08:44,086 --> 00:08:46,252
+I'm sorry,
+but it's bad enough
+
+221
+00:08:46,252 --> 00:08:48,294
+that we can't get any funding
+because of you.
+
+222
+00:08:48,294 --> 00:08:50,002
+You're killing us out there.
+
+223
+00:08:50,002 --> 00:08:52,753
+Don't also sabotage us
+in here, too.
+
+224
+00:08:52,753 --> 00:08:54,795
+Pied Piper is
+a video chat company.
+
+225
+00:08:54,795 --> 00:08:56,711
+Get your head around that.
+
+226
+00:08:59,294 --> 00:09:01,795
+I'm quite certain
+I've never said this before.
+
+227
+00:09:03,044 --> 00:09:04,753
+I agree with Dinesh.
+
+228
+00:09:10,961 --> 00:09:11,961
+Well.
+
+229
+00:09:17,252 --> 00:09:21,628
+Oh. Well, that was just
+a whole heap of fun.
+
+230
+00:09:21,628 --> 00:09:25,252
+Ordinarily, I loathe
+coming to China, but when
+you close a deal like that,
+
+231
+00:09:25,252 --> 00:09:28,169
+it makes the whole trip
+a delight.
+
+232
+00:09:28,169 --> 00:09:29,795
+Champagne, gentlemen?
+
+233
+00:09:29,795 --> 00:09:31,753
+I think that's
+very much in order.
+
+234
+00:09:33,086 --> 00:09:35,127
+I know you don't
+toot your own horn,
+
+235
+00:09:35,127 --> 00:09:36,711
+so I'll do it for you.
+
+236
+00:09:36,711 --> 00:09:37,961
+Here to you, Jack,
+
+237
+00:09:37,961 --> 00:09:40,002
+and to your
+Hooli/Endframe box
+
+238
+00:09:40,002 --> 00:09:43,294
+becoming the most successful
+American data storage appliance
+
+239
+00:09:43,294 --> 00:09:45,920
+to ever be manufactured
+in China.
+
+240
+00:09:46,961 --> 00:09:47,961
+Toot, toot.
+
+241
+00:09:47,961 --> 00:09:52,211
+Watch your back, Jeff Bezos,
+here comes Hooli.
+
+242
+00:09:52,211 --> 00:09:55,169
+All right, gentlemen...
+our flight today
+
+243
+00:09:55,169 --> 00:09:57,419
+from Shanghai
+to Moffett Field
+in Mountain View
+
+244
+00:09:57,419 --> 00:09:59,961
+will be just over 11 hours,
+so if you'll just--
+
+245
+00:09:59,961 --> 00:10:03,961
+Oh, actually, I was
+headed up to Jackson Hole,
+see the wife and kids.
+
+246
+00:10:03,961 --> 00:10:05,878
+I-- I was gonna
+charter up tomorrow,
+
+247
+00:10:05,878 --> 00:10:08,503
+but maybe you could
+ask the boys
+
+248
+00:10:08,503 --> 00:10:10,503
+just to drop me off
+on the way?
+
+249
+00:10:10,503 --> 00:10:11,961
+Save me the trouble?
+
+250
+00:10:11,961 --> 00:10:14,044
+Of course.
+
+251
+00:10:14,044 --> 00:10:16,669
+Well, and I mean,
+it's really not a big deal,
+
+252
+00:10:16,669 --> 00:10:20,002
+but since we are headed east,
+I think Jackson is further.
+
+253
+00:10:20,002 --> 00:10:21,503
+Maybe we'll head
+to Moffett first,
+
+254
+00:10:21,503 --> 00:10:23,711
+then have the guys hop you
+onto Jackson, okay?
+
+255
+00:10:23,711 --> 00:10:26,378
+Well-- Well, actually,
+on flights like this,
+
+256
+00:10:26,378 --> 00:10:28,252
+the boys like
+to go over the Pole,
+
+257
+00:10:28,252 --> 00:10:31,044
+so that, technically,
+is a little more north
+to south,
+
+258
+00:10:31,044 --> 00:10:33,211
+and Jackson
+is quite a bit
+further north.
+
+259
+00:10:33,211 --> 00:10:35,211
+So I think, maybe,
+just go to Jackson first,
+
+260
+00:10:35,211 --> 00:10:37,294
+then head on off to Moffett.
+That sound good?
+
+261
+00:10:37,294 --> 00:10:39,378
+Of course.
+Great.
+
+262
+00:10:39,378 --> 00:10:41,252
+I'm gonna get a pillow.
+
+263
+00:10:47,378 --> 00:10:51,044
+You know what
+we desperately
+need is a palapa.
+
+264
+00:10:51,044 --> 00:10:52,544
+A ploppa?
+
+265
+00:10:52,544 --> 00:10:54,252
+A palapa.
+
+266
+00:10:54,252 --> 00:10:57,127
+It's a Mexican structure
+with palm fronds.
+
+267
+00:10:57,127 --> 00:10:58,544
+It's essentially a gazebo,
+
+268
+00:10:58,544 --> 00:11:03,211
+but spicier and with a south-
+of-the-border kind of vibe.
+
+269
+00:11:03,211 --> 00:11:06,044
+I think it would make us
+feel less exposed.
+
+270
+00:11:06,044 --> 00:11:08,544
+And generally,
+I think it would
+be good for morale.
+
+271
+00:11:08,544 --> 00:11:11,586
+Speaking of which,
+morale has not exactly
+been skyrocketing.
+
+272
+00:11:11,586 --> 00:11:15,294
+So, we need to get this
+cap table done tout de suite.
+
+273
+00:11:15,294 --> 00:11:16,920
+Richard and the fellows
+
+274
+00:11:16,920 --> 00:11:19,419
+are entitled to 40 percent
+of the company.
+
+275
+00:11:19,419 --> 00:11:20,669
+Now, if we each
+give 20 percent,
+
+276
+00:11:20,669 --> 00:11:23,878
+we would still own
+30 percent each.
+
+277
+00:11:23,878 --> 00:11:25,378
+That seems fair.
+
+278
+00:11:25,378 --> 00:11:26,920
+Seems totally fair to me.
+
+279
+00:11:26,920 --> 00:11:28,127
+Dad?
+
+280
+00:11:28,127 --> 00:11:30,461
+Nope. Not gonna happen.
+
+281
+00:11:30,461 --> 00:11:33,127
+Mr. Bighetti,
+with all due respect, I--
+
+282
+00:11:33,127 --> 00:11:34,544
+If you had any respect,
+
+283
+00:11:34,544 --> 00:11:37,419
+you wouldn't have talked my son
+into wasting his money...
+
+284
+00:11:37,419 --> 00:11:38,378
+again.
+
+285
+00:11:38,378 --> 00:11:40,252
+My son's not
+giving up one share.
+
+286
+00:11:40,252 --> 00:11:42,086
+Not now, not ever.
+
+287
+00:11:42,086 --> 00:11:45,711
+Mr. Bighetti, if you're
+going to control your son's
+board seat,
+
+288
+00:11:45,711 --> 00:11:47,378
+these decisions
+have to be unanimous.
+
+289
+00:11:47,378 --> 00:11:48,920
+You're going
+to kill this comp--
+
+290
+00:11:48,920 --> 00:11:50,336
+I don't care.
+
+291
+00:11:50,336 --> 00:11:52,795
+In my eyes,
+the company is
+already dead.
+
+292
+00:11:52,795 --> 00:11:53,961
+Killed by you.
+
+293
+00:11:54,920 --> 00:11:56,378
+That's my edge.
+
+294
+00:11:56,378 --> 00:11:58,086
+If all I accomplish
+by doing this
+
+295
+00:11:58,086 --> 00:12:01,086
+is making you as miserable
+as you've made me
+
+296
+00:12:01,086 --> 00:12:03,336
+watching you fleece my son,
+
+297
+00:12:03,336 --> 00:12:04,795
+then I'm okay with that.
+
+298
+00:12:04,795 --> 00:12:06,795
+He seems okay
+with that.
+
+299
+00:12:06,795 --> 00:12:09,169
+So you expect me
+to give the 40 percent
+
+300
+00:12:09,169 --> 00:12:12,252
+to the gents
+from my 50 percent,
+
+301
+00:12:12,252 --> 00:12:14,586
+effectively leaving me
+with 10 percent?
+
+302
+00:12:14,586 --> 00:12:15,878
+Yes.
+
+303
+00:12:15,878 --> 00:12:17,378
+No. No, no, no.
+
+304
+00:12:17,378 --> 00:12:21,753
+Then I would've
+invested 500 thou--
+a half of a million dollars
+
+305
+00:12:21,753 --> 00:12:23,878
+just to end up
+where I started?
+
+306
+00:12:23,878 --> 00:12:25,086
+Unacceptable.
+
+307
+00:12:25,086 --> 00:12:26,836
+I can accept that.
+
+308
+00:12:26,836 --> 00:12:28,378
+I'm going to bed.
+
+309
+00:12:28,378 --> 00:12:30,169
+Good night,
+Brown Bear.
+
+310
+00:12:30,169 --> 00:12:31,461
+Love you, Papa Bear.
+
+311
+00:12:50,086 --> 00:12:51,878
+Goddamn motherfucker.
+
+312
+00:12:51,878 --> 00:12:55,252
+- I mean, the guys are right.
+- I'm fucking up the company.
+
+313
+00:12:55,252 --> 00:12:57,169
+I'm not helping
+in any way.
+
+314
+00:12:57,169 --> 00:13:00,419
+You're certainly not helping
+your cuticles by biting on them.
+
+315
+00:13:00,419 --> 00:13:03,252
+Your nail beds
+are gonna get infected.
+
+316
+00:13:03,252 --> 00:13:05,086
+Where'd you learn how
+to do this, anyway?
+
+317
+00:13:05,086 --> 00:13:08,336
+When I was on the street,
+it was a means of survival.
+
+318
+00:13:09,836 --> 00:13:12,336
+I don't know, it's just that...
+
+319
+00:13:12,336 --> 00:13:14,169
+I mean, I almost killed us,
+
+320
+00:13:14,169 --> 00:13:16,127
+the company,
+and that is so selfish.
+
+321
+00:13:16,127 --> 00:13:18,419
+I mean, if we have to get
+a million users,
+
+322
+00:13:18,419 --> 00:13:21,086
+I need to get us funding,
+right now.
+
+323
+00:13:21,086 --> 00:13:22,878
+How? We've already
+been turned down
+
+324
+00:13:22,878 --> 00:13:24,878
+by every
+respectable VC in town.
+
+325
+00:13:27,378 --> 00:13:30,211
+Who said anything
+about... respectable?
+
+326
+00:13:32,419 --> 00:13:33,920
+Oh, Richard, no.
+
+327
+00:13:33,920 --> 00:13:36,211
+Fuck yes,
+I want to talk business.
+What's the play?
+
+328
+00:13:36,211 --> 00:13:37,795
+Let's fuck this thing
+right in the pussy.
+
+329
+00:13:37,795 --> 00:13:40,378
+Thanks for meeting me here.
+
+330
+00:13:40,378 --> 00:13:42,211
+My fucking nanny
+got another DUI
+
+331
+00:13:42,211 --> 00:13:44,044
+and lost her license,
+and I'm stuck picking up
+
+332
+00:13:44,044 --> 00:13:46,127
+my own kid
+like an asshole.
+So what's up?
+
+333
+00:13:46,127 --> 00:13:47,711
+Uhh...
+
+334
+00:13:47,711 --> 00:13:51,378
+Well, I know
+you wanted to buy
+Erlich's Pied Piper shares
+
+335
+00:13:51,378 --> 00:13:53,294
+back in the previous iteration,
+the platform.
+
+336
+00:13:53,294 --> 00:13:56,002
+Well, I was hoping
+you would want to come on
+as a follow-on investor
+
+337
+00:13:56,002 --> 00:13:58,252
+for the current platform.
+The video chat?
+
+338
+00:13:58,252 --> 00:14:01,252
+Yeah. It's got a great tech.
+We're growing like crazy.
+
+339
+00:14:01,252 --> 00:14:03,753
+In fact,
+that's why we need funding,
+to keep up with the users,
+
+340
+00:14:03,753 --> 00:14:06,961
+and I think it could be
+really good if we could
+just keep it going.
+
+341
+00:14:06,961 --> 00:14:08,753
+No, you don't.
+
+342
+00:14:08,753 --> 00:14:10,294
+What?
+
+343
+00:14:10,294 --> 00:14:11,669
+You don't like it.
+
+344
+00:14:11,669 --> 00:14:13,336
+You don't believe
+in this product
+you're selling.
+
+345
+00:14:13,336 --> 00:14:18,252
+Russ, no, that's--
+It's a good, sound business.
+
+346
+00:14:18,252 --> 00:14:19,961
+As I said,
+the tech is great
+
+347
+00:14:19,961 --> 00:14:21,753
+and all the guys
+are really behind it.
+
+348
+00:14:21,753 --> 00:14:23,127
+But you're not
+behind it, Richard.
+
+349
+00:14:23,127 --> 00:14:26,878
+I can tell, and as much
+as you want to be, you're not.
+
+350
+00:14:26,878 --> 00:14:28,586
+It's like this.
+
+351
+00:14:28,586 --> 00:14:30,336
+You're trying
+to date a woman,
+
+352
+00:14:30,336 --> 00:14:32,920
+but deep down in your heart
+you know you're gay.
+Uhh...
+
+353
+00:14:32,920 --> 00:14:36,461
+Deep in your soul,
+you know you would
+rather be plowing a dude!
+
+354
+00:14:36,461 --> 00:14:39,795
+I don't-- I do--
+Okay, what dude?
+
+355
+00:14:39,795 --> 00:14:42,878
+It could be any dude,
+as long as you really
+want to fuck him.
+
+356
+00:14:42,878 --> 00:14:44,961
+It could be a--
+a twink, a bear,
+
+357
+00:14:44,961 --> 00:14:47,127
+an otter, a circuit queen,
+a chub, a pup, a gipster,
+
+358
+00:14:47,127 --> 00:14:49,669
+a daddy chaser, a leather man,
+a ladyboy, a Donald Duck.
+
+359
+00:14:49,669 --> 00:14:52,711
+Donald Duck's a gay guy who's
+been kicked out of the Navy.
+
+360
+00:14:52,711 --> 00:14:54,294
+H-How do you know
+so many gay things?
+
+361
+00:14:54,294 --> 00:14:57,127
+My grandfather just
+came out of the closet.
+Beautiful. Very inspiring.
+
+362
+00:14:57,127 --> 00:15:00,044
+But the point is,
+if you're gonna spend
+all day fucking,
+
+363
+00:15:00,044 --> 00:15:03,503
+shouldn't Pied Piper be
+a dude you wanna fuck?
+
+364
+00:15:04,795 --> 00:15:06,211
+All right.
+Let's do an exercise.
+
+365
+00:15:06,211 --> 00:15:07,961
+You've got unlimited time
+and resources,
+
+366
+00:15:07,961 --> 00:15:10,294
+you can build anything
+in the world you want
+with your compression,
+
+367
+00:15:10,294 --> 00:15:11,628
+anything at all,
+what's it gonna be?
+
+368
+00:15:11,628 --> 00:15:14,211
+- Three, two, one, go.
+- Go, go, go.
+
+369
+00:15:14,211 --> 00:15:16,669
+You said I have
+unlimited time?
+Now. Now, now!
+
+370
+00:15:16,669 --> 00:15:18,252
+A new Internet.
+
+371
+00:15:18,252 --> 00:15:20,294
+What? Why?
+
+372
+00:15:20,294 --> 00:15:23,544
+Okay. Well, I haven't really
+thought this through, so...
+
+373
+00:15:25,336 --> 00:15:27,169
+Okay.
+
+374
+00:15:27,169 --> 00:15:29,044
+I own a telescope...
+Of course you do.
+
+375
+00:15:29,044 --> 00:15:33,127
+...and I brought it out
+one night to look
+at the full moon.
+
+376
+00:15:33,127 --> 00:15:35,836
+Of course you did.
+And I got to thinking...
+
+377
+00:15:36,753 --> 00:15:39,169
+"Wow, we put
+a man on the moon
+
+378
+00:15:39,169 --> 00:15:42,378
+using the computing power
+of a handheld calculator."
+
+379
+00:15:43,378 --> 00:15:45,711
+And then I thought,
+"Okay...
+
+380
+00:15:45,711 --> 00:15:48,961
+"there's literally millions
+of times
+
+381
+00:15:48,961 --> 00:15:50,836
+"more computing power
+in my phone
+
+382
+00:15:50,836 --> 00:15:53,920
+and that's just
+sitting in my pocket
+doing nothing." Right?
+
+383
+00:15:53,920 --> 00:15:57,461
+So then I thought, there's,
+what, billions of phones
+
+384
+00:15:57,461 --> 00:16:00,336
+all around the world
+with the same computing power
+
+385
+00:16:00,336 --> 00:16:02,169
+just sitting
+in people's pockets.
+
+386
+00:16:02,169 --> 00:16:06,711
+So then I thought,
+"What if we use
+all those phones
+
+387
+00:16:06,711 --> 00:16:08,544
+to build
+a massive network?"
+
+388
+00:16:08,544 --> 00:16:11,419
+We use
+my compression algorithm
+
+389
+00:16:11,419 --> 00:16:14,419
+to make everything
+small and efficient to move
+things around, and...
+
+390
+00:16:15,461 --> 00:16:16,920
+if we could do it...
+
+391
+00:16:16,920 --> 00:16:20,711
+we could build a completely
+decentralized version
+
+392
+00:16:20,711 --> 00:16:23,378
+of our current Internet,
+with no firewalls,
+
+393
+00:16:23,378 --> 00:16:26,711
+no tolls,
+no government regulation,
+
+394
+00:16:26,711 --> 00:16:30,002
+no spying.
+Information...
+
+395
+00:16:30,002 --> 00:16:32,378
+would be totally free
+in every sense of the word.
+
+396
+00:16:33,336 --> 00:16:35,211
+You wanna build
+a new Internet?
+
+397
+00:16:35,211 --> 00:16:38,795
+Yeah, it's--
+Richard, I like it.
+
+398
+00:16:38,795 --> 00:16:40,211
+That I would fund.
+
+399
+00:16:40,211 --> 00:16:42,586
+Well, I-I-- I don't know
+if it's possible, and--
+
+400
+00:16:42,586 --> 00:16:45,211
+Look, if this new Internet
+is the man of your dreams
+
+401
+00:16:45,211 --> 00:16:47,044
+and this is the man
+that you wanna fuck,
+
+402
+00:16:47,044 --> 00:16:48,378
+then you need
+to fuck him.
+
+403
+00:16:48,378 --> 00:16:50,378
+That man
+I will pay you
+to fuck.
+
+404
+00:16:50,378 --> 00:16:51,544
+Where the fuck
+is that kid?
+
+405
+00:16:52,628 --> 00:16:53,628
+Wait a minute.
+
+406
+00:16:54,753 --> 00:16:55,753
+Aw, shit.
+
+407
+00:16:55,753 --> 00:16:57,419
+They kicked us
+out of this place.
+
+408
+00:16:57,419 --> 00:17:00,211
+I'm at the wrong
+fucking school.
+
+409
+00:17:00,211 --> 00:17:04,461
+Richard, you find that man,
+fuck him good.
+
+410
+00:17:04,461 --> 00:17:06,544
+Careful please.
+He's gonna peel out.
+
+411
+00:17:06,544 --> 00:17:09,544
+♪ Cut my life into pieces,
+this is my last resort ♪
+
+412
+00:17:14,586 --> 00:17:16,586
+Monica, I need to--
+
+413
+00:17:16,586 --> 00:17:18,544
+Oh. You're not...
+
+414
+00:17:18,544 --> 00:17:22,169
+Monica? No. Thank God.
+I'm Ed Chen.
+
+415
+00:17:22,169 --> 00:17:25,211
+Laurie put me in the good office
+and moved Monica down the hall.
+
+416
+00:17:26,211 --> 00:17:27,836
+Way down the hall.
+
+417
+00:17:29,503 --> 00:17:31,378
+Okay. Sorry.
+
+418
+00:17:31,378 --> 00:17:33,795
+You're gonna listen
+to Russ Hanneman?
+
+419
+00:17:33,795 --> 00:17:36,211
+Richard, you sound
+like a crazy person.
+
+420
+00:17:36,211 --> 00:17:37,961
+I know, but--
+but Russ is right.
+
+421
+00:17:37,961 --> 00:17:40,628
+I mean, I hate the video chat.
+I really do.
+
+422
+00:17:40,628 --> 00:17:42,127
+Oh...
+What?
+
+423
+00:17:43,753 --> 00:17:45,461
+Oh, wow, you can see
+right into the--
+
+424
+00:17:45,461 --> 00:17:47,127
+Yeah, I'm very aware.
+
+425
+00:17:47,127 --> 00:17:50,127
+Laurie is punishing me
+for taking your side
+
+426
+00:17:50,127 --> 00:17:53,086
+and going against her,
+so she moved me down here
+
+427
+00:17:53,086 --> 00:17:55,211
+and gave my office
+to that little
+
+428
+00:17:55,211 --> 00:17:57,294
+brownnosing shit, Ed Chen.
+
+429
+00:17:57,294 --> 00:17:59,961
+Anyway, Richard,
+you're not gonna
+seriously go home
+
+430
+00:17:59,961 --> 00:18:01,461
+and tell the guys
+in your company
+
+431
+00:18:01,461 --> 00:18:03,836
+that even though your
+user rates are skyrocketing
+
+432
+00:18:03,836 --> 00:18:04,920
+that you wanna pivot.
+
+433
+00:18:04,920 --> 00:18:06,503
+For the past 48 hours,
+
+434
+00:18:06,503 --> 00:18:09,086
+I've been trying to rewrite
+the core video chat code,
+
+435
+00:18:09,086 --> 00:18:10,544
+and I literally can't.
+
+436
+00:18:10,544 --> 00:18:12,920
+Instead of typing,
+I just bite my fingernails.
+
+437
+00:18:12,920 --> 00:18:14,461
+I think, subconsciously,
+
+438
+00:18:14,461 --> 00:18:18,002
+I would rather bite
+my own fingers off
+than work on this platform.
+
+439
+00:18:18,002 --> 00:18:19,795
+Richard, I know people
+who have spent
+
+440
+00:18:19,795 --> 00:18:21,878
+their entire careers
+chasing after an app
+
+441
+00:18:21,878 --> 00:18:24,294
+with this kind of growth rate
+and never hit it.
+
+442
+00:18:24,294 --> 00:18:25,628
+It's a really good product.
+
+443
+00:18:25,628 --> 00:18:28,044
+That may be,
+but it's not for me.
+
+444
+00:18:29,169 --> 00:18:31,169
+And look, I know these guys
+are my friends,
+
+445
+00:18:31,169 --> 00:18:34,920
+but they're also my employees,
+and it's my company.
+
+446
+00:18:34,920 --> 00:18:38,169
+So... if I say we have
+to pivot, we pivot.
+
+447
+00:18:38,169 --> 00:18:41,127
+Okay.
+I-I-- I have to go.
+
+448
+00:18:41,127 --> 00:18:43,920
+All right. Well, if you're sure,
+then tell them and then
+call me and tell--
+
+449
+00:18:43,920 --> 00:18:45,336
+What? No, I--
+I have to go.
+
+450
+00:18:45,336 --> 00:18:48,795
+There's another men's room
+on the fourth floor.
+
+451
+00:18:48,795 --> 00:18:52,086
+Right. 'Cause then you would've
+seen mine twice.
+
+452
+00:18:56,544 --> 00:18:59,419
+I mean, we're all
+thinking it, right?
+
+453
+00:18:59,419 --> 00:19:02,336
+Richard is
+fucking with a product
+that is working.
+
+454
+00:19:02,336 --> 00:19:05,044
+He should not be the CEO
+of this company.
+
+455
+00:19:05,044 --> 00:19:06,961
+I understand
+your concerns,
+
+456
+00:19:06,961 --> 00:19:09,711
+but is this the time
+that we fire Richard?
+
+457
+00:19:09,711 --> 00:19:12,044
+Is this the moment
+that I become the CEO?
+
+458
+00:19:12,044 --> 00:19:13,461
+You? Why you?
+
+459
+00:19:13,461 --> 00:19:16,378
+It's a simple process
+of elimination.
+
+460
+00:19:16,378 --> 00:19:18,044
+Gilfoyle,
+as an anarchist
+
+461
+00:19:18,044 --> 00:19:20,211
+would never accept
+a position of authority
+
+462
+00:19:20,211 --> 00:19:22,961
+in any official
+organization.
+None.
+
+463
+00:19:22,961 --> 00:19:24,795
+And you, of course,
+are out of the picture,
+
+464
+00:19:24,795 --> 00:19:26,711
+because Gilfoyle would
+never allow it.
+
+465
+00:19:26,711 --> 00:19:28,002
+Yeah, that's true.
+
+466
+00:19:28,002 --> 00:19:31,836
+And Jared,
+he'd sooner commit
+hara-kiri than...
+
+467
+00:19:31,836 --> 00:19:33,920
+replace little baby Richard.
+
+468
+00:19:33,920 --> 00:19:35,086
+So that leaves me.
+
+469
+00:19:35,086 --> 00:19:36,795
+And honestly, gents,
+who would you rather have
+
+470
+00:19:36,795 --> 00:19:39,753
+defending your four percent
+stake in the company--
+
+471
+00:19:39,753 --> 00:19:41,044
+Five.
+What?
+
+472
+00:19:41,044 --> 00:19:43,086
+Five percent.
+You said four.
+Was it--
+
+473
+00:19:43,086 --> 00:19:44,753
+You said three,
+and then you had--
+
+474
+00:19:44,753 --> 00:19:46,419
+- No, it's five.
+- Five.
+
+475
+00:19:46,419 --> 00:19:48,169
+You know what?
+I'm gonna back channel,
+
+476
+00:19:48,169 --> 00:19:51,461
+look at some notes,
+and we'll get to it.
+
+477
+00:19:51,461 --> 00:19:55,252
+In the meantime,
+if and when...
+
+478
+00:19:55,252 --> 00:19:58,711
+we are to depose Richard,
+I am his obvious heir.
+
+479
+00:19:58,711 --> 00:19:59,920
+Erlich, no offense,
+
+480
+00:19:59,920 --> 00:20:04,419
+but the board
+is you, Richard,
+and my dad, right?
+
+481
+00:20:04,419 --> 00:20:07,044
+So, I think that means
+you and my dad
+
+482
+00:20:07,044 --> 00:20:10,002
+would have to agree
+on who replaces Richard,
+
+483
+00:20:10,002 --> 00:20:12,878
+and pretty sure my dad would,
+like, never approve you.
+
+484
+00:20:12,878 --> 00:20:14,461
+It's just
+not gonna happen.
+Thank you.
+
+485
+00:20:14,461 --> 00:20:17,002
+Yeah.
+There is someone else.
+
+486
+00:20:18,211 --> 00:20:20,628
+Someone who has
+zero strikes against him.
+
+487
+00:20:20,628 --> 00:20:23,044
+Someone who has held
+high-level positions
+
+488
+00:20:23,044 --> 00:20:25,628
+at one of the biggest
+tech companies in the Valley.
+
+489
+00:20:27,461 --> 00:20:28,920
+Someone who's been
+on the cover
+
+490
+00:20:28,920 --> 00:20:32,461
+of one of the most prestigious
+tech publications in the world.
+
+491
+00:20:34,294 --> 00:20:35,378
+He sounds awesome.
+
+492
+00:20:35,378 --> 00:20:36,795
+Could we get him?
+
+493
+00:20:40,211 --> 00:20:42,127
+And as of now,
+we've got the votes...
+
+494
+00:20:42,127 --> 00:20:43,836
+of enough key
+Malaysian ministers
+
+495
+00:20:43,836 --> 00:20:45,419
+to proceed
+with construction,
+
+496
+00:20:45,419 --> 00:20:47,419
+but that support
+is time-critical.
+
+497
+00:20:47,419 --> 00:20:50,378
+Carol's right.
+We'd have to break ground
+before monsoon season
+
+498
+00:20:50,378 --> 00:20:53,294
+or else the entire project
+could collapse.
+
+499
+00:20:53,294 --> 00:20:54,795
+So, what do you think?
+
+500
+00:20:58,586 --> 00:21:00,628
+Sorry. About what?
+
+501
+00:21:00,628 --> 00:21:02,378
+About the factory.
+
+502
+00:21:02,378 --> 00:21:04,211
+Ah. The factory.
+
+503
+00:21:05,753 --> 00:21:06,836
+The factory.
+
+504
+00:21:09,169 --> 00:21:10,628
+Excuse me for a moment.
+
+505
+00:21:13,127 --> 00:21:15,711
+So, what have you got?
+Well, sir, I did
+as you asked.
+
+506
+00:21:15,711 --> 00:21:17,836
+I flew the company plane
+to Shanghai,
+
+507
+00:21:17,836 --> 00:21:19,753
+then Moffett,
+then Jackson Hole.
+
+508
+00:21:19,753 --> 00:21:22,961
+Then I flew back to Shanghai,
+then to Jackson Hole,
+
+509
+00:21:22,961 --> 00:21:25,669
+then to Moffett,
+which is where I just landed.
+
+510
+00:21:25,669 --> 00:21:30,002
+And?
+Moffett is
+28.3 minutes closer.
+
+511
+00:21:30,002 --> 00:21:32,586
+I fucking knew it!
+Barker should've
+dropped you off first, sir.
+
+512
+00:21:32,586 --> 00:21:36,169
+Wait. What about headwinds
+or storm activity?
+
+513
+00:21:36,169 --> 00:21:38,544
+I don't want to give him
+any room to wriggle out of this.
+
+514
+00:21:38,544 --> 00:21:39,836
+Here's what I'm gonna
+need you to do.
+
+515
+00:21:39,836 --> 00:21:42,628
+Fly each leg five more times
+and average them.
+
+516
+00:21:42,628 --> 00:21:44,002
+It's the only way
+to be sure.
+
+517
+00:21:44,002 --> 00:21:45,544
+And we're not concerned
+with the expense
+
+518
+00:21:45,544 --> 00:21:47,628
+of 20 more private
+transcontinental flights?
+
+519
+00:21:47,628 --> 00:21:48,795
+Of course we are.
+
+520
+00:21:48,795 --> 00:21:50,669
+Jack Barker is costing
+the shareholders
+
+521
+00:21:50,669 --> 00:21:53,711
+of this company a fortune,
+and he must be stopped.
+
+522
+00:21:53,711 --> 00:21:55,211
+I'll go back
+to Moffett right now.
+
+523
+00:21:55,211 --> 00:21:56,920
+Good. Call me each time
+you're in Shanghai.
+
+524
+00:21:56,920 --> 00:21:58,544
+I'll see you in a week.
+Yes, sir.
+
+525
+00:22:13,544 --> 00:22:14,544
+Guys?
+
+526
+00:22:14,544 --> 00:22:16,044
+Shit, he came
+in the back.
+
+527
+00:22:18,544 --> 00:22:20,169
+Richard, we need
+to talk.
+
+528
+00:22:20,169 --> 00:22:22,920
+Well, actually,
+let me just say
+something first here.
+
+529
+00:22:24,711 --> 00:22:27,461
+I don't think Pied Piper
+should be a video chat company.
+
+530
+00:22:27,461 --> 00:22:29,169
+The balls on you.
+
+531
+00:22:29,169 --> 00:22:31,461
+Richard,
+we've all decided
+
+532
+00:22:31,461 --> 00:22:35,294
+you are out.
+Big Head is in.
+
+533
+00:22:35,294 --> 00:22:38,878
+Not my call.
+Richard, we just can't
+keep fucking pivoting.
+
+534
+00:22:38,878 --> 00:22:40,836
+We won't do it again.
+Just wait
+for a second, okay?
+
+535
+00:22:40,836 --> 00:22:42,378
+Just-- You're not
+getting it. Please.
+
+536
+00:22:42,378 --> 00:22:44,294
+Uh, I'm quitting.
+
+537
+00:22:45,961 --> 00:22:47,419
+Wait. What?
+
+538
+00:22:47,419 --> 00:22:49,419
+Richard, I was
+waiting out front!
+
+539
+00:22:49,419 --> 00:22:51,336
+They want to ambush you
+and replace you with Big Head,
+
+540
+00:22:51,336 --> 00:22:52,795
+but I had nothing
+to do with it.
+
+541
+00:22:52,795 --> 00:22:54,586
+Again, not my call.
+
+542
+00:22:56,836 --> 00:22:58,753
+I was ready
+to fight you guys,
+
+543
+00:22:58,753 --> 00:23:01,961
+but then,
+on the way home,
+it occurred to me
+
+544
+00:23:01,961 --> 00:23:03,127
+there might be
+a better way.
+
+545
+00:23:04,294 --> 00:23:05,836
+I'm going to start
+my own company.
+
+546
+00:23:05,836 --> 00:23:09,628
+I will give up
+all of my equity
+in the video chat
+
+547
+00:23:09,628 --> 00:23:14,336
+if I get
+to completely own
+my algorithm.
+
+548
+00:23:14,336 --> 00:23:17,211
+I will grant you guys
+a perpetual license
+
+549
+00:23:17,211 --> 00:23:19,044
+to use the algorithm
+in your video chat,
+
+550
+00:23:19,044 --> 00:23:22,169
+but I need the algorithm
+to build something else.
+
+551
+00:23:22,169 --> 00:23:24,252
+And look,
+forget a million users,
+
+552
+00:23:24,252 --> 00:23:25,586
+with me out
+of the company,
+
+553
+00:23:25,586 --> 00:23:27,711
+you guys would be able
+to raise money, no problem.
+
+554
+00:23:27,711 --> 00:23:29,419
+And that way,
+everybody wins.
+
+555
+00:23:29,419 --> 00:23:33,836
+So we can use the algorithm,
+free and clear, for video chat?
+
+556
+00:23:33,836 --> 00:23:37,544
+Yes.
+I mean, we-- we shouldn't
+even be talking about this.
+
+557
+00:23:37,544 --> 00:23:40,294
+And you would leave behind
+your 25 percent,
+
+558
+00:23:40,294 --> 00:23:44,669
+thus giving me enough equity
+to compensate the boys fairly
+
+559
+00:23:44,669 --> 00:23:47,127
+and Big Head's father would
+retain his 50 percent?
+
+560
+00:23:47,127 --> 00:23:48,419
+I think that's right. Yes.
+
+561
+00:23:48,419 --> 00:23:50,669
+And I would own 10 percent
+of your new company.
+
+562
+00:23:50,669 --> 00:23:53,669
+Wait. What? Why?
+The algorithm was developed
+here in the Incubator.
+
+563
+00:23:53,669 --> 00:23:55,002
+Richard, shame on you.
+
+564
+00:23:55,002 --> 00:23:58,544
+Well, dealbreaker. Let's--
+Should we get some food?
+
+565
+00:23:58,544 --> 00:24:00,544
+No, no.
+That's okay.
+It's fine.
+
+566
+00:24:00,544 --> 00:24:02,628
+And I'm here
+for advice,
+
+567
+00:24:02,628 --> 00:24:05,336
+or advice
+for the new CEO,
+whoever that may be.
+
+568
+00:24:05,336 --> 00:24:07,127
+To wit, uh...
+
+569
+00:24:07,127 --> 00:24:09,211
+I know it's probably
+not my place to give
+this suggestion,
+
+570
+00:24:09,211 --> 00:24:11,336
+but I think
+it should be Dinesh.
+
+571
+00:24:11,336 --> 00:24:12,669
+What?
+What?
+
+572
+00:24:12,669 --> 00:24:14,044
+What?
+What?
+
+573
+00:24:14,044 --> 00:24:15,920
+Yeah. Sorry, Big Head.
+What?
+
+574
+00:24:15,920 --> 00:24:17,836
+Yeah. Dinesh, you were
+the one that hacked together
+
+575
+00:24:17,836 --> 00:24:19,169
+the video chat
+in the first place.
+
+576
+00:24:19,169 --> 00:24:20,836
+You know the product
+inside and out.
+
+577
+00:24:20,836 --> 00:24:23,211
+You are the horse
+that I would bet on.
+
+578
+00:24:23,211 --> 00:24:24,586
+You really think so?
+
+579
+00:24:24,586 --> 00:24:25,878
+I do.
+
+580
+00:24:25,878 --> 00:24:28,252
+I'm down. Gilfoyle?
+
+581
+00:24:29,378 --> 00:24:33,544
+Gilfoyle, can I please be
+CEO of Pied Piper?
+
+582
+00:24:33,544 --> 00:24:35,211
+Spoken like a true leader.
+
+583
+00:24:35,211 --> 00:24:40,461
+But since
+your failure as a leader
+is a virtual certainty,
+
+584
+00:24:40,461 --> 00:24:42,878
+tolerating your
+short reign as CEO
+
+585
+00:24:42,878 --> 00:24:46,961
+in exchange for a front-row seat
+to the disaster seems fair.
+
+586
+00:24:46,961 --> 00:24:49,878
+Plus, if I'm wrong,
+which I'm not...
+
+587
+00:24:49,878 --> 00:24:52,503
+I get rich.
+So I'm down
+with it, Dinesh.
+
+588
+00:24:52,503 --> 00:24:54,086
+Jared, what do you
+think about this?
+
+589
+00:24:54,086 --> 00:24:56,586
+I think
+this is crazy.
+
+590
+00:24:56,586 --> 00:24:59,461
+I left my job
+at Hooli to-- to come work
+with you, Richard.
+
+591
+00:24:59,461 --> 00:25:00,961
+And-- and now you're leaving?
+
+592
+00:25:00,961 --> 00:25:02,836
+Look, these guys,
+they're gonna need you,
+
+593
+00:25:02,836 --> 00:25:05,836
+so if you want
+to support me,
+you support them.
+
+594
+00:25:05,836 --> 00:25:07,628
+Think you can do that?
+
+595
+00:25:07,628 --> 00:25:09,127
+I've always been
+very adept
+
+596
+00:25:09,127 --> 00:25:12,419
+at taking
+the shape of whatever shoe
+was pressed down upon me,
+
+597
+00:25:12,419 --> 00:25:14,628
+so I can try
+to make it work.
+
+598
+00:25:14,628 --> 00:25:15,753
+Then it's settled.
+
+599
+00:25:15,753 --> 00:25:18,169
+Dinesh is the new CEO
+of Pied Piper.
+
+600
+00:25:18,169 --> 00:25:21,252
+Oh. Actually,
+just one last thing.
+
+601
+00:25:21,252 --> 00:25:24,044
+I think you guys should
+call yourselves PiperChat.
+
+602
+00:25:24,044 --> 00:25:27,836
+I'm gonna have to insist that
+I keep the name Pied Piper,
+and I won't budge on that.
+
+603
+00:25:27,836 --> 00:25:29,920
+Yeah, it's totally fine.
+Okay, yeah.
+Who gives a shit?
+
+604
+00:25:29,920 --> 00:25:31,586
+That's fine.
+Terrible fucking name.
+
+605
+00:25:31,586 --> 00:25:33,419
+Let's get to work.
+
+606
+00:25:34,586 --> 00:25:36,127
+Congratulations.
+
+607
+00:25:36,127 --> 00:25:38,920
+So, wait. I don't
+have to be CEO, right?
+
+608
+00:25:38,920 --> 00:25:40,544
+Dinesh is
+going to do that?
+
+609
+00:25:42,211 --> 00:25:44,878
+All right. Let's figure out
+how this gets split up.
+
+610
+00:25:46,753 --> 00:25:48,002
+Let's see.
+
+611
+00:25:48,002 --> 00:25:50,669
+And, um... yeah.
+
+612
+00:25:50,669 --> 00:25:52,628
+Jared...
+
+613
+00:25:52,628 --> 00:25:53,628
+...go.
+
+614
+00:25:54,628 --> 00:25:55,669
+Go on, man.
+
+615
+00:25:56,669 --> 00:25:57,836
+Get out of here.
+
+616
+00:25:59,961 --> 00:26:02,169
+Dinesh, you'll get
+five percent.
+
+617
+00:26:02,169 --> 00:26:04,127
+Gilfoyle, five percent.
+
+618
+00:26:04,127 --> 00:26:05,795
+- Jared, five percent.
+- Yeah. Okay,
+
+619
+00:26:05,795 --> 00:26:07,669
+so we all get five,
+not four.
+
+620
+00:26:07,669 --> 00:26:09,628
+Now you said--
+you said four?
+
+621
+00:26:09,628 --> 00:26:11,252
+- No, five.
+- I said five.
+
+622
+00:26:12,252 --> 00:26:14,169
+Jared, can we get
+five more engineers?
+
+623
+00:26:14,169 --> 00:26:17,002
+That's--
+That would come out
+of Jared's percentage.
+
+624
+00:26:17,002 --> 00:26:18,961
+No.
+
+625
+00:26:40,503 --> 00:26:42,169
+You wanted
+to see me, Skipper?
+
+626
+00:26:42,169 --> 00:26:43,628
+I did indeed.
+
+627
+00:26:43,628 --> 00:26:46,169
+Jack, I appreciate
+everything you've done
+
+628
+00:26:46,169 --> 00:26:48,378
+in your position as head
+of the Hooli/Endframe box,
+
+629
+00:26:48,378 --> 00:26:51,836
+but I think
+the company's needs
+are better suited
+
+630
+00:26:51,836 --> 00:26:54,044
+if I move you elsewhere.
+
+631
+00:26:54,044 --> 00:26:56,544
+Really?
+
+632
+00:26:56,544 --> 00:26:58,961
+Well, I appreciate
+the vote of confidence, GB.
+
+633
+00:26:58,961 --> 00:27:01,127
+I'm flattered.
+
+634
+00:27:01,127 --> 00:27:03,795
+Frankly,
+little bit surprised.
+
+635
+00:27:03,795 --> 00:27:05,836
+Why would you be surprised?
+Can you think of any reason
+
+636
+00:27:05,836 --> 00:27:07,503
+why you don't deserve
+a promotion?
+
+637
+00:27:07,503 --> 00:27:09,086
+I mean, anything at all?
+Well...
+
+638
+00:27:09,086 --> 00:27:12,378
+I don't want to hurt my arm
+patting myself on the back,
+
+639
+00:27:12,378 --> 00:27:14,878
+but... right off
+the top of my head...
+
+640
+00:27:17,544 --> 00:27:18,961
+No, I guess not.
+
+641
+00:27:18,961 --> 00:27:21,628
+I mean, you've always been
+straight with me, right?
+
+642
+00:27:21,628 --> 00:27:23,628
+Straight to the point.
+
+643
+00:27:23,628 --> 00:27:24,836
+I sure have.
+
+644
+00:27:24,836 --> 00:27:29,002
+And you've always gone out
+of your way for me, yes?
+
+645
+00:27:29,002 --> 00:27:32,211
+Always put me first?
+Gone the extra mile?
+
+646
+00:27:32,211 --> 00:27:35,753
+Gosh...
+I sure tried.
+
+647
+00:27:35,753 --> 00:27:37,002
+Did you?
+
+648
+00:27:40,920 --> 00:27:42,211
+All right, Jack.
+
+649
+00:27:42,211 --> 00:27:44,252
+Professor. Gary in HR
+will set you up.
+
+650
+00:27:44,252 --> 00:27:46,252
+Enjoy your new offices.
+
+651
+00:27:46,252 --> 00:27:48,002
+Thank you, sir.
+
+652
+00:28:31,086 --> 00:28:34,461
+Oh, hey. Would you like
+to see your desk?
+
+653
+00:28:34,461 --> 00:28:35,920
+Okay.
+
+654
+00:28:50,002 --> 00:28:51,336
+Here it is.
+
+655
+00:28:52,586 --> 00:28:54,002
+This is your desk.
+
+656
+00:29:22,669 --> 00:29:24,669
+♪ The-the-the system
+will defeat itself ♪
+
+657
+00:29:24,669 --> 00:29:26,127
+♪ Nothin' stays
+in a steady state ♪
+
+658
+00:29:26,127 --> 00:29:27,378
+♪ It overheats and melts ♪
+
+659
+00:29:27,378 --> 00:29:28,544
+♪ It only feeds itself ♪
+
+660
+00:29:28,544 --> 00:29:30,544
+♪ The system, yo,
+I think it exists ♪
+
+661
+00:29:30,544 --> 00:29:32,419
+♪ Just because like
+a pit eats its pups ♪
+
+662
+00:29:32,419 --> 00:29:35,378
+♪ Eats its own litter up,
+the system's fucked,
+it's corrupt ♪
+
+663
+00:29:35,378 --> 00:29:37,378
+♪ It's for its own survival,
+it's genocidal ♪
+
+664
+00:29:37,378 --> 00:29:39,711
+♪ No place of origin,
+no beginning cycle ♪
+
+665
+00:29:39,711 --> 00:29:41,252
+♪ Let's occupy all streets ♪
+
+666
+00:29:41,252 --> 00:29:43,169
+♪ It's crazy to think
+in the '80s I wanted minks ♪
+
+667
+00:29:43,169 --> 00:29:44,920
+♪ And a Benz
+to listen to Michael ♪
+
+668
+00:29:44,920 --> 00:29:46,336
+♪ And Grand Poobah, Maxwell ♪
+
+669
+00:29:46,336 --> 00:29:48,086
+♪ To get cash while
+I'm sipping on drinks ♪
+
+670
+00:29:48,086 --> 00:29:50,086
+♪ In Nike sweatsuits
+and Gucci links ♪
+
+671
+00:29:50,086 --> 00:29:52,669
+♪ I'm like a Russian
+mob figure, I'm mad low ♪
+
+672
+00:29:52,669 --> 00:29:54,961
+♪ In the shadows,
+big up to Shadow ♪
+
+673
+00:29:54,961 --> 00:29:57,711
+♪ D-D-DJ Shadow,
+we rose to throw blows ♪
+
+674
+00:29:57,711 --> 00:30:00,336
+♪ Can't see me, but Nas
+moving the fastest ♪
+
+675
+00:30:00,336 --> 00:30:03,044
+♪ I'm a 3D movie,
+no needed glasses ♪
+
+676
+00:30:03,044 --> 00:30:05,544
+♪ I'm a 3D movie,
+no needed glasses ♪
+
+677
+00:30:05,544 --> 00:30:07,878
+♪ Hold your breath
+for 15 seconds ♪
+
+678
+00:30:07,878 --> 00:30:11,086
+♪ Close your eyes,
+cover your ears,
+do not listen ♪
+
+679
+00:30:11,086 --> 00:30:13,211
+♪ Try to feel
+what I'm sayin' ♪
+
+680
+00:30:13,211 --> 00:30:14,669
+♪ To make you
+feel is ♪
+
+681
+00:30:14,669 --> 00:30:16,378
+♪ My new expression,
+new expression ♪
+
+682
+00:30:24,669 --> 00:30:26,711
+Check it out! Bloomberg
+just posted it!
+
+683
+00:30:26,711 --> 00:30:28,544
+How did I come up with
+PiperChat?
+
+684
+00:30:28,544 --> 00:30:30,419
+Do you think I have too much
+product in my hair?
+
+685
+00:30:30,419 --> 00:30:32,127
+Nope.
+I think you should use more.
+
+686
+00:30:32,336 --> 00:30:33,878
+Are you saying that because
+you think I look
+
+687
+00:30:33,878 --> 00:30:36,419
+ridiculous and you want me
+to look more ridiculous?
+
+688
+00:30:36,419 --> 00:30:38,711
+Which answer will get more
+of that stuff on your hair?
+
+689
+00:30:40,920 --> 00:30:43,503
+I haven't slept in days.
+This is all I think about.
+
+690
+00:30:43,503 --> 00:30:44,461
+What brings you in today?
+
+691
+00:30:45,044 --> 00:30:46,503
+Well, I've just been working
+on this internet thing.
+
+692
+00:30:46,503 --> 00:30:47,127
+Just one second.
+
+693
+00:30:47,503 --> 00:30:48,419
+Why are you writing it on there?
+
+694
+00:30:49,211 --> 00:30:50,961
+Oh, I mean you change these
+between every patient, right?
+
+695
+00:30:50,961 --> 00:30:52,336
+Guess I'm gonna have to now.
+
+696
+00:30:53,086 --> 00:30:55,086
+I have got to get in on this.
+
+697
+00:30:55,086 --> 00:30:56,628
+Richie, I will not phone it in.
+
+698
+00:30:56,628 --> 00:30:58,753
+I'll be the first one here
+at 10:30 a.m.,
+
+699
+00:30:58,753 --> 00:31:01,252
+and the last one to leave
+a smidge after four.
+
+700
+00:31:02,544 --> 00:31:04,795
+Richard, what we're doing
+is highly risky.
+
+701
+00:31:05,336 --> 00:31:06,586
+I'm not going down
+without a fight.
+
+702
+00:31:06,920 --> 00:31:09,211
+What's going on?
+How serious is this?
+
+703
+00:31:09,753 --> 00:31:12,753
+Ah, I couldn't sleep last night.
+So, I baked a bunch of muffins,
+
+704
+00:31:12,753 --> 00:31:13,669
+but then I wasn't hungry.
+
+705
+00:31:14,127 --> 00:31:15,252
+I threw them in the trash,
+so if anyone...
+
+706
+00:31:15,628 --> 00:31:16,920
+needs muffins,
+there's some in the trash.
+
+707
+00:31:16,920 --> 00:31:18,086
+Let's have fun, huh?
+
