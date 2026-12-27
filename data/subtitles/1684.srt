@@ -1,0 +1,2739 @@
+﻿1
+00:00:28,080 --> 00:00:29,400
+-Hi!
+-Hello!
+
+2
+00:00:29,480 --> 00:00:32,120
+I'm Martin Lorentzon,
+I'm doing a Summer Talk.
+
+3
+00:00:32,200 --> 00:00:34,880
+Yes, you've come to the right place.
+Welcome!
+
+4
+00:00:34,960 --> 00:00:36,320
+-Thanks!
+-I'm Felicia.
+
+5
+00:00:36,400 --> 00:00:37,280
+A pleasure!
+
+6
+00:00:39,000 --> 00:00:41,000
+Wow, what legends!
+
+7
+00:00:45,800 --> 00:00:49,400
+This feels completely right.
+
+8
+00:00:53,160 --> 00:00:57,200
+I'll be talking from in here,
+so you'll hear me from these.
+
+9
+00:00:57,280 --> 00:01:02,160
+Brilliant! This feels like Kaj Kindvall.
+Do you remember him?
+
+10
+00:01:02,240 --> 00:01:03,800
+-Legendary.
+-Yeah, sure do.
+
+11
+00:01:03,880 --> 00:01:07,360
+My dad listened to him a lot
+when I was younger, I remember.
+
+12
+00:01:07,440 --> 00:01:10,120
+-Okay. Yeah. Cool.
+-Mhm. A favorite.
+
+13
+00:01:10,920 --> 00:01:13,520
+Did you get an email about a script?
+
+14
+00:01:14,240 --> 00:01:15,840
+No, we'll play it by ear.
+
+15
+00:01:16,920 --> 00:01:17,800
+Okay.
+
+16
+00:01:19,120 --> 00:01:20,760
+-Let's go.
+-Let's go.
+
+17
+00:01:26,960 --> 00:01:28,440
+Just get this started!
+
+18
+00:01:57,800 --> 00:02:03,280
+So... Let's make a toast
+to Sofia and Daniel. Cheers!
+
+19
+00:02:04,520 --> 00:02:05,840
+Cheers!
+
+20
+00:02:21,080 --> 00:02:23,040
+Excuse me, everyone.
+
+21
+00:02:25,040 --> 00:02:29,440
+Just want to raise a brief toast
+to the beautiful bride and groom.
+
+22
+00:02:29,520 --> 00:02:33,600
+You may know me, I'm Martin Lorentzon,
+I am the co-founder of Spotify.
+
+23
+00:02:33,680 --> 00:02:37,160
+Though Daniel knows me as the guy
+who paid for his mistakes
+
+24
+00:02:37,240 --> 00:02:38,720
+for the first five years.
+
+25
+00:02:40,160 --> 00:02:45,200
+No, seriously, I just want to say,
+you did well, kid.
+
+26
+00:02:46,440 --> 00:02:48,600
+You've always exceeded expectations,
+
+27
+00:02:49,200 --> 00:02:51,840
+defied the naysayers
+and refused to give up.
+
+28
+00:02:52,640 --> 00:02:55,680
+I mean, look. You made it.
+
+29
+00:02:56,680 --> 00:02:59,800
+And I just want to say I'm proud of you.
+
+30
+00:03:06,280 --> 00:03:09,760
+I'm proud because
+it's the first thing I haven't paid for.
+
+31
+00:03:12,720 --> 00:03:15,120
+No, seriously, that's unfair.
+
+32
+00:03:15,200 --> 00:03:17,120
+Daniel isn't cheap, you know.
+
+33
+00:03:17,200 --> 00:03:20,560
+He is a very generous and
+wonderful and big-hearted guy...
+
+34
+00:03:20,640 --> 00:03:23,480
+That's the word I would use
+to describe him, big.
+
+35
+00:03:24,400 --> 00:03:28,600
+He's got a big heart,
+a big mind and, you know,
+
+36
+00:03:28,680 --> 00:03:32,280
+I know what Sofia likes about him
+is his enormous,
+
+37
+00:03:32,360 --> 00:03:34,600
+gigantic co...
+
+38
+00:03:34,680 --> 00:03:38,440
+<i>Has anyone ever described your brain
+as "neurotypical"?</i>
+
+39
+00:03:39,080 --> 00:03:42,560
+Or its functional characteristic
+that determines what is appropriate.
+
+40
+00:03:43,240 --> 00:03:46,760
+When to be serious,
+and when to crack jokes.
+
+41
+00:03:47,800 --> 00:03:51,320
+Without the neurotypical,
+we wouldn't have civilized society,
+
+42
+00:03:51,400 --> 00:03:55,840
+we wouldn't know how to organize ourselves
+or have different values.
+
+43
+00:03:56,760 --> 00:04:00,120
+But that brain... has never been my brain.
+
+44
+00:04:00,200 --> 00:04:04,840
+4 x 7 = 28.
+5 x 7 = 35. 6 x 7 =...
+
+45
+00:04:04,920 --> 00:04:09,000
+I can't have a student
+who disrupts the class like this.
+
+46
+00:04:10,120 --> 00:04:13,400
+<i>I grew up in what was called
+the happiest generation ever.</i>
+
+47
+00:04:14,000 --> 00:04:16,440
+<i>We had peace, prosperity, good schools,</i>
+
+48
+00:04:16,520 --> 00:04:20,280
+<i>and we knew how to behave
+in order to prosper.</i>
+
+49
+00:04:20,880 --> 00:04:24,079
+But for some reason,
+I could never really follow that plan.
+
+50
+00:04:24,160 --> 00:04:30,000
+Here he is, two-time Olympic champion
+Ingemar Stenmark!
+
+51
+00:04:30,080 --> 00:04:36,400
+And there he goes.
+He's going for a third gold medal!
+
+52
+00:04:43,640 --> 00:04:46,840
+He can't afford to lose, no mistakes...
+
+53
+00:04:49,000 --> 00:04:51,640
+He's got two tenths of a second left!
+
+54
+00:04:55,320 --> 00:04:57,360
+-Yes!
+-Martin!
+
+55
+00:04:57,440 --> 00:04:59,880
+Listen, listen now!
+
+56
+00:05:01,320 --> 00:05:03,120
+Martin!
+
+57
+00:05:03,200 --> 00:05:06,520
+Vidar is here.
+From the Stockholm Stock Exchange.
+
+58
+00:05:16,960 --> 00:05:18,240
+<i>What the hell is this?</i>
+
+59
+00:05:18,840 --> 00:05:22,160
+You ask me here to discuss
+how you'll take over the IPO
+
+60
+00:05:22,240 --> 00:05:23,200
+and what do I see?
+
+61
+00:05:23,800 --> 00:05:27,160
+No, we interviewed a new head of HR.
+
+62
+00:05:27,880 --> 00:05:30,280
+We're a tech company,
+you gotta have some fun.
+
+63
+00:05:30,960 --> 00:05:33,320
+We can't sit behind desks all day.
+
+64
+00:05:33,920 --> 00:05:38,160
+It is not healthy. The Stockholm Stock
+Exchange is for serious companies.
+
+65
+00:05:38,240 --> 00:05:41,920
+-And you're clearly not there yet.
+-Yes, we are.
+
+66
+00:05:42,000 --> 00:05:47,720
+Martin doesn't have much to do with
+day-to-day operations anymore.
+
+67
+00:05:48,720 --> 00:05:54,840
+He's here as a consultant and has some
+unique skills that our company needs.
+
+68
+00:05:55,760 --> 00:05:57,840
+Yes, you are an odd character.
+
+69
+00:05:57,920 --> 00:06:01,280
+Be grateful your partner
+has his head screwed on.
+
+70
+00:06:01,360 --> 00:06:03,480
+Mm, exactly. Um...
+
+71
+00:06:04,520 --> 00:06:08,680
+If you go outside for a bit,
+I'll talk to Vidar alone.
+
+72
+00:06:13,200 --> 00:06:15,440
+<i>Growing up, I've always felt a little...</i>
+
+73
+00:06:16,080 --> 00:06:17,200
+different.
+
+74
+00:06:17,800 --> 00:06:22,040
+All the other boys seemed so
+orderly and Swedish in how they thought.
+
+75
+00:06:22,120 --> 00:06:24,440
+They all marched to the same tune.
+
+76
+00:06:24,520 --> 00:06:27,800
+But in my head it was more like
+17 big bands,
+
+77
+00:06:27,880 --> 00:06:33,000
+40 DJs and a bunch of death metallers
+all playing at the same time.
+
+78
+00:06:43,480 --> 00:06:47,200
+<i>Unfortunately, no one else seemed to hear
+the same tune as me.</i>
+
+79
+00:06:52,000 --> 00:06:57,280
+But then one day this funny guy
+came to the office to pitch his software.
+
+80
+00:07:12,040 --> 00:07:15,840
+Advertigo is unique. When you search for
+a product, say a phone,
+
+81
+00:07:15,920 --> 00:07:19,480
+that instant,
+the service provides all similar products,
+
+82
+00:07:19,560 --> 00:07:23,040
+specifications, prices...
+Total access to the entire web.
+
+83
+00:07:23,120 --> 00:07:25,840
+Isn't that what Google is doing
+with Froogle?
+
+84
+00:07:25,920 --> 00:07:28,440
+It's not the idea, it's the execution.
+
+85
+00:07:28,520 --> 00:07:32,240
+Google just does it badly.
+My software, it's perfect.
+
+86
+00:07:33,400 --> 00:07:35,640
+What if you search for three products?
+
+87
+00:07:35,720 --> 00:07:38,600
+Is the data cross-referenced
+across all searches?
+
+88
+00:07:41,040 --> 00:07:43,080
+Yes, Felix, that's a given.
+
+89
+00:07:45,960 --> 00:07:49,480
+-Why are your searches slower than Google?
+-That's the point.
+
+90
+00:07:49,560 --> 00:07:52,800
+One in 300,000 searches leads
+to an actual sale.
+
+91
+00:07:52,880 --> 00:07:55,120
+The point is not the selling itself,
+
+92
+00:07:55,200 --> 00:07:58,920
+but how much advertising we can sell
+while people are searching.
+
+93
+00:08:01,040 --> 00:08:05,480
+<i>Other entrepreneurs chase
+new ideas until they drop,</i>
+
+94
+00:08:05,560 --> 00:08:06,360
+but for me... there's only one factor in
+making a business work.
+
+95
+00:08:10,040 --> 00:08:11,480
+Personality.
+
+96
+00:08:28,480 --> 00:08:29,600
+Good to see you!
+
+97
+00:08:31,160 --> 00:08:32,880
+Congrats, Daniel!
+
+98
+00:08:34,440 --> 00:08:37,600
+You sold your first company
+for 10 million.
+
+99
+00:08:38,880 --> 00:08:40,960
+Come on, smile!
+
+100
+00:08:41,039 --> 00:08:43,600
+-It's not exactly Google.
+-It's not Google.
+
+101
+00:08:43,679 --> 00:08:46,720
+What does Silicon Valley do
+that we don't?
+
+102
+00:08:47,320 --> 00:08:49,800
+-Why compare yourself with Silicon Valley?
+-Why not?
+
+103
+00:08:49,880 --> 00:08:52,360
+We have programmers and talent.
+We can show how good we are.
+
+104
+00:08:53,400 --> 00:08:55,960
+Okay, pitch.
+
+105
+00:08:58,560 --> 00:09:01,760
+If you want to compete with the big guys,
+I'm in.
+
+106
+00:09:02,280 --> 00:09:04,040
+There's nothing stopping you.
+
+107
+00:09:10,840 --> 00:09:14,600
+<i>If you've found a gray stone that has
+the potential to become a diamond...</i>
+
+108
+00:09:15,200 --> 00:09:16,440
+Daniel?
+
+109
+00:09:16,520 --> 00:09:19,720
+<i>...you have to go all in.
+There is no middle ground.</i>
+
+110
+00:09:20,360 --> 00:09:21,680
+Stop here.
+
+111
+00:09:37,800 --> 00:09:39,440
+-Hey, Martin!
+-Hi Daniel.
+
+112
+00:09:39,520 --> 00:09:40,480
+-You good?
+-Yeah.
+
+113
+00:09:40,560 --> 00:09:41,520
+Good to see you.
+
+114
+00:09:41,600 --> 00:09:44,120
+So we buy you out and you buy a Ferrari?
+
+115
+00:09:44,200 --> 00:09:45,760
+Yeah, it's nice, isn't it?
+
+116
+00:09:45,840 --> 00:09:47,360
+-It's red.
+-And damn fast.
+
+117
+00:09:47,440 --> 00:09:50,760
+-And draws a lot of attention.
+-Yes, it does.
+
+118
+00:09:54,200 --> 00:09:55,360
+Come!
+
+119
+00:09:57,320 --> 00:09:59,240
+-Where to?
+-I'll show you something.
+
+120
+00:09:59,320 --> 00:10:00,880
+I can't leave it.
+
+121
+00:10:01,760 --> 00:10:05,680
+The whole of Sweden is
+watching that horse. It's fine.
+
+122
+00:10:07,400 --> 00:10:10,680
+-What's going on?
+-We're starting a company.
+
+123
+00:10:12,840 --> 00:10:14,360
+Okay, why?
+
+124
+00:10:14,440 --> 00:10:19,240
+We'll show them, Daniel. We'll
+show them how fucking wrong they are.
+
+125
+00:10:24,720 --> 00:10:25,600
+Alright.
+
+126
+00:10:28,720 --> 00:10:29,640
+Good luck.
+
+127
+00:10:29,720 --> 00:10:30,680
+Thanks.
+
+128
+00:10:31,280 --> 00:10:34,560
+That's so much money.
+Is that like a villa?
+
+129
+00:10:35,560 --> 00:10:37,080
+You're out of your mind.
+
+130
+00:10:37,160 --> 00:10:41,160
+No, I'm just so tired of everything
+being so proper all the time.
+
+131
+00:10:41,240 --> 00:10:42,280
+Okay.
+
+132
+00:10:42,360 --> 00:10:43,600
+Check this out!
+
+133
+00:10:44,480 --> 00:10:48,240
+As Swedes, we try to hide this.
+We think capitalism is ugly.
+
+134
+00:10:48,320 --> 00:10:51,360
+We want to regulate it,
+but maybe we shouldn't.
+
+135
+00:10:51,920 --> 00:10:54,520
+The people here are honest
+and do what they want.
+
+136
+00:10:54,600 --> 00:10:58,760
+-So you gamble away a fortune?
+-I'm going to test my strategy.
+
+137
+00:11:00,440 --> 00:11:03,320
+As if... That's not a strategy,
+that's a bad idea.
+
+138
+00:11:03,400 --> 00:11:05,800
+-Didn't we say we'd show them?
+-Yeah...
+
+139
+00:11:07,200 --> 00:11:09,880
+Think of a good idea
+and I'll do the strategy.
+
+140
+00:11:09,960 --> 00:11:12,120
+I don't have one.
+I just found out we'd be working together.
+
+141
+00:11:13,600 --> 00:11:15,720
+You said something about advertising.
+
+142
+00:11:15,800 --> 00:11:20,360
+How can we create behavioral patterns
+for people exposed to ads.
+
+143
+00:11:20,440 --> 00:11:26,160
+Well, I suppose you could...
+go bigger maybe. Search engines...
+
+144
+00:11:26,240 --> 00:11:27,920
+Too late. Google is too big.
+
+145
+00:11:30,480 --> 00:11:31,440
+Seven, black.
+
+146
+00:11:32,920 --> 00:11:33,840
+A lot of money.
+
+147
+00:11:33,920 --> 00:11:35,160
+Yup, a lot of money.
+
+148
+00:11:35,240 --> 00:11:38,360
+Think of something not already dominated
+by a brand.
+
+149
+00:11:38,440 --> 00:11:41,160
+We need to create something global.
+
+150
+00:11:41,240 --> 00:11:44,840
+We need to think beyond little
+gray socialist Sweden.
+
+151
+00:11:44,920 --> 00:11:46,160
+Place your bets, please.
+
+152
+00:11:47,120 --> 00:11:50,760
+Fuck the welfare state!
+Here we go. Think of something new.
+
+153
+00:11:50,840 --> 00:11:52,640
+Okay, what about media?
+
+154
+00:11:52,720 --> 00:11:55,560
+Streaming, people download
+what they used to buy.
+
+155
+00:11:55,640 --> 00:11:57,160
+What kind of media?
+
+156
+00:11:57,240 --> 00:11:58,120
+Film and TV.
+
+157
+00:11:58,200 --> 00:12:01,560
+Too expensive. Needs too much bandwidth.
+Something else.
+
+158
+00:12:04,560 --> 00:12:05,600
+35.
+
+159
+00:12:05,680 --> 00:12:09,320
+If not movies, then something
+that works well with advertising,
+
+160
+00:12:09,400 --> 00:12:12,560
+international, easy to consume... Music.
+
+161
+00:12:14,120 --> 00:12:15,160
+Place your bets, please.
+
+162
+00:12:19,920 --> 00:12:21,640
+Ouch, fuck.
+
+163
+00:12:23,280 --> 00:12:26,640
+Why music, Daniel?
+Come on, why music, Daniel?
+
+164
+00:12:26,720 --> 00:12:29,880
+It's already big online.
+It needs to be done better.
+
+165
+00:12:29,960 --> 00:12:32,560
+Why do they need us?
+What's not working now?
+
+166
+00:12:32,640 --> 00:12:35,760
+Music is not a luxury.
+It's something we all need...
+
+167
+00:12:35,840 --> 00:12:40,120
+It's like water or food.
+Something better than this pirate site.
+
+168
+00:12:40,920 --> 00:12:46,720
+Yeah. Whoever creates that is doing
+something really fucking beautiful.
+
+169
+00:12:50,760 --> 00:12:52,120
+No fucking way.
+
+170
+00:12:55,560 --> 00:13:00,280
+<i>All of that took place in about six months
+and most in Daniel's apartment.</i>
+
+171
+00:13:04,240 --> 00:13:05,760
+<i>But the point is, we clicked.</i>
+
+172
+00:13:09,520 --> 00:13:10,600
+<i>At least I thought so.</i>
+
+173
+00:13:13,440 --> 00:13:15,480
+This is exciting and all, but...
+
+174
+00:13:16,880 --> 00:13:19,880
+-I don't know if I can work with you.
+-Why not?
+
+175
+00:13:21,560 --> 00:13:24,920
+I know what it's like
+to bring in other people.
+
+176
+00:13:25,440 --> 00:13:28,080
+You want to go all in,
+but I know how it ends.
+
+177
+00:13:28,160 --> 00:13:31,520
+You'll think I'm a pain
+because I push on something.
+
+178
+00:13:31,600 --> 00:13:34,080
+You'll say it's impossible, too expensive.
+
+179
+00:13:34,160 --> 00:13:35,240
+That's how it is.
+
+180
+00:13:35,320 --> 00:13:37,720
+People want to invest, but no one dares.
+
+181
+00:13:37,800 --> 00:13:41,080
+I just dared to deposit 12 million
+into your account.
+
+182
+00:13:42,800 --> 00:13:43,680
+Right.
+
+183
+00:13:43,760 --> 00:13:47,280
+It's true.
+Think of it as starting capital.
+
+184
+00:13:47,360 --> 00:13:49,520
+You put 12 million into my account?
+
+185
+00:13:50,920 --> 00:13:51,880
+No strings.
+
+186
+00:13:53,600 --> 00:13:54,880
+-Do what you want with it.
+-Are you serious?
+
+187
+00:13:54,960 --> 00:13:58,240
+Yes! Can't you see
+I want you to be difficult?
+
+188
+00:13:58,920 --> 00:14:02,160
+I want you to say "Fuck you!"
+to the extreme socialists.
+
+189
+00:14:02,240 --> 00:14:05,040
+And create something so perfect
+that everyone wants it.
+
+190
+00:14:07,240 --> 00:14:08,200
+You are crazy for real, huh?
+
+191
+00:14:10,280 --> 00:14:13,680
+You know there's no guarantee
+if I take this money...
+
+192
+00:14:13,760 --> 00:14:15,160
+I believe in you, Daniel!
+
+193
+00:14:15,840 --> 00:14:16,840
+In us.
+
+194
+00:14:16,920 --> 00:14:21,240
+I'll give you anything you want,
+but you give me one thing in return.
+
+195
+00:14:22,560 --> 00:14:23,440
+What?
+
+196
+00:14:25,080 --> 00:14:27,000
+We have to trust one another.
+
+197
+00:14:31,040 --> 00:14:33,080
+-Okay, let's do it.
+-Okay? Yes.
+
+198
+00:14:36,160 --> 00:14:38,600
+<i>In marriage, you want someone like you.</i>
+
+199
+00:14:38,680 --> 00:14:42,840
+Same tastes, habits, sense of humor.
+In business, it's the opposite.
+
+200
+00:14:43,480 --> 00:14:45,840
+<i>You want a cad if
+you work creatively,</i>
+
+201
+00:14:45,920 --> 00:14:48,680
+<i>someone who does tech
+while you do finance.</i>
+
+202
+00:14:48,760 --> 00:14:53,760
+But the recipe for success
+is the same in both cases, trust.
+
+203
+00:14:53,840 --> 00:14:57,080
+<i>You need confidence in your partner
+from day one.</i>
+
+204
+00:14:57,160 --> 00:15:01,120
+Trust them when they are at the top
+and when they are at the bottom.
+
+205
+00:15:02,000 --> 00:15:04,680
+<i>Have faith in them,
+even when they're pissed at you.</i>
+
+206
+00:15:05,280 --> 00:15:09,160
+And you have to count on them
+when you give them more money than
+
+207
+00:15:09,240 --> 00:15:11,320
+they could ever dream of.
+
+208
+00:15:12,440 --> 00:15:17,080
+You have to have faith, even if everyone
+else says you're crazy for it.
+
+209
+00:15:17,160 --> 00:15:20,040
+<i>And in return, they have to do the same.</i>
+
+210
+00:15:21,160 --> 00:15:23,960
+My job was to get the money.
+
+211
+00:15:25,080 --> 00:15:26,840
+Wow! You're in shape, I see.
+
+212
+00:15:27,280 --> 00:15:29,440
+Keep your training program up!
+
+213
+00:15:29,520 --> 00:15:31,440
+-It's working.
+-Hey, shut up!
+
+214
+00:15:32,480 --> 00:15:36,560
+You're going to meet my colleague.
+This guy is smart, Niklas.
+
+215
+00:15:36,640 --> 00:15:38,080
+A real visionary.
+
+216
+00:15:38,160 --> 00:15:39,840
+Martin, wait a minute...
+
+217
+00:15:40,880 --> 00:15:43,200
+Don't get me wrong, I'm really flattered,
+
+218
+00:15:43,280 --> 00:15:48,640
+but I don't know a thing
+about the music industry.
+
+219
+00:15:48,720 --> 00:15:52,680
+Well, music and cars,
+how different can it be?
+
+220
+00:15:53,760 --> 00:15:57,240
+I want you on the team
+because you're a dangerous negotiator.
+
+221
+00:15:57,960 --> 00:16:01,560
+And it is hard as hell to dislike you.
+
+222
+00:16:03,920 --> 00:16:06,400
+Above all, I trust you.
+
+223
+00:16:06,480 --> 00:16:07,760
+Bullshit!
+
+224
+00:16:08,720 --> 00:16:10,760
+Daniel, Niklas. Niklas, Daniel.
+
+225
+00:16:10,840 --> 00:16:11,760
+A pleasure.
+
+226
+00:16:11,840 --> 00:16:16,360
+This is the guy in Detroit who makes
+US car execs eat out of his hand.
+
+227
+00:16:16,440 --> 00:16:20,760
+-A wolf in sheep's clothing.
+-Calm the fuck down. Don't overdo it.
+
+228
+00:16:21,520 --> 00:16:25,440
+There is one thing
+I am a little worried about.
+
+229
+00:16:25,520 --> 00:16:27,200
+And that's...
+
+230
+00:16:28,360 --> 00:16:30,080
+really this whole thing.
+
+231
+00:16:31,760 --> 00:16:36,320
+How the hell are we ever supposed
+to make a profit on this?
+
+232
+00:16:38,160 --> 00:16:40,680
+Our investors
+aren't interested in profit.
+
+233
+00:16:45,920 --> 00:16:47,280
+Look at that old man.
+
+234
+00:16:49,440 --> 00:16:54,920
+He probably orders the same soup,
+cake and coffee every day.
+
+235
+00:16:55,880 --> 00:17:01,960
+How excited do you think the restaurant
+manager is about the profit on his meal?
+
+236
+00:17:02,800 --> 00:17:07,880
+And then here we come, and we sit down,
+and right away we make an impression.
+
+237
+00:17:07,960 --> 00:17:11,960
+Excuse me! Sweetheart!
+I'm so hungry today, can I...
+
+238
+00:17:12,040 --> 00:17:15,119
+I'm sorry, do you mind if I just...
+
+239
+00:17:15,200 --> 00:17:17,480
+We don't just want a little piece,
+
+240
+00:17:17,560 --> 00:17:20,680
+we want the whole cake.
+
+241
+00:17:20,760 --> 00:17:24,240
+To be honest, I want this pastry too,
+it looks amazing.
+
+242
+00:17:24,319 --> 00:17:29,480
+Actually, I don't just want pastries,
+I want this cake, how about that?
+
+243
+00:17:29,560 --> 00:17:35,040
+And how about some macaroons
+and apple strudel and stuff?
+
+244
+00:17:35,120 --> 00:17:40,400
+And look at these muffins, I like those.
+You should have that one, Niklas.
+
+245
+00:17:40,480 --> 00:17:42,480
+And before you look now,
+
+246
+00:17:42,560 --> 00:17:46,800
+who do you think the restaurant manager
+is most focused on?
+
+247
+00:17:46,880 --> 00:17:48,800
+Us or the old man?
+
+248
+00:17:48,880 --> 00:17:52,680
+Yes, sure,
+but sooner or later the bills will come.
+
+249
+00:17:52,760 --> 00:17:54,080
+No.
+
+250
+00:17:54,160 --> 00:17:58,640
+It's not time for the bill.
+First, I'll order all the starters.
+
+251
+00:17:58,720 --> 00:18:02,280
+and all the main courses as well,
+and when I've done that...
+
+252
+00:18:02,360 --> 00:18:03,680
+-Are you following?
+-Yes.
+
+253
+00:18:04,680 --> 00:18:08,480
+Then I will start over
+and order all the desserts again.
+
+254
+00:18:08,560 --> 00:18:10,680
+Yes, but still, Martin.
+
+255
+00:18:10,760 --> 00:18:14,760
+No matter how long you put this off,
+sooner or later,
+
+256
+00:18:14,840 --> 00:18:19,680
+-the bills will start rolling in, right?
+-By then we'll be in a different position.
+
+257
+00:18:21,480 --> 00:18:25,760
+We'll have shareholders.
+Thousands of shareholders
+
+258
+00:18:25,840 --> 00:18:28,120
+who know that if they want some dessert,
+
+259
+00:18:28,840 --> 00:18:31,680
+they have to come... to our table.
+
+260
+00:18:32,360 --> 00:18:36,080
+Because we have all
+the restaurant's desserts here with us.
+
+261
+00:18:40,000 --> 00:18:43,080
+And they're the ones who pay the bill.
+
+262
+00:18:45,120 --> 00:18:47,200
+Growth.
+
+263
+00:18:49,800 --> 00:18:51,800
+Does anyone want some cake?
+
+264
+00:18:58,880 --> 00:19:02,040
+You can start a business,
+build it from the ground up,
+
+265
+00:19:02,120 --> 00:19:03,920
+put your whole soul into it,
+
+266
+00:19:04,000 --> 00:19:07,040
+<i>but if you don't know
+who to surround yourself with,</i>
+
+267
+00:19:07,120 --> 00:19:09,240
+<i>it's going to hell anyway.</i>
+
+268
+00:19:09,320 --> 00:19:10,840
+Hey, where are we headed?
+
+269
+00:19:10,920 --> 00:19:13,680
+I've heard rumors
+of an amazing party planner.
+
+270
+00:19:13,760 --> 00:19:15,200
+Yeah, and?
+
+271
+00:19:15,280 --> 00:19:17,600
+-I found her on Facebook.
+-Facebook?
+
+272
+00:19:28,080 --> 00:19:31,120
+I hope you get
+that I'm seriously not hiring anyone.
+
+273
+00:19:31,200 --> 00:19:36,080
+It's all right. I'm not employing anyone.
+I'm just messing around.
+
+274
+00:19:40,360 --> 00:19:43,120
+-Hello! Martin Lorentzon.
+-Sophia Bendz.
+
+275
+00:19:43,200 --> 00:19:44,120
+A pleasure.
+
+276
+00:19:44,200 --> 00:19:47,400
+-My business partner, Daniel.
+-Okay, I'm impressed.
+
+277
+00:19:47,480 --> 00:19:51,120
+You've managed to create all this
+with just Facebook.
+
+278
+00:19:51,200 --> 00:19:53,400
+It's better than handing out fliers.
+
+279
+00:19:54,400 --> 00:19:56,360
+We're launching a music player
+
+280
+00:19:56,440 --> 00:19:58,520
+and we'll need someone
+to handle PR.
+
+281
+00:19:58,600 --> 00:20:00,080
+No, thank you. No.
+
+282
+00:20:01,040 --> 00:20:03,520
+No? Okay.
+
+283
+00:20:03,600 --> 00:20:08,040
+No, handling PR, that's...
+Do you know what you're talking about?
+
+284
+00:20:09,040 --> 00:20:12,360
+The landscape changes every day and it...
+Take YouTube.
+
+285
+00:20:12,440 --> 00:20:16,920
+They had 100,000 users three months ago.
+And now they have 20 million.
+
+286
+00:20:17,000 --> 00:20:19,920
+Digital music is a feeding frenzy
+right now.
+
+287
+00:20:20,000 --> 00:20:24,280
+You'd be competing against Pandora,
+against iTunes, and the pirates.
+
+288
+00:20:26,040 --> 00:20:27,120
+To stand a chance,
+
+289
+00:20:27,200 --> 00:20:29,800
+your site needs to be
+all Twitter cares about.
+
+290
+00:20:29,880 --> 00:20:30,920
+Twitter?
+
+291
+00:20:31,000 --> 00:20:33,680
+They launch next month.
+It'll change marketing.
+
+292
+00:20:33,760 --> 00:20:38,920
+This is all really fascinating but we need
+to focus on the technology, Martin.
+
+293
+00:20:40,080 --> 00:20:41,400
+I don't even know you.
+
+294
+00:20:43,000 --> 00:20:46,160
+But you will. Come by our office
+and have a look...
+
+295
+00:20:46,240 --> 00:20:49,760
+-Sorry, but no.
+-Whatever you earn now, I'll double it.
+
+296
+00:20:49,840 --> 00:20:52,000
+-Martin.
+-Hold on!
+
+297
+00:20:53,320 --> 00:20:58,040
+We're going to make you Global Marketing
+Manager at Spotify, so what do you need?
+
+298
+00:20:58,120 --> 00:21:00,120
+-You're serious?
+-Yes.
+
+299
+00:21:02,400 --> 00:21:04,360
+I want my own department,
+
+300
+00:21:04,440 --> 00:21:06,400
+I want my own budget,
+
+301
+00:21:06,480 --> 00:21:09,640
+I need to have full control
+over my own strategy.
+
+302
+00:21:09,720 --> 00:21:13,720
+A central role in everything,
+not just frills on the side.
+
+303
+00:21:14,680 --> 00:21:16,520
+Okay. Deal.
+
+304
+00:21:17,560 --> 00:21:21,200
+Okay, good! I'll get drinks.
+
+305
+00:21:22,440 --> 00:21:26,080
+-Oh, my God. "I'm not employing anyone"?
+-Yes, but she's right!
+
+306
+00:21:26,160 --> 00:21:27,000
+I don't care.
+
+307
+00:21:27,680 --> 00:21:31,120
+We can't launch a modern company
+with outdated tools.
+
+308
+00:21:31,200 --> 00:21:34,960
+Startups usually launch in three months.
+We're not even close.
+
+309
+00:21:35,040 --> 00:21:37,760
+We have no licenses,
+the technology isn't ready
+
+310
+00:21:37,840 --> 00:21:40,200
+as I've said, and I talked to the bank.
+
+311
+00:21:40,280 --> 00:21:43,080
+They said the money
+you deposited is used up.
+
+312
+00:21:46,200 --> 00:21:48,200
+-It'll work out.
+-It'll work out?
+
+313
+00:21:48,280 --> 00:21:50,680
+I'll find investors, it's under control.
+
+314
+00:21:50,760 --> 00:21:54,320
+Let's see... One drink each. And cheers!
+
+315
+00:21:54,400 --> 00:21:55,840
+Cheers!
+
+316
+00:22:05,640 --> 00:22:07,120
+Was I really so sure?
+
+317
+00:22:10,480 --> 00:22:15,000
+Of course not. But I knew Daniel
+would deliver on the tech.
+
+318
+00:22:15,080 --> 00:22:17,960
+And all I had to do was deliver
+from my end.
+
+319
+00:22:18,880 --> 00:22:22,280
+We're really interested.
+
+320
+00:22:22,360 --> 00:22:26,280
+But since the music sector
+is so uncertain right now,
+
+321
+00:22:27,200 --> 00:22:30,840
+we feel that a more wait-and-see
+approach suits us better.
+
+322
+00:22:30,920 --> 00:22:33,920
+I fully understand
+that you want to be cautious,
+
+323
+00:22:34,000 --> 00:22:37,280
+but this technology Daniel has
+created is revolutionary.
+
+324
+00:22:37,360 --> 00:22:40,120
+You don't want to miss
+this opportunity, Esther.
+
+325
+00:22:40,200 --> 00:22:43,880
+It's an astonishing product, Martin.
+But we'll wait and see.
+
+326
+00:22:45,960 --> 00:22:47,400
+For at least six months.
+
+327
+00:22:49,600 --> 00:22:53,720
+<i>Never falter in front of the money
+people. But I knew I was in trouble.</i>
+
+328
+00:22:53,800 --> 00:22:57,960
+<i>Even if she wanted to join a little
+later, we didn't have six months.</i>
+
+329
+00:22:58,040 --> 00:23:02,000
+I was barred from selling more shares
+so if no one dared go in now,
+
+330
+00:23:02,080 --> 00:23:04,320
+we would be broke within two weeks.
+
+331
+00:23:04,400 --> 00:23:09,480
+<i>Fortunately, I knew venture capitalists
+are like kids in a sandbox.</i>
+
+332
+00:23:09,560 --> 00:23:13,200
+<i>No one wants anything till
+they think someone else will get it.</i>
+
+333
+00:23:13,280 --> 00:23:15,520
+So... this isn't about golf, is it?
+
+334
+00:23:16,520 --> 00:23:18,880
+You just wanna pitch Spotify again.
+
+335
+00:23:18,960 --> 00:23:20,720
+Oh, no.
+
+336
+00:23:20,800 --> 00:23:24,640
+Actually, my co-founder Daniel,
+he met with some young investors
+
+337
+00:23:24,720 --> 00:23:27,240
+who were very happy to come in.
+
+338
+00:23:27,880 --> 00:23:29,480
+-Who?
+-Come on, Anton.
+
+339
+00:23:29,560 --> 00:23:34,720
+You know I can't divulge. Don't worry.
+I might let you in for the second round.
+
+340
+00:23:36,480 --> 00:23:37,360
+Damn!
+
+341
+00:23:38,240 --> 00:23:41,680
+So... who's this secret investor you have?
+
+342
+00:23:45,240 --> 00:23:46,200
+Come on, Martin!
+
+343
+00:23:48,960 --> 00:23:50,160
+Anton from Arctic.
+
+344
+00:23:50,240 --> 00:23:51,720
+-Are you serious?
+-Yes.
+
+345
+00:23:53,000 --> 00:23:53,880
+Martin, come on.
+
+346
+00:23:53,960 --> 00:23:56,240
+You haven't heard it from me.
+
+347
+00:23:56,320 --> 00:23:57,520
+Of course not.
+
+348
+00:23:59,160 --> 00:24:00,240
+Esther Ren.
+
+349
+00:24:03,720 --> 00:24:05,600
+What conditions does Arctic offer?
+
+350
+00:24:05,680 --> 00:24:09,520
+I can't tell you that.
+
+351
+00:24:09,600 --> 00:24:12,000
+All the ballpark figures. How much?
+
+352
+00:24:12,760 --> 00:24:17,840
+-I'm not asking for the precise amount.
+-All I can say is whoever backs us before
+
+353
+00:24:17,920 --> 00:24:20,520
+we get the rights
+will make the real money.
+
+354
+00:24:25,200 --> 00:24:28,120
+So in theory,
+and this is purely hypothetical,
+
+355
+00:24:28,200 --> 00:24:32,160
+how does the offer look for investors
+entering this early?
+
+356
+00:24:32,880 --> 00:24:36,600
+5% of Spotify for $10 million.
+
+357
+00:24:37,840 --> 00:24:41,720
+I'm sorry Anton, that moment has passed.
+You know how it is.
+
+358
+00:24:41,800 --> 00:24:45,120
+If you wanna come in, not saying you do,
+but if you did,
+
+359
+00:24:45,200 --> 00:24:49,080
+it would now be for 8,5% at 20 million.
+
+360
+00:24:53,000 --> 00:24:56,520
+12,75% for 30 million.
+
+361
+00:25:00,120 --> 00:25:03,080
+Best split I can offer now
+is 40% for 40 million.
+
+362
+00:25:04,720 --> 00:25:06,480
+Okay, final offer.
+
+363
+00:25:06,560 --> 00:25:08,000
+20% for 60 million.
+
+364
+00:25:08,080 --> 00:25:09,400
+20% for 60 million.
+
+365
+00:25:10,000 --> 00:25:11,880
+-Dollars?
+-Yes.
+
+366
+00:25:11,960 --> 00:25:16,480
+Spotify can accept both Serendipity
+and Arctic as investors,
+
+367
+00:25:16,560 --> 00:25:19,040
+if you are willing to split.
+
+368
+00:25:27,160 --> 00:25:28,760
+-Okay.
+-Let's go.
+
+369
+00:25:33,840 --> 00:25:37,560
+<i>And at that moment I realized
+that I had made a mistake.</i>
+
+370
+00:25:38,560 --> 00:25:41,760
+I thought I was the one
+driving the price up,
+
+371
+00:25:41,840 --> 00:25:45,480
+but suddenly I realized that they had been
+prepared to pay much more.
+
+372
+00:25:46,400 --> 00:25:48,280
+I had undervalued Spotify.
+
+373
+00:25:49,160 --> 00:25:53,120
+And the opportunity to set the valuation
+would never come back.
+
+374
+00:25:53,200 --> 00:25:54,360
+You did what?
+
+375
+00:25:54,440 --> 00:25:59,280
+I changed currency. At the last second,
+I said, "change dollars to euros."
+
+376
+00:25:59,360 --> 00:26:00,640
+Are you crazy?
+
+377
+00:26:00,720 --> 00:26:04,360
+It's more money. The same figure,
+but euros are worth 20% more.
+
+378
+00:26:04,440 --> 00:26:08,400
+-Who would agree to that?
+-Trust me, Daniel. Learn to trust me.
+
+379
+00:26:08,480 --> 00:26:10,720
+Why did you have to do it
+last minute?
+
+380
+00:26:10,800 --> 00:26:14,280
+It has to be on our terms,
+we have to show confidence.
+
+381
+00:26:14,360 --> 00:26:16,600
+Jesus, Martin, we're running on steam.
+
+382
+00:26:16,680 --> 00:26:19,800
+In two and a half weeks
+we won't be able to pay wages.
+
+383
+00:26:19,880 --> 00:26:22,120
+It will be fine. Trust me.
+
+384
+00:26:22,200 --> 00:26:25,160
+And how do you know that?
+What if they say no?
+
+385
+00:26:25,240 --> 00:26:28,960
+What if they laugh in your face
+for trying something so stupid?
+
+386
+00:26:29,040 --> 00:26:33,000
+If they call before six, it's a no.
+If they call after, it's a yes.
+
+387
+00:26:33,600 --> 00:26:35,320
+-What?
+-A no is simple.
+
+388
+00:26:35,920 --> 00:26:38,840
+I left an hour ago,
+a no comes within an hour.
+
+389
+00:26:38,920 --> 00:26:40,920
+A yes requires a little more time.
+
+390
+00:26:41,000 --> 00:26:44,440
+A bit of marinating
+and that sort of thing.
+
+391
+00:26:44,520 --> 00:26:47,200
+-It takes a bit more balls.
+-Balls?
+
+392
+00:26:47,280 --> 00:26:51,440
+Exactly. I've done this before.
+Now it's after six.
+
+393
+00:26:51,520 --> 00:26:53,680
+What should I tell everyone else?
+
+394
+00:26:54,400 --> 00:26:57,000
+We had a deal
+but your balls got in the way?!
+
+395
+00:26:57,080 --> 00:27:00,480
+It'll be fine, 100%. 100%.
+
+396
+00:27:03,000 --> 00:27:04,680
+Fuck, Martin.
+
+397
+00:27:05,800 --> 00:27:07,360
+We needed this deal...
+
+398
+00:27:12,320 --> 00:27:15,480
+Hello? Hi, Anton. Yes.
+
+399
+00:27:15,560 --> 00:27:18,280
+Yes. Have you looked at my proposition?
+
+400
+00:27:18,360 --> 00:27:22,520
+Well, all we want to know is,
+are you on board with Spotify or not?
+
+401
+00:27:23,760 --> 00:27:25,000
+Yes or no?
+
+402
+00:27:28,640 --> 00:27:30,760
+Jesus, fuck, we're...
+
+403
+00:27:42,320 --> 00:27:44,200
+-Shut up.
+-No way!
+
+404
+00:27:59,200 --> 00:28:00,800
+You crazy bastard!
+
+405
+00:28:00,880 --> 00:28:01,920
+Euro!
+
+406
+00:28:02,000 --> 00:28:05,440
+The madman trick.
+When you have nothing,
+
+407
+00:28:05,520 --> 00:28:08,200
+the only thing you can do
+is make them think
+
+408
+00:28:08,280 --> 00:28:11,080
+you're ready to leave the table
+at any time.
+
+409
+00:28:12,360 --> 00:28:15,400
+We launched Spotify in autumn 2008.
+
+410
+00:28:15,480 --> 00:28:17,560
+Now we were finally on our way.
+
+411
+00:28:21,360 --> 00:28:22,400
+Hey...
+
+412
+00:28:23,720 --> 00:28:24,760
+<i>are you okay?</i>
+
+413
+00:28:27,000 --> 00:28:28,880
+<i>Yes. It's all good here.</i>
+
+414
+00:28:40,800 --> 00:28:42,160
+Am I boring you?
+
+415
+00:28:42,240 --> 00:28:44,040
+Absolutely not.
+
+416
+00:28:44,120 --> 00:28:47,400
+I'm here sharing my life story
+with the whole of Sweden.
+
+417
+00:28:47,480 --> 00:28:52,520
+You're telling the Hollywood version where
+nothing bad happens and no one fails.
+
+418
+00:28:52,600 --> 00:28:57,080
+This Summer Radio Talk isn't just
+about what you've accomplished in life.
+
+419
+00:28:57,160 --> 00:29:00,040
+It's also about insights
+and self-development.
+
+420
+00:29:00,120 --> 00:29:03,680
+And what I, what we,
+the Swedish people want to hear is how
+
+421
+00:29:03,760 --> 00:29:06,640
+this journey has impacted you
+and changed you.
+
+422
+00:29:07,560 --> 00:29:12,960
+How can your story inspire other people
+who choose to listen to you?
+
+423
+00:29:13,040 --> 00:29:15,080
+That's what I want to hear.
+
+424
+00:29:15,160 --> 00:29:17,480
+Let me just continue my timeline, okay?
+
+425
+00:29:20,880 --> 00:29:26,360
+I'll put it this way,
+Spotify's 2008 valuation was $250 million.
+
+426
+00:29:27,240 --> 00:29:30,560
+In 2009, $300 million.
+
+427
+00:29:30,640 --> 00:29:35,920
+In 2010, a billion dollars.
+2012, two billion dollars.
+
+428
+00:29:36,000 --> 00:29:37,760
+That's crazy money.
+
+429
+00:29:37,840 --> 00:29:43,360
+So how can a startup be worth
+so much money in such a short time?
+
+430
+00:29:43,440 --> 00:29:45,640
+Because the market says so!
+
+431
+00:29:45,720 --> 00:29:48,200
+-How?
+-The laws of nature no longer apply.
+
+432
+00:29:49,280 --> 00:29:53,600
+When your valuation exceeds
+a billion dollars, you're a unicorn.
+
+433
+00:29:54,320 --> 00:29:57,320
+And then all the heavy hitters
+want to get on board.
+
+434
+00:29:57,400 --> 00:30:01,160
+Okay, but what's the point
+of all this right now?
+
+435
+00:30:01,880 --> 00:30:02,760
+Yes.
+
+436
+00:30:04,600 --> 00:30:08,520
+I met with Peter Thiel, founder of PayPal.
+
+437
+00:30:08,600 --> 00:30:12,080
+But also the guy who first went in
+and invested in Facebook.
+
+438
+00:30:12,840 --> 00:30:17,320
+It was in that meeting
+that it all became clear to me.
+
+439
+00:30:18,520 --> 00:30:19,520
+What do you mean?
+
+440
+00:30:21,680 --> 00:30:23,080
+I figured it out.
+
+441
+00:30:23,760 --> 00:30:27,000
+I sent Peter your pitch
+and he'll be here in a moment.
+
+442
+00:30:27,080 --> 00:30:28,120
+Okay.
+
+443
+00:30:34,080 --> 00:30:38,200
+-Hey, where's all the furniture?
+-Oh, Peter doesn't like chairs.
+
+444
+00:30:38,280 --> 00:30:41,640
+He says they prolong meetings.
+They prolong everything.
+
+445
+00:30:41,720 --> 00:30:42,880
+I love it!
+
+446
+00:30:42,960 --> 00:30:45,960
+So much space, clears my head.
+
+447
+00:30:51,880 --> 00:30:57,520
+Wow, look at it! It looks
+exactly like a running track, you know?
+
+448
+00:30:57,600 --> 00:31:02,120
+Me and my family, we are athletes
+and I used to run a lot with my siblings.
+
+449
+00:31:02,200 --> 00:31:06,120
+I'm gonna keep this in the office,
+this is so cool. Wow!
+
+450
+00:31:06,960 --> 00:31:08,520
+Mr. Lorentzon.
+
+451
+00:31:09,160 --> 00:31:12,840
+Peter! I love your approach.
+
+452
+00:31:12,920 --> 00:31:17,400
+No furniture? I think I'm gonna have to
+steal this. I love it.
+
+453
+00:31:17,480 --> 00:31:18,640
+Pardon.
+
+454
+00:31:18,720 --> 00:31:23,360
+I liked your pitch, but have you
+ever thought you might have a condition?
+
+455
+00:31:24,200 --> 00:31:26,360
+-What?
+-ADHD, maybe.
+
+456
+00:31:26,440 --> 00:31:31,240
+Something everyone thinks is a shtick,
+but it's almost certainly in your role.
+
+457
+00:31:32,840 --> 00:31:36,200
+-What's he talking about?
+-Don't worry, you're in good company.
+
+458
+00:31:36,280 --> 00:31:40,680
+The average rate of neurodiversity
+in the wider population is about 5%.
+
+459
+00:31:40,760 --> 00:31:43,760
+The tech industry, it's about 30%.
+
+460
+00:31:46,280 --> 00:31:49,680
+I'm sorry, I am aware
+how I come across.
+
+461
+00:31:49,760 --> 00:31:52,800
+I'm on the spectrum myself,
+or so I've discovered.
+
+462
+00:31:53,400 --> 00:31:54,400
+Oh, you are?
+
+463
+00:31:54,480 --> 00:31:58,880
+I think society is both something
+that is very real and very powerful.
+
+464
+00:31:59,480 --> 00:32:01,920
+But quite problematic. You agree?
+
+465
+00:32:02,720 --> 00:32:03,760
+Yes.
+
+466
+00:32:03,840 --> 00:32:07,680
+I only point out many successful
+entrepreneurs seem to
+
+467
+00:32:07,760 --> 00:32:10,360
+be suffering from a mild form
+of a condition.
+
+468
+00:32:10,440 --> 00:32:14,640
+Asperger's, ADHD... Where it's like...
+
+469
+00:32:15,280 --> 00:32:19,320
+you're missing
+the imitation socialization gene.
+
+470
+00:32:20,680 --> 00:32:24,640
+It happens to be a plus for innovation
+and creating great companies.
+
+471
+00:32:27,000 --> 00:32:31,240
+We'll get out people to send over
+the paperwork, but... we're in.
+
+472
+00:32:43,440 --> 00:32:45,520
+<i>It was as if... all your life you've been</i>
+
+473
+00:32:45,600 --> 00:32:48,040
+<i>dancing, spinning, doing backflips</i>
+
+474
+00:32:48,120 --> 00:32:51,080
+<i>and always feeling completely fearless.</i>
+
+475
+00:32:52,000 --> 00:32:54,120
+<i>Then someone points out that everything</i>
+
+476
+00:32:54,200 --> 00:32:58,600
+<i>you've done has been balanced
+on a loose tightrope.</i>
+
+477
+00:33:00,840 --> 00:33:04,720
+<i>All this time I just thought
+I was different, a bit more energetic.</i>
+
+478
+00:33:06,360 --> 00:33:08,640
+Not that I had a condition.
+
+479
+00:33:11,040 --> 00:33:14,160
+But you know how Americans are,
+they diagnose everything.
+
+480
+00:33:14,240 --> 00:33:18,960
+I know, but... I don't know where I end
+and where the condition begins.
+
+481
+00:33:19,680 --> 00:33:25,640
+Martin. You are you. Don't change that.
+
+482
+00:33:26,680 --> 00:33:28,480
+-No?
+-No.
+
+483
+00:33:29,800 --> 00:33:32,200
+-You sure?
+-Yes!
+
+484
+00:33:32,280 --> 00:33:37,760
+Yeah, well, something's gotta...
+It has to be less me, doesn't it?
+
+485
+00:33:37,840 --> 00:33:39,600
+-I have to change...
+-No...
+
+486
+00:33:40,720 --> 00:33:43,880
+We have a problem. A big fucking problem.
+
+487
+00:33:43,960 --> 00:33:47,520
+Taylor Swift has just spoken out
+against Spotify.
+
+488
+00:33:48,600 --> 00:33:49,800
+Shit.
+
+489
+00:33:52,520 --> 00:33:56,240
+-Attention seeking.
+-You think she needs more attention?
+
+490
+00:33:56,320 --> 00:34:00,520
+What if everyone does what she does?
+What if the artists follow?
+
+491
+00:34:01,960 --> 00:34:07,200
+They won't. Come on, Taylor Swift!
+Honestly, ignore her, it's just bullshit.
+
+492
+00:34:07,280 --> 00:34:10,920
+Bullshit?
+She's the world's biggest artist.
+
+493
+00:34:12,800 --> 00:34:14,400
+It wasn't bullshit.
+
+494
+00:34:14,480 --> 00:34:18,719
+It was a war zone, and we never knew
+where the next bomb would hit.
+
+495
+00:34:19,320 --> 00:34:22,520
+I didn't think it would come from
+my friend, Daniel.
+
+496
+00:34:22,600 --> 00:34:25,199
+She boycotts Spotify in favor of Apple.
+
+497
+00:34:25,280 --> 00:34:27,639
+Not having her costs $500,000 a month.
+
+498
+00:34:27,719 --> 00:34:30,600
+We're still growing faster
+than anyone else.
+
+499
+00:34:30,679 --> 00:34:35,199
+We're entering more markets than Apple.
+She'll be back soon.
+
+500
+00:34:38,560 --> 00:34:40,320
+We can't give in now.
+
+501
+00:34:40,400 --> 00:34:44,239
+If we give an artist special treatment,
+every artist will want it.
+
+502
+00:34:44,320 --> 00:34:45,760
+We can't back down now.
+
+503
+00:34:46,360 --> 00:34:49,800
+If we don't act, it's like we don't care,
+we seem arrogant.
+
+504
+00:34:49,880 --> 00:34:53,880
+-That's what we're accused of.
+-Arrogant! We're just one step ahead.
+
+505
+00:34:53,960 --> 00:34:57,040
+Daniel, I promise,
+if we just take it easy,
+
+506
+00:34:57,120 --> 00:34:59,120
+one by one, the artists will give in.
+
+507
+00:34:59,199 --> 00:35:00,040
+Daniel.
+How much ad revenue will this lose us?
+
+508
+00:35:02,800 --> 00:35:06,080
+Yes, I understand. Of course, no problem.
+
+509
+00:35:06,680 --> 00:35:09,600
+That was one of our investors.
+
+510
+00:35:11,280 --> 00:35:14,520
+She was clear that we will do anything
+to get Taylor Swift back.
+
+511
+00:35:25,760 --> 00:35:26,600
+Here he comes.
+
+512
+00:35:28,520 --> 00:35:29,640
+Let me handle this, Daniel.
+
+513
+00:35:31,800 --> 00:35:33,120
+Stanley!
+
+514
+00:35:33,200 --> 00:35:35,080
+-Daniel.
+-Very nice to meet you.
+
+515
+00:35:35,160 --> 00:35:37,600
+-You too. Martin!
+-Hi, Stanley. How are you?
+
+516
+00:35:37,680 --> 00:35:42,800
+Thanks for coming. I really appreciate it
+and hope we can discuss
+
+517
+00:35:42,880 --> 00:35:45,360
+this amicably
+and come to a solution.
+
+518
+00:35:45,440 --> 00:35:46,280
+Absolutely.
+
+519
+00:35:47,240 --> 00:35:48,080
+Please!
+
+520
+00:35:50,240 --> 00:35:54,000
+Just to be clear, we are not
+offering your client special terms.
+
+521
+00:35:54,080 --> 00:35:55,800
+That's never going to happen.
+
+522
+00:35:58,880 --> 00:36:01,440
+We're talking about Taylor Swift.
+
+523
+00:36:01,520 --> 00:36:05,040
+We treat all artists on Spotify
+exactly the same.
+
+524
+00:36:05,120 --> 00:36:08,280
+This might not be the right time
+for the madman card.
+
+525
+00:36:08,360 --> 00:36:09,360
+Sorry.
+
+526
+00:36:10,040 --> 00:36:13,200
+Taylor is out-streaming
+her nearest competitor 2 to 1.
+
+527
+00:36:13,280 --> 00:36:17,040
+She was responsible for 1 in
+20 streams on your site. What, um...
+
+528
+00:36:17,840 --> 00:36:20,600
+-Just gonna walk away from that?
+-If we have to, yes.
+
+529
+00:36:24,120 --> 00:36:27,880
+Guys, come on. It's not 2006.
+
+530
+00:36:27,960 --> 00:36:31,560
+You're not the punks
+scaring the hell out of us, this is 2014.
+
+531
+00:36:32,160 --> 00:36:35,640
+We know Taylor drives traffic
+and we just want our share.
+
+532
+00:36:35,720 --> 00:36:36,840
+-Your share?
+-Mm.
+
+533
+00:36:38,400 --> 00:36:40,880
+Let me show you what your share
+would look like,
+
+534
+00:36:40,960 --> 00:36:45,320
+if Spotify dies
+and piracy takes over again.
+
+535
+00:36:50,640 --> 00:36:54,440
+Are you fucking serious?
+Is this guy for real?
+
+536
+00:36:55,600 --> 00:36:57,720
+You trying to be fucking funny here?
+
+537
+00:36:57,800 --> 00:37:02,080
+If I wanted to be funny I'd beat you
+in a dance-off or arm-wrestling.
+
+538
+00:37:02,160 --> 00:37:03,800
+We can do that anyway.
+
+539
+00:37:03,880 --> 00:37:07,320
+That's how much difference
+this will make to reality.
+
+540
+00:37:07,400 --> 00:37:09,040
+What the fuck?
+
+541
+00:37:09,720 --> 00:37:13,560
+I invited you guys here
+to talk to grown-ups, alright?
+
+542
+00:37:13,640 --> 00:37:17,480
+You're showing me comedy graphs
+and offering to arm wrestle me.
+
+543
+00:37:17,560 --> 00:37:18,920
+The game has changed.
+
+544
+00:37:19,000 --> 00:37:22,920
+Okay. Yeah.
+Well, we're done here, alright?
+
+545
+00:37:23,000 --> 00:37:24,800
+This is outrageous. You know...
+
+546
+00:37:26,280 --> 00:37:28,960
+I heard from people
+that you were serious.
+
+547
+00:37:29,040 --> 00:37:33,040
+I heard you understood our world,
+is this how you think you do business?
+
+548
+00:37:33,120 --> 00:37:36,600
+You think you'll survive?
+This is how you win trust?
+
+549
+00:37:37,360 --> 00:37:41,560
+You think it's gonna be funny
+when you have the best tech in the world
+
+550
+00:37:41,640 --> 00:37:44,360
+and every major artist leaves your player?
+
+551
+00:37:44,440 --> 00:37:46,720
+We don't. Listen, Stanley, I think...
+
+552
+00:37:46,800 --> 00:37:49,360
+Martin has a very unique voice
+and right now
+
+553
+00:37:49,440 --> 00:37:51,600
+he's speaking for himself,
+not the company.
+
+554
+00:37:51,680 --> 00:37:54,400
+-Daniel, we agreed.
+-You and I can handle this.
+
+555
+00:37:54,480 --> 00:37:56,920
+-Daniel!
+-Martin! I'll handle this myself.
+
+556
+00:37:57,560 --> 00:38:00,280
+Let's go inside. Please.
+Sorry about that.
+
+557
+00:38:05,720 --> 00:38:08,120
+<i>I've taken a lot of hits in my life</i>
+
+558
+00:38:08,840 --> 00:38:10,280
+<i>because of who I am.</i>
+
+559
+00:38:12,200 --> 00:38:14,720
+<i>But that has also taught me
+that I can't be anyone else.</i>
+
+560
+00:38:20,800 --> 00:38:24,160
+And I've always wanted to be someone
+
+561
+00:38:24,240 --> 00:38:27,520
+who is completely my own
+and free from all the rules.
+
+562
+00:38:38,000 --> 00:38:40,320
+Can I just... Okay.
+
+563
+00:38:46,040 --> 00:38:47,640
+-Gracias.
+-You're welcome.
+
+564
+00:38:50,400 --> 00:38:52,200
+-Sophia!
+-Martin!
+
+565
+00:38:53,360 --> 00:38:54,480
+-Cheers!
+-Cheers!
+
+566
+00:38:54,560 --> 00:38:56,240
+-How are you?
+-Good.
+
+567
+00:38:56,320 --> 00:38:57,880
+-Know what I just did?
+-No.
+
+568
+00:38:57,960 --> 00:39:02,120
+I talked to Mark Zuckerberg and
+Peter Thiel about women in startups.
+
+569
+00:39:02,200 --> 00:39:03,640
+-Okay!
+-Very interesting.
+
+570
+00:39:03,720 --> 00:39:07,240
+Then Bruno Mars came along.
+He had some interesting ideas!
+
+571
+00:39:07,320 --> 00:39:08,640
+Isn't that crazy?
+
+572
+00:39:08,720 --> 00:39:11,880
+Me, Bruno Mars, Zuckerberg and Thiel
+talking about women in startups.
+
+573
+00:39:11,960 --> 00:39:12,880
+Yeah...
+
+574
+00:39:12,960 --> 00:39:14,560
+So many interesting people.
+
+575
+00:39:14,640 --> 00:39:17,080
+-Everyone's here.
+-Yes, everybody is here!
+
+576
+00:39:20,360 --> 00:39:23,480
+Honestly, my speech.
+How was it? A disaster, right?
+
+577
+00:39:23,560 --> 00:39:27,800
+Martin. No, it wasn't. It was very you.
+
+578
+00:39:27,880 --> 00:39:28,720
+Okay.
+
+579
+00:39:28,800 --> 00:39:30,720
+-Hi Martin!
+-Hello!
+
+580
+00:39:30,800 --> 00:39:32,960
+-Good to see you.
+-You too.
+
+581
+00:39:33,680 --> 00:39:36,200
+-Congratulations.
+-Yes, thank you!
+
+582
+00:39:36,280 --> 00:39:37,840
+And what a place, huh?
+
+583
+00:39:37,920 --> 00:39:39,120
+-Oh yeah.
+-Truly.
+
+584
+00:39:39,200 --> 00:39:42,760
+-And the bride, look how beautiful she is!
+-Yeah. Incredible.
+
+585
+00:39:43,720 --> 00:39:44,560
+Fantastic.
+
+586
+00:39:44,640 --> 00:39:48,880
+Hey, Martin? Daniel wanted
+to talk to you. He's down there.
+
+587
+00:39:48,960 --> 00:39:50,040
+Okay.
+
+588
+00:40:10,560 --> 00:40:11,560
+-Hey!
+-Hey!
+
+589
+00:40:11,640 --> 00:40:13,480
+Thanks for telling them
+how big my dick is.
+
+590
+00:40:14,760 --> 00:40:16,480
+What are old friends for?
+
+591
+00:40:18,840 --> 00:40:21,680
+-Nice party.
+-Yes.
+
+592
+00:40:24,120 --> 00:40:25,320
+Hey...
+
+593
+00:40:27,880 --> 00:40:30,800
+There's a lot of talk about this IPO.
+
+594
+00:40:31,560 --> 00:40:34,800
+A lot of guests have introduced
+their own firms.
+
+595
+00:40:35,440 --> 00:40:38,800
+-They know how strict the exchange is.
+-Okay, I get it.
+
+596
+00:40:40,640 --> 00:40:45,000
+You think the introduction will go faster
+if I step down as chairman first?
+
+597
+00:40:59,600 --> 00:41:02,320
+Well, we've had a hell of a journey,
+haven't we, you and I?
+
+598
+00:42:38,280 --> 00:42:39,880
+Did you forget about me?
+
