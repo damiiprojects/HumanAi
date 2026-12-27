@@ -1,0 +1,3008 @@
+﻿1
+00:00:01,001 --> 00:00:02,085
+NARRATOR: Previously on Boston Legal...
+
+2
+00:00:02,168 --> 00:00:03,336
+Melvin Palmer, how are you?
+
+3
+00:00:03,420 --> 00:00:06,172
+I'm grand actually, but I go by Alan Shore.
+
+4
+00:00:06,256 --> 00:00:09,050
+You're a hoot, that's what. We have an expression in Texas.
+
+5
+00:00:09,134 --> 00:00:11,636
+You're all hat and no cattle.
+
+6
+00:00:11,720 --> 00:00:14,097
+I know I've seen your face. I don't know your real identity,
+
+7
+00:00:14,180 --> 00:00:16,266
+but I know you've only been Lorraine Weller since 1997.
+
+8
+00:00:16,349 --> 00:00:17,892
+I owned and operated a brothel.
+
+9
+00:00:17,976 --> 00:00:20,061
+After being arrested, I reached a deal with the authorities
+
+10
+00:00:20,145 --> 00:00:22,897
+whereby I would not be prosecuted if I agreed to disappear.
+
+11
+00:00:22,981 --> 00:00:25,358
+Jerry, would you like to get a drink with me?
+
+12
+00:00:25,442 --> 00:00:26,526
+We all know what's supposed to happen on the third date
+
+13
+00:00:26,609 --> 00:00:27,652
+after two wonderful dates.
+
+14
+00:00:27,736 --> 00:00:30,613
+-You've really never kissed a woman? -Not a real one.
+
+15
+00:00:30,697 --> 00:00:31,781
+Oh, thank you, God.
+
+16
+00:00:31,865 --> 00:00:33,283
+I don't wanna be let out. Just let her in.
+
+17
+00:00:33,366 --> 00:00:35,744
+Would you be riding on the elevator with us?
+
+18
+00:00:35,827 --> 00:00:36,953
+Think you can handle it, Denny?
+
+19
+00:00:37,871 --> 00:00:39,622
+(upbeat Christmas music playing)
+
+20
+00:00:39,706 --> 00:00:42,667
+♪ Oh, candles burnin' up ♪
+
+21
+00:00:43,877 --> 00:00:45,837
+♪ Lots of mistletoe ♪
+
+22
+00:00:46,546 --> 00:00:48,840
+♪ Lots of snow and ice ♪
+
+23
+00:00:49,424 --> 00:00:51,468
+♪ Everywhere we go ♪
+
+24
+00:00:52,510 --> 00:00:54,596
+♪ All these things and more ♪
+
+25
+00:00:55,430 --> 00:00:59,309
+♪ That's what Christmas means to me, my love ♪
+
+26
+00:00:59,392 --> 00:01:02,562
+Ah. Scotch and eggnog, hold the nog?
+
+27
+00:01:02,645 --> 00:01:03,772
+(chuckles) No, thank you.
+
+28
+00:01:04,564 --> 00:01:08,443
+What's with the... all the guns here, Denny, if you don't mind my asking.
+
+29
+00:01:08,526 --> 00:01:11,446
+Oh, Coast Guard Auxiliary. I'm serving my country. It's fantastic.
+
+30
+00:01:12,197 --> 00:01:14,866
+Getting reacquainted with weaponry. Wanna join?
+
+31
+00:01:15,617 --> 00:01:20,497
+Actually, Denny, I do serve my country, which is one of the reasons I'm here.
+
+32
+00:01:21,081 --> 00:01:22,999
+In fact, I joined the board of Green People
+
+33
+00:01:23,083 --> 00:01:26,211
+to save this country as well as the planet.
+
+34
+00:01:26,628 --> 00:01:29,923
+-(sighs) -Denny, this is a little awkward.
+
+35
+00:01:31,508 --> 00:01:35,303
+Green People hired Crane, Poole & Schmidt on my recommendation,
+
+36
+00:01:35,386 --> 00:01:37,388
+and the only reason I made that recommendation
+
+37
+00:01:37,472 --> 00:01:40,350
+was because you told me your firm was extremely green.
+
+38
+00:01:40,433 --> 00:01:41,392
+Yeah. So?
+
+39
+00:01:41,476 --> 00:01:44,062
+-Well, it's not. Not really. -What are you talking about?
+
+40
+00:01:44,145 --> 00:01:47,357
+We have all these, uh, curlicue light bulbs.
+
+41
+00:01:47,440 --> 00:01:51,152
+Yeah. Well, there are major areas where this firm is not green.
+
+42
+00:01:51,236 --> 00:01:54,155
+You have no solar panels, no carpool policies.
+
+43
+00:01:54,781 --> 00:01:58,118
+I discovered you recently threw away your old computers,
+
+44
+00:01:58,201 --> 00:02:00,370
+-which contain hazardous waste. -Oh, Walt.
+
+45
+00:02:00,453 --> 00:02:02,455
+And which will probably wind up in the landfill.
+
+46
+00:02:02,539 --> 00:02:05,416
+Meanwhile, Green People is paying your firm legal fees
+
+47
+00:02:05,500 --> 00:02:07,710
+in the six figures every year.
+
+48
+00:02:07,794 --> 00:02:08,795
+Bottom line, Denny,
+
+49
+00:02:08,878 --> 00:02:11,339
+get green, or I'll recommend we hire another law firm.
+
+50
+00:02:11,422 --> 00:02:13,883
+Walt, may I say something?
+
+51
+00:02:14,843 --> 00:02:15,677
+Okay.
+
+52
+00:02:16,427 --> 00:02:18,096
+I love the environment. I really do.
+
+53
+00:02:18,471 --> 00:02:22,142
+And every day, I kiss the ground I walk on, as do many others,
+
+54
+00:02:22,225 --> 00:02:24,435
+because I am, after all, Denny Crane.
+
+55
+00:02:24,519 --> 00:02:27,647
+-Oh, God. -What's this? You got a tic?
+
+56
+00:02:27,730 --> 00:02:31,693
+Denny, I take this cause seriously.
+
+57
+00:02:31,776 --> 00:02:33,987
+I'm committing the rest of my life to it.
+
+58
+00:02:34,070 --> 00:02:36,114
+I told you it was important for our law firm
+
+59
+00:02:36,197 --> 00:02:37,657
+to be environmentally conscious.
+
+60
+00:02:37,740 --> 00:02:40,118
+You're wearing blinking antlers, for God's sakes!
+
+61
+00:02:40,201 --> 00:02:41,786
+Walt, it's Christmas!
+
+62
+00:02:41,870 --> 00:02:45,582
+It's the time of year to embrace giving and getting, and waste, and gluttony,
+
+63
+00:02:45,665 --> 00:02:48,418
+and all the things that made God and this country great.
+
+64
+00:02:48,501 --> 00:02:49,586
+Don't be such a girl.
+
+65
+00:02:49,669 --> 00:02:51,880
+-Now I am getting angry. -Well, so am I.
+
+66
+00:02:51,963 --> 00:02:54,257
+Frankly, I hope this planet survives. I really do.
+
+67
+00:02:54,340 --> 00:02:59,179
+But I am getting sick of you smug, hybrid-driving socialists
+
+68
+00:02:59,262 --> 00:03:00,763
+telling the rest of us how to live our lives.
+
+69
+00:03:00,847 --> 00:03:03,892
+I'm rich, okay? I like to guzzle a little gas now and then.
+
+70
+00:03:04,350 --> 00:03:07,103
+I keep my thermostat at 72 during the winter.
+
+71
+00:03:07,187 --> 00:03:10,356
+I prefer night games in football.
+
+72
+00:03:10,440 --> 00:03:13,151
+And I am fed up with you global-warming wusses
+
+73
+00:03:13,234 --> 00:03:14,611
+raining on my electric parade!
+
+74
+00:03:14,694 --> 00:03:16,613
+You can be such an arrogant,
+
+75
+00:03:16,696 --> 00:03:18,615
+-ignorant ass! -DENNY: So can you.
+
+76
+00:03:22,493 --> 00:03:25,288
+Good news, it's paint. Bad news, it's not biodegradable.
+
+77
+00:03:25,371 --> 00:03:28,249
+Nobody comes into my office and ruins my Christmas
+
+78
+00:03:28,541 --> 00:03:31,836
+with a load of save-the-planet, atheist, communist crap.
+
+79
+00:03:31,920 --> 00:03:33,046
+Off you go now.
+
+80
+00:03:38,134 --> 00:03:41,679
+(theme music playing)
+
+81
+00:03:41,763 --> 00:03:43,139
+♪ Uh-huh ♪
+
+82
+00:03:46,100 --> 00:03:47,352
+♪ All right ♪
+
+83
+00:03:48,978 --> 00:03:50,438
+♪ Come on ♪
+
+84
+00:03:53,316 --> 00:03:55,026
+♪ Come on, all right ♪
+
+85
+00:03:55,944 --> 00:03:56,861
+♪ Well, yeah ♪
+
+86
+00:03:59,030 --> 00:04:00,198
+♪ Well, yeah ♪
+
+87
+00:04:06,204 --> 00:04:07,705
+♪ Outlaw ♪
+
+88
+00:04:08,373 --> 00:04:10,333
+Ah, these things happen.
+
+89
+00:04:10,792 --> 00:04:13,711
+Argument between two old friends. You'd understand if you had any.
+
+90
+00:04:13,795 --> 00:04:15,004
+"These things happen."
+
+91
+00:04:15,088 --> 00:04:17,548
+You opened fire on him with a paint ball gun?
+
+92
+00:04:17,632 --> 00:04:18,466
+Mm-hmm.
+
+93
+00:04:18,716 --> 00:04:21,552
+Am I the only one who's getting a little sick of these greenies?
+
+94
+00:04:21,636 --> 00:04:24,764
+If they had their way, we'd be living in caves like terrorists.
+
+95
+00:04:24,847 --> 00:04:27,934
+Where's Shirley, by the way? I prefer her reprimanding me.
+
+96
+00:04:28,017 --> 00:04:32,230
+Shirley's in Atlanta at a conference, ironically, on environmental law.
+
+97
+00:04:32,855 --> 00:04:34,983
+Denny, this greenie is suing us for fraud.
+
+98
+00:04:35,066 --> 00:04:36,609
+He claims you misrepresented us
+
+99
+00:04:36,693 --> 00:04:39,862
+as being an environmentally-conscious firm.
+
+100
+00:04:39,946 --> 00:04:43,950
+Oh, send him some Joan Baez tapes tied together with hemp rope.
+
+101
+00:04:44,033 --> 00:04:47,620
+No, they're asking us for all the money they ever paid us in legal fees.
+
+102
+00:04:47,704 --> 00:04:49,289
+That's in the millions.
+
+103
+00:04:49,372 --> 00:04:52,750
+Plus three times that in punitive damages.
+
+104
+00:04:52,834 --> 00:04:53,876
+-Ah. -CARL: Denny...
+
+105
+00:05:00,133 --> 00:05:06,055
+Denny, the bigger problem is now that all corporations are going green,
+
+106
+00:05:06,347 --> 00:05:09,350
+we could be shunned if we're perceived not to be.
+
+107
+00:05:10,393 --> 00:05:14,272
+That means no more business from anybody.
+
+108
+00:05:15,356 --> 00:05:16,190
+Whatever.
+
+109
+00:05:18,651 --> 00:05:19,777
+Clarence?
+
+110
+00:05:20,778 --> 00:05:24,407
+You've been staring at my pencil cup for about 30 seconds.
+
+111
+00:05:24,490 --> 00:05:25,700
+Is there something wrong?
+
+112
+00:05:27,076 --> 00:05:30,121
+I'm too embarrassed to even say.
+
+113
+00:05:31,497 --> 00:05:32,373
+Just tell me.
+
+114
+00:05:34,125 --> 00:05:36,836
+-I lost my house. -What?
+
+115
+00:05:37,378 --> 00:05:38,713
+The bank foreclosed.
+
+116
+00:05:39,630 --> 00:05:42,550
+-Were you not making payments? -I was, but...
+
+117
+00:05:43,801 --> 00:05:45,386
+But what? What happened?
+
+118
+00:05:45,887 --> 00:05:48,181
+The interest rates just kept exploding.
+
+119
+00:05:48,723 --> 00:05:51,559
+I bought about three years ago. I didn't have to put anything down.
+
+120
+00:05:51,642 --> 00:05:53,269
+-You got an adjustable rate. -CLARENCE: Yes.
+
+121
+00:05:53,353 --> 00:05:57,774
+And at first, I could make the increases, and then they went up 30 percent.
+
+122
+00:05:57,857 --> 00:06:00,234
+And then they went up again.
+
+123
+00:06:01,194 --> 00:06:03,863
+I'm still paying off student loans from law school.
+
+124
+00:06:03,946 --> 00:06:06,324
+These increases have wiped out my savings and, well--
+
+125
+00:06:08,368 --> 00:06:10,370
+I missed the last two months.
+
+126
+00:06:11,371 --> 00:06:13,122
+-I feel like such an idiot. -And they're foreclosing.
+
+127
+00:06:13,206 --> 00:06:14,582
+I can't get the bank to even talk to me.
+
+128
+00:06:14,665 --> 00:06:16,876
+-They're not taking your house. -They're within their rights.
+
+129
+00:06:16,959 --> 00:06:18,419
+I don't care. They're not taking your house.
+
+130
+00:06:19,879 --> 00:06:20,713
+It's Christmas.
+
+131
+00:06:23,591 --> 00:06:25,218
+(soft chuckle)
+
+132
+00:06:34,769 --> 00:06:37,105
+I can't, Denny. I have a meeting with Clarence.
+
+133
+00:06:37,188 --> 00:06:40,149
+-I don't want Sack defending me. -He won the last time.
+
+134
+00:06:40,233 --> 00:06:41,943
+Exactly. He'll expect me to be grateful.
+
+135
+00:06:42,026 --> 00:06:44,904
+The bank is trying to take Clarence's house away. I told him I'd help.
+
+136
+00:06:44,987 --> 00:06:48,408
+But as for you, I thought you agreed to stop shooting people.
+
+137
+00:06:48,491 --> 00:06:50,701
+-He's an environmentalist. -Even so.
+
+138
+00:06:51,244 --> 00:06:54,080
+You were hoping to get called on Shirley's carpet again, weren't you?
+
+139
+00:06:54,163 --> 00:06:56,582
+-That's what this was about. -No, no, I really wanted to shoot him.
+
+140
+00:06:56,666 --> 00:06:57,625
+-(Alan chuckles) -Alan?
+
+141
+00:06:58,251 --> 00:07:01,379
+(sighs) Your best defense here, Denny, is remorse, contrition.
+
+142
+00:07:01,462 --> 00:07:04,048
+You need to look past the fact that he's an environmentalist
+
+143
+00:07:04,132 --> 00:07:08,052
+and see him as the terrible golfer you've always loved to beat and apologize.
+
+144
+00:07:08,219 --> 00:07:09,095
+Come on, Clarence.
+
+145
+00:07:13,850 --> 00:07:16,644
+-He shot him with a gun? -Paint ball. He does that.
+
+146
+00:07:16,727 --> 00:07:19,063
+(scoffs) And now he's being sued.
+
+147
+00:07:20,022 --> 00:07:22,567
+Ugh. You know, I've learned, when looking for you,
+
+148
+00:07:22,650 --> 00:07:25,194
+it's best not to check your office or your desk,
+
+149
+00:07:25,278 --> 00:07:28,197
+-where you might actually be doing work. -Yeah, yeah. What do you need?
+
+150
+00:07:28,281 --> 00:07:30,783
+Clients. They seem like nice clients. Need you.
+
+151
+00:07:30,867 --> 00:07:33,369
+-They're in reception, waiting. -Can't you get somebody else?
+
+152
+00:07:35,288 --> 00:07:36,205
+Fine.
+
+153
+00:07:38,374 --> 00:07:39,333
+Nice suit.
+
+154
+00:07:41,002 --> 00:07:45,214
+Katie, you'll be joining me in defense of both the firm and Denny Crane,
+
+155
+00:07:45,298 --> 00:07:48,176
+whose legacy continues to grow yet more colorful.
+
+156
+00:07:48,676 --> 00:07:50,052
+My office, please.
+
+157
+00:07:51,596 --> 00:07:53,973
+Well, seems the paint ball assassin is now--
+
+158
+00:07:54,891 --> 00:07:57,685
+-Jerry, what's wrong? -I got dumped.
+
+159
+00:07:58,227 --> 00:07:59,353
+I'm sorry?
+
+160
+00:08:00,062 --> 00:08:04,358
+It's a Dear John letter from Leigh. She's leaving me for an iPhone.
+
+161
+00:08:06,736 --> 00:08:10,156
+CARL (clears throat): Well, first of all, and it goes without saying,
+
+162
+00:08:10,615 --> 00:08:13,451
+Denny is very sorry for shooting the paint ball gun.
+
+163
+00:08:13,534 --> 00:08:15,369
+Well, that's interesting because, until now,
+
+164
+00:08:15,453 --> 00:08:17,622
+it has gone without saying.
+
+165
+00:08:17,705 --> 00:08:19,916
+-Girl. -CARL: Denny?
+
+166
+00:08:20,583 --> 00:08:21,667
+What do you have to say?
+
+167
+00:08:23,252 --> 00:08:26,506
+-I'm sorry. -No, you're not, Denny.
+
+168
+00:08:27,215 --> 00:08:31,219
+And the truth is, I don't really care, not about the paint ball.
+
+169
+00:08:31,344 --> 00:08:34,889
+-But I do care about the environment. -(snores)
+
+170
+00:08:34,972 --> 00:08:37,725
+And it is embarrassing to me as a board member of Green People
+
+171
+00:08:37,808 --> 00:08:39,519
+to look around this office
+
+172
+00:08:40,353 --> 00:08:43,189
+and see it lit up like a nuclear power plant.
+
+173
+00:08:43,272 --> 00:08:45,191
+Wasteful Christmas decorations.
+
+174
+00:08:45,274 --> 00:08:47,443
+You make no effort whatsoever to conserve energy.
+
+175
+00:08:47,985 --> 00:08:51,822
+And this, at a time when carbon dioxide is poisoning the planet,
+
+176
+00:08:51,906 --> 00:08:52,990
+glaciers are melting--
+
+177
+00:08:53,074 --> 00:08:54,575
+-(air gun shoots) -(Walt groans softly)
+
+178
+00:09:00,081 --> 00:09:02,416
+Is it overzealous on my part?
+
+179
+00:09:02,500 --> 00:09:04,710
+-Maybe. But all it takes-- Ow! -(air gun shoots)
+
+180
+00:09:05,169 --> 00:09:07,880
+Damn it. Something keeps hitting me in the face and it hurts.
+
+181
+00:09:08,631 --> 00:09:12,468
+Why don't, um, we take a break and let cooler heads prevail?
+
+182
+00:09:12,552 --> 00:09:13,594
+-Denny-- -Ow!
+
+183
+00:09:15,179 --> 00:09:16,138
+You're shooting me.
+
+184
+00:09:16,222 --> 00:09:18,599
+Ah, it's an Airsoft gun. Don't be such a girl.
+
+185
+00:09:18,683 --> 00:09:20,726
+-Obnoxious! -WOMAN: Oh! Hey!
+
+186
+00:09:20,810 --> 00:09:21,686
+Sick!
+
+187
+00:09:22,812 --> 00:09:25,898
+Second Amendment. He was attacking me. I have a right to defend myself.
+
+188
+00:09:27,191 --> 00:09:28,025
+Don't I?
+
+189
+00:09:35,616 --> 00:09:38,494
+Nobody is more devastated about this than I am.
+
+190
+00:09:38,578 --> 00:09:39,495
+Yes.
+
+191
+00:09:39,579 --> 00:09:41,872
+I personally executed Mr. Bell's mortgage agreement.
+
+192
+00:09:41,956 --> 00:09:45,626
+I take enormous pride in being able to help people buy homes,
+
+193
+00:09:45,710 --> 00:09:48,504
+and I was extremely gratified to be able to help Mr. Bell buy his.
+
+194
+00:09:48,588 --> 00:09:50,923
+And I'm deeply saddened for him to be losing it.
+
+195
+00:09:51,007 --> 00:09:54,218
+Yes. Is it any consolation that you're the one taking it?
+
+196
+00:09:54,427 --> 00:09:56,095
+(scoffs) I wanted this to work.
+
+197
+00:09:56,721 --> 00:10:01,017
+We gave Mr. Bell a no-money-down, interest-only two-year ARM at two percent.
+
+198
+00:10:01,225 --> 00:10:02,768
+It was a fantastic opportunity.
+
+199
+00:10:02,852 --> 00:10:04,270
+Mr. Chernack, I'm in a bit of a rush,
+
+200
+00:10:04,353 --> 00:10:05,771
+so, if you don't mind, I'd like to cut the crap.
+
+201
+00:10:05,855 --> 00:10:08,232
+As much as you desperately want the best for Clarence,
+
+202
+00:10:08,316 --> 00:10:10,067
+it seems that you've done him the very worst.
+
+203
+00:10:10,151 --> 00:10:13,487
+You facilitated his buying a house he ultimately couldn't afford.
+
+204
+00:10:13,571 --> 00:10:17,658
+You then continued to raise his rates, what was once two percent is now 12,
+
+205
+00:10:17,742 --> 00:10:19,201
+with a balloon payment coming due.
+
+206
+00:10:19,285 --> 00:10:22,830
+And in the end, it seems the bank gets all the money and the house.
+
+207
+00:10:22,997 --> 00:10:26,000
+And instead of the best, Clarence gets nothing.
+
+208
+00:10:27,084 --> 00:10:28,210
+I take offense to that.
+
+209
+00:10:28,294 --> 00:10:31,005
+-(chuckles) -This man wanted this property,
+
+210
+00:10:31,088 --> 00:10:33,341
+-and I made it happen for him. -Oh, my goodness.
+
+211
+00:10:33,424 --> 00:10:36,802
+Let's hear it for Mr. Chernack, this year's MVP
+
+212
+00:10:36,886 --> 00:10:38,179
+in the predatory lending department!
+
+213
+00:10:38,262 --> 00:10:39,930
+-Shh, shh, shh! -I'm sorry. Is there a problem?
+
+214
+00:10:40,014 --> 00:10:41,307
+No, no, don't be silly.
+
+215
+00:10:41,390 --> 00:10:43,934
+Just celebrating Mr. Chernack's success
+
+216
+00:10:44,018 --> 00:10:47,104
+with this subprime mortgage scam you're currently offering.
+
+217
+00:10:47,188 --> 00:10:51,025
+-And you are? -Alan Shore, representing the scammee.
+
+218
+00:10:51,275 --> 00:10:52,443
+May we go to my office?
+
+219
+00:10:52,526 --> 00:10:55,571
+Unless you're serving drinks with your apology and refinancing offer,
+
+220
+00:10:55,655 --> 00:10:56,947
+I think we can settle this in court.
+
+221
+00:10:58,449 --> 00:11:00,993
+Oh, I think before we get there, you'll wanna do your discovery,
+
+222
+00:11:01,077 --> 00:11:02,578
+which attorneys typically do.
+
+223
+00:11:02,662 --> 00:11:06,248
+And you'll find, Mr. Shore, that this subprime debacle
+
+224
+00:11:06,332 --> 00:11:09,794
+isn't just victimizing individuals but lending institutions as well.
+
+225
+00:11:09,877 --> 00:11:13,756
+In fact, over 160 major lenders have been put out of business.
+
+226
+00:11:13,839 --> 00:11:17,176
+Many others, including us, are simply trying to survive.
+
+227
+00:11:17,843 --> 00:11:20,763
+Our stock price has gone down almost 95 percent.
+
+228
+00:11:20,846 --> 00:11:23,307
+Twenty percent of the mortgages we hold are past due.
+
+229
+00:11:23,391 --> 00:11:25,976
+The bulk of the others haven't had their rates reset yet.
+
+230
+00:11:26,060 --> 00:11:28,521
+And in the next two years, it figures to get worse.
+
+231
+00:11:29,063 --> 00:11:31,273
+But hey, go ahead and sue us.
+
+232
+00:11:32,024 --> 00:11:36,028
+That's what we need, for a lawyer like you to come in and slap us around a little.
+
+233
+00:11:46,580 --> 00:11:49,166
+-Now what? -I don't know.
+
+234
+00:11:49,250 --> 00:11:52,378
+We could sue, but like he said, they've lost money, too.
+
+235
+00:11:52,461 --> 00:11:54,380
+It's not something they wanted to have happen.
+
+236
+00:11:54,463 --> 00:11:56,549
+Ah, it's always the government. Come on, Alan.
+
+237
+00:11:56,757 --> 00:11:58,509
+This is a liberal's wet dream.
+
+238
+00:11:58,592 --> 00:12:01,137
+You get to jump up and scream for more regulation.
+
+239
+00:12:01,220 --> 00:12:02,054
+Ah, yeah.
+
+240
+00:12:03,556 --> 00:12:06,600
+Well, I've scheduled a settlement conference with the bank's lawyer.
+
+241
+00:12:06,684 --> 00:12:07,810
+We'll see what happens.
+
+242
+00:12:09,311 --> 00:12:10,813
+What about your case? What's happening there?
+
+243
+00:12:10,896 --> 00:12:13,733
+Trial, we'll win. Deep down, people hate the environment.
+
+244
+00:12:13,816 --> 00:12:15,276
+I'm not sure that's true, Denny.
+
+245
+00:12:15,985 --> 00:12:17,611
+Actions speak louder than words.
+
+246
+00:12:17,695 --> 00:12:20,823
+Never mind what we say. Consider what we do.
+
+247
+00:12:21,323 --> 00:12:23,617
+It might occasion a discussion of your actions.
+
+248
+00:12:25,453 --> 00:12:28,956
+-Is it time for your annual CAT scan? -Very funny.
+
+249
+00:12:29,039 --> 00:12:31,125
+Seriously, Denny, is it time?
+
+250
+00:12:32,209 --> 00:12:35,337
+There are these new PET scans which are more definitive.
+
+251
+00:12:37,047 --> 00:12:38,382
+I'm gonna make an appointment.
+
+252
+00:12:51,645 --> 00:12:53,314
+Well, well, Alan Shore.
+
+253
+00:12:53,397 --> 00:12:56,108
+-How the heck are you, my good buddy? -I'm fine, thank you.
+
+254
+00:12:56,192 --> 00:12:59,987
+A bit surprised perhaps to discover we're buddies. But other than that--
+
+255
+00:13:00,070 --> 00:13:02,198
+Attaboy. You're still a hoot. That's what you are.
+
+256
+00:13:02,990 --> 00:13:05,743
+-Melvin Palmer. How are you, my friend? -Homeless.
+
+257
+00:13:05,826 --> 00:13:08,287
+Well, we are gonna see what we can do about that.
+
+258
+00:13:08,370 --> 00:13:09,580
+That's what we're gonna do.
+
+259
+00:13:09,663 --> 00:13:10,706
+Do you know what I like?
+
+260
+00:13:10,790 --> 00:13:14,710
+I like to eliminate "adversary" from the adversarial process.
+
+261
+00:13:14,794 --> 00:13:16,253
+-That's what I like. -Oh, dear.
+
+262
+00:13:16,337 --> 00:13:18,589
+There is no reason this can't be a win-win.
+
+263
+00:13:19,089 --> 00:13:21,967
+I mean, we're not the Japanese, now, are we?
+
+264
+00:13:22,051 --> 00:13:25,513
+No, but I can see you're a racist in addition to being my good buddy.
+
+265
+00:13:25,596 --> 00:13:27,473
+You're a hoot. That's what you are.
+
+266
+00:13:27,556 --> 00:13:29,600
+Come on. Let's all go work this out.
+
+267
+00:13:29,934 --> 00:13:34,522
+Find a way for my friend, Clarence, to be home for the holidays.
+
+268
+00:13:34,605 --> 00:13:35,856
+He gets worse.
+
+269
+00:13:50,454 --> 00:13:52,706
+Jerry, it's very difficult for me to work at my desk
+
+270
+00:13:52,790 --> 00:13:54,458
+knowing you're curled up under yours.
+
+271
+00:13:55,084 --> 00:13:56,293
+JERRY: I'm fine.
+
+272
+00:13:59,713 --> 00:14:02,925
+Have you seen those iPhones? They're very sexy.
+
+273
+00:14:03,008 --> 00:14:04,635
+Jerry, get up from under your desk, please.
+
+274
+00:14:04,718 --> 00:14:07,471
+-JERRY: I'm fine. -Jerry, please, get up!
+
+275
+00:14:12,476 --> 00:14:16,981
+Not to mitigate the tragedy which was once your great love, but Leigh is--
+
+276
+00:14:17,064 --> 00:14:20,025
+Well, I believe the American term, a total nut job.
+
+277
+00:14:20,985 --> 00:14:23,904
+I'm quite sympathetic to the condition of objectophilia.
+
+278
+00:14:23,988 --> 00:14:26,448
+But if your girlfriend cheats on you with a clock radio
+
+279
+00:14:26,532 --> 00:14:28,117
+and runs off with an iPhone,
+
+280
+00:14:28,200 --> 00:14:29,910
+she's bonkers, and you'd best be done with her.
+
+281
+00:14:30,744 --> 00:14:33,455
+So, stop your whinging and get on with it, would you please?
+
+282
+00:14:33,539 --> 00:14:35,749
+It's either that, or go outfit yourself with a nappy.
+
+283
+00:14:42,715 --> 00:14:43,757
+Bloody hell.
+
+284
+00:14:45,301 --> 00:14:46,468
+(indistinct chattering)
+
+285
+00:14:47,970 --> 00:14:50,764
+Make sure he goes through the weapons detector as we go into the courthouse.
+
+286
+00:14:50,848 --> 00:14:52,474
+-I heard that. -(elevator bell dings)
+
+287
+00:14:53,601 --> 00:14:55,895
+Carl, I was in your office at six o'clock.
+
+288
+00:14:55,978 --> 00:14:59,231
+-You were a no-show. -I got a little tied up with Denny.
+
+289
+00:14:59,315 --> 00:15:00,608
+Would you like that?
+
+290
+00:15:00,900 --> 00:15:03,068
+-Let's try eleven o'clock today. -Mm-hmm.
+
+291
+00:15:04,278 --> 00:15:06,655
+-What's happening? -I haven't the slightest idea.
+
+292
+00:15:06,822 --> 00:15:09,450
+I've been summoned, but with no indication as to my fate.
+
+293
+00:15:09,658 --> 00:15:12,244
+I don't like that it's happening without Shirley. Jerry.
+
+294
+00:15:12,328 --> 00:15:13,162
+Oh, shut up.
+
+295
+00:15:14,496 --> 00:15:16,081
+-Okay. -Leigh dumped him.
+
+296
+00:15:16,498 --> 00:15:18,751
+-For the clock radio? -iPhone.
+
+297
+00:15:19,793 --> 00:15:20,753
+They are sexy.
+
+298
+00:15:23,505 --> 00:15:25,257
+Here's what I'm trying to do, Clarence.
+
+299
+00:15:25,341 --> 00:15:28,886
+I'm trying to get inside your head. It's what I like to do.
+
+300
+00:15:28,969 --> 00:15:32,014
+See, I find the best way to help people with a problem
+
+301
+00:15:32,097 --> 00:15:34,391
+is to experience where they're coming from.
+
+302
+00:15:35,142 --> 00:15:36,810
+That suit you okay, my friend?
+
+303
+00:15:36,894 --> 00:15:38,604
+-Uh, fine. -Okay.
+
+304
+00:15:39,146 --> 00:15:42,107
+Now, when Mr. Chernack explained this loan--
+
+305
+00:15:42,191 --> 00:15:44,234
+He didn't really explain it.
+
+306
+00:15:44,777 --> 00:15:46,612
+Well, you went to law school.
+
+307
+00:15:46,695 --> 00:15:50,783
+Are you telling me that you signed a legal document without understanding it?
+
+308
+00:15:50,866 --> 00:15:53,243
+Was it your client's intent to take advantage of him
+
+309
+00:15:53,327 --> 00:15:54,578
+when it turned out he didn't, Mr. Palmer?
+
+310
+00:15:54,662 --> 00:15:58,082
+I'm sorry, Melvin. I keep forgetting we're buddies.
+
+311
+00:15:58,165 --> 00:15:59,875
+-You know what you are? -A hoot.
+
+312
+00:15:59,959 --> 00:16:01,543
+With a capital "H." That's what you are.
+
+313
+00:16:01,627 --> 00:16:04,296
+All right, now, Clarence, you did understand terms
+
+314
+00:16:04,380 --> 00:16:08,300
+like "float" and "balloon" and "piggyback"
+
+315
+00:16:08,384 --> 00:16:11,887
+and, hell, sounds like a birthday party, that's what that does.
+
+316
+00:16:11,971 --> 00:16:14,807
+But you did understand that your adjustable rate
+
+317
+00:16:14,974 --> 00:16:16,600
+floated with the prime, didn't you?
+
+318
+00:16:16,684 --> 00:16:19,311
+I certainly had no idea the prime would go through the roof.
+
+319
+00:16:19,395 --> 00:16:20,854
+Well, nor did the bank.
+
+320
+00:16:20,938 --> 00:16:23,482
+And nobody expected the housing market to take a dive.
+
+321
+00:16:23,565 --> 00:16:26,777
+I mean, we all got caught with our pants down on that one, didn't we, Al?
+
+322
+00:16:26,860 --> 00:16:30,072
+I do my best work with my pants down. But then again, I'm the hoot.
+
+323
+00:16:30,155 --> 00:16:32,366
+With a capital "H." That's what you are.
+
+324
+00:16:32,700 --> 00:16:33,534
+Yeah. (chuckles)
+
+325
+00:16:39,289 --> 00:16:40,124
+Please sit.
+
+326
+00:16:49,174 --> 00:16:51,343
+(exhales) Well, Lorraine...
+
+327
+00:16:54,680 --> 00:16:56,640
+I did a little survey with the firm.
+
+328
+00:16:57,349 --> 00:17:02,062
+Between the 172 attorneys currently practicing law at Crane, Poole & Schmidt,
+
+329
+00:17:02,146 --> 00:17:04,815
+we've managed to rack up convictions
+
+330
+00:17:04,898 --> 00:17:09,111
+in domestic violence, possession of marijuana,
+
+331
+00:17:09,194 --> 00:17:11,238
+cocaine, heroin, ecstasy,
+
+332
+00:17:11,321 --> 00:17:13,824
+malicious destruction of property, DUI's,
+
+333
+00:17:13,907 --> 00:17:17,327
+reckless driving, and failure to file income tax returns.
+
+334
+00:17:17,870 --> 00:17:19,955
+That doesn't even include Denny.
+
+335
+00:17:21,290 --> 00:17:23,500
+You, on the other hand, haven't been convicted of anything.
+
+336
+00:17:24,209 --> 00:17:27,129
+You also seem to have led a rather model life
+
+337
+00:17:27,212 --> 00:17:28,297
+over the past eight years,
+
+338
+00:17:28,380 --> 00:17:32,426
+setting aside your extracurricular activities in elevators.
+
+339
+00:17:36,221 --> 00:17:40,601
+Bottom line, you survive for now, mainly because Shirley likes you.
+
+340
+00:17:41,185 --> 00:17:45,564
+And Denny has a particular fondness in his... heart.
+
+341
+00:17:46,815 --> 00:17:50,569
+If this prior career should take on a public relations life,
+
+342
+00:17:51,445 --> 00:17:53,238
+we may have to revisit the situation.
+
+343
+00:17:54,073 --> 00:17:54,907
+But for now...
+
+344
+00:17:56,325 --> 00:17:58,786
+-Thank you. -That's all.
+
+345
+00:18:13,217 --> 00:18:14,051
+(sighs)
+
+346
+00:18:16,553 --> 00:18:18,597
+Okay, Jerry, why are you under my desk?
+
+347
+00:18:19,973 --> 00:18:21,892
+JERRY: I just came in to be alone.
+
+348
+00:18:22,810 --> 00:18:24,186
+Would you like me to leave?
+
+349
+00:18:25,479 --> 00:18:26,313
+Uh...
+
+350
+00:18:36,323 --> 00:18:40,911
+He flies around in a private jet. He drives a tank.
+
+351
+00:18:41,495 --> 00:18:43,455
+This is Crane of Crane, Poole & Schmidt.
+
+352
+00:18:43,664 --> 00:18:46,125
+The firm does very little to be truly green,
+
+353
+00:18:46,208 --> 00:18:48,710
+and they told me they did a lot.
+
+354
+00:18:49,086 --> 00:18:50,045
+Well, this is fraud.
+
+355
+00:18:50,671 --> 00:18:52,923
+So, you've known Denny Crane for a long time.
+
+356
+00:18:53,006 --> 00:18:55,634
+You knew he flew in private jets and so forth?
+
+357
+00:18:55,717 --> 00:18:59,388
+True, but he told me that he was starting to make sacrifices.
+
+358
+00:18:59,471 --> 00:19:03,267
+More importantly, he told me the firm was green. It's not.
+
+359
+00:19:03,934 --> 00:19:04,768
+Fraud.
+
+360
+00:19:05,018 --> 00:19:08,647
+First of all, I'm an enormous admirer of your organization, Green People.
+
+361
+00:19:08,730 --> 00:19:11,275
+-I think you're all to be congratulated. -Well, thank you.
+
+362
+00:19:11,775 --> 00:19:14,486
+I do notice, however, the beverage your counsel's drinking.
+
+363
+00:19:14,570 --> 00:19:16,488
+Do you know, sir, that the bottled water industry
+
+364
+00:19:16,572 --> 00:19:20,951
+uses more than 1.5 million barrels of crude oil to manufacture their plastic?
+
+365
+00:19:21,034 --> 00:19:25,706
+I know that we use oil to make products. I do live in this century.
+
+366
+00:19:25,789 --> 00:19:27,541
+They happen to use a lot of oil,
+
+367
+00:19:27,624 --> 00:19:30,294
+enough to fuel 100,000 cars for a year.
+
+368
+00:19:30,377 --> 00:19:33,547
+They also use vast amounts of fossil fuels to distribute their product.
+
+369
+00:19:33,630 --> 00:19:37,718
+What's worse is, less than 25 percent of these bottles are actually recycled.
+
+370
+00:19:37,801 --> 00:19:40,554
+The rest end up in landfills or the ocean.
+
+371
+00:19:40,637 --> 00:19:43,182
+It's not really green at all to be drinking bottled water.
+
+372
+00:19:43,265 --> 00:19:46,852
+I'm not about to ask people to go green at the expense of their own health.
+
+373
+00:19:46,935 --> 00:19:48,770
+Oh, actually, it doesn't serve their health.
+
+374
+00:19:48,854 --> 00:19:51,815
+Scientists say that bottled water is no better for you than tap.
+
+375
+00:19:52,399 --> 00:19:53,609
+In fact, it could be worse.
+
+376
+00:19:53,692 --> 00:19:55,235
+The EPA standards are looser,
+
+377
+00:19:55,319 --> 00:19:57,988
+and in some cases, the bacterial count is almost double.
+
+378
+00:19:58,071 --> 00:19:59,823
+This is not a referendum on water.
+
+379
+00:19:59,907 --> 00:20:01,867
+-I beg your pardon. Do you eat meat? -Huh?
+
+380
+00:20:01,950 --> 00:20:04,453
+I only ask because studies show eating meat contributes more
+
+381
+00:20:04,536 --> 00:20:06,622
+to greenhouse gases than driving a car.
+
+382
+00:20:06,955 --> 00:20:09,750
+Denny says you two often have rib eyes together, is that true?
+
+383
+00:20:09,833 --> 00:20:12,794
+First, I don't believe that eating meat
+
+384
+00:20:12,878 --> 00:20:15,547
+is worse for the environment than driving a car.
+
+385
+00:20:15,631 --> 00:20:18,008
+It is. Contaminated runoff from slaughterhouses
+
+386
+00:20:18,091 --> 00:20:20,385
+is a major source of water pollution.
+
+387
+00:20:20,552 --> 00:20:24,223
+Livestock itself contributes 18 percent of greenhouse gases
+
+388
+00:20:24,306 --> 00:20:25,766
+just from, pardon me, farting.
+
+389
+00:20:25,849 --> 00:20:28,977
+That's more than all the planes, trains, and automobiles put together.
+
+390
+00:20:29,061 --> 00:20:30,229
+Do you eat meat, sir?
+
+391
+00:20:30,312 --> 00:20:32,940
+I'm not sitting here saying people need to go vegan.
+
+392
+00:20:33,023 --> 00:20:36,401
+But Denny Crane's firm is assaulting the environment.
+
+393
+00:20:36,485 --> 00:20:39,613
+I mean, the man drives an outrageous gas, guzzling mon--
+
+394
+00:20:39,696 --> 00:20:41,114
+What do you drive, if I may ask?
+
+395
+00:20:41,198 --> 00:20:42,866
+-I drive a hybrid. -Oh, dear.
+
+396
+00:20:43,242 --> 00:20:44,576
+Oh, what? Are you telling me that's bad, too?
+
+397
+00:20:44,660 --> 00:20:46,119
+Well, I hate to be the bearer of bad news,
+
+398
+00:20:46,203 --> 00:20:49,665
+but hybrid batteries contain nickel that is mined and smelted
+
+399
+00:20:49,748 --> 00:20:51,458
+in a plant in Sudbury, Ontario,
+
+400
+00:20:51,541 --> 00:20:55,545
+a plant that has caused so much environmental damage and acid rain,
+
+401
+00:20:55,629 --> 00:20:59,758
+that NASA uses the so-called dead zone around the plant to test its moon rovers.
+
+402
+00:21:00,509 --> 00:21:03,178
+I'd think a board member of Green People might know that.
+
+403
+00:21:03,262 --> 00:21:06,139
+That nickel then has to be shipped off via massive containers
+
+404
+00:21:06,223 --> 00:21:07,724
+to a refinery in Europe,
+
+405
+00:21:07,808 --> 00:21:09,977
+then off to China to be made into nickel foam,
+
+406
+00:21:10,060 --> 00:21:11,687
+then to Japan to be manufactured,
+
+407
+00:21:11,770 --> 00:21:14,314
+then finally, all the way back to America.
+
+408
+00:21:14,398 --> 00:21:17,651
+All that just to put a single hybrid battery into a car.
+
+409
+00:21:17,734 --> 00:21:21,571
+When you combine all the energy it takes to build and drive a hybrid,
+
+410
+00:21:21,655 --> 00:21:25,367
+it adds up to almost 50 percent more than it does to build and drive a Hummer.
+
+411
+00:21:25,450 --> 00:21:27,244
+They also save on fuel.
+
+412
+00:21:27,327 --> 00:21:28,787
+KATIE: In terms of money perhaps.
+
+413
+00:21:28,870 --> 00:21:31,665
+But because they do so, studies show people are driving more.
+
+414
+00:21:31,748 --> 00:21:35,252
+Hybrids might result in more fuel consumption than gas cars.
+
+415
+00:21:35,627 --> 00:21:37,004
+I imagine you do know that.
+
+416
+00:21:38,422 --> 00:21:39,715
+-No? -I love it.
+
+417
+00:21:43,260 --> 00:21:44,094
+Sorry.
+
+418
+00:21:47,264 --> 00:21:50,642
+My point is, you can blame us all you want, my friend,
+
+419
+00:21:50,976 --> 00:21:52,436
+but nobody saw this coming.
+
+420
+00:21:52,519 --> 00:21:54,604
+Even Alan Greenspan was saying
+
+421
+00:21:54,688 --> 00:21:57,190
+there were no bubbles in the housing market.
+
+422
+00:21:57,274 --> 00:22:01,611
+Is Al Greenspan your good buddy, too? I hear he can be quite the hoot.
+
+423
+00:22:01,695 --> 00:22:04,740
+Al, I really don't need you to make fun of me.
+
+424
+00:22:04,823 --> 00:22:05,866
+No, you don't.
+
+425
+00:22:06,033 --> 00:22:09,411
+The simple fact is, this was a negotiable contract.
+
+426
+00:22:09,703 --> 00:22:11,830
+-He's a lawyer. -Those are two facts actually.
+
+427
+00:22:11,913 --> 00:22:14,666
+What happened to the subprime was unforeseeable.
+
+428
+00:22:14,750 --> 00:22:17,544
+What happened to the housing market was unforeseeable.
+
+429
+00:22:17,627 --> 00:22:20,047
+When do we get to the win-win part of this meeting?
+
+430
+00:22:20,422 --> 00:22:23,091
+This man was never lied to. He made a deal.
+
+431
+00:22:23,175 --> 00:22:25,677
+Now he doesn't like it 'cause it turned out to be a bad deal.
+
+432
+00:22:25,761 --> 00:22:27,929
+So what, he just stops making his payments?
+
+433
+00:22:28,263 --> 00:22:31,266
+Seems to me, he deserves to lose a house.
+
+434
+00:22:31,683 --> 00:22:34,478
+You think you can sue us and win, Al,
+
+435
+00:22:34,561 --> 00:22:36,938
+even though he flat-out breached a contract?
+
+436
+00:22:37,397 --> 00:22:41,276
+I'm asking myself, what kind of a lawyer would think that?
+
+437
+00:22:41,360 --> 00:22:42,527
+That's what I ask.
+
+438
+00:22:42,819 --> 00:22:44,571
+But then, I remember.
+
+439
+00:22:45,697 --> 00:22:50,702
+You're not so much a lawyer as you are a gigantic hoot.
+
+440
+00:22:51,953 --> 00:22:52,788
+Am I right?
+
+441
+00:22:54,956 --> 00:22:57,751
+I may not be much of a lawyer, Mr. Palmer,
+
+442
+00:22:57,834 --> 00:23:01,296
+but I can see the obvious foreclose on Mr. Bell's house,
+
+443
+00:23:01,380 --> 00:23:04,674
+and your client will be left holding an asset he can't sell
+
+444
+00:23:04,758 --> 00:23:06,718
+and a loan that will never be paid off.
+
+445
+00:23:06,802 --> 00:23:08,970
+Over the next 18 months,
+
+446
+00:23:09,054 --> 00:23:12,891
+two million of these teaser mortgages are going to expire,
+
+447
+00:23:12,974 --> 00:23:16,770
+and a trillion dollar's worth of loans are going to be called in.
+
+448
+00:23:16,853 --> 00:23:21,566
+As interest rates keep ticking up and property values keep slipping down,
+
+449
+00:23:21,650 --> 00:23:23,944
+that trillion dollar's worth of debt is going to be secured
+
+450
+00:23:24,027 --> 00:23:26,029
+by houses worth a fraction of that.
+
+451
+00:23:26,113 --> 00:23:29,866
+Keep throwing people out on the street, taking their homes instead of their money,
+
+452
+00:23:29,950 --> 00:23:31,660
+and you'll be left with a stock price of zero
+
+453
+00:23:31,743 --> 00:23:33,662
+and a public that's out for blood.
+
+454
+00:23:33,745 --> 00:23:39,042
+Not mine or his, but yours and yours.
+
+455
+00:23:39,709 --> 00:23:43,255
+You can smell it in the air, anger and chaos.
+
+456
+00:23:43,338 --> 00:23:44,714
+If Shakespeare were alive today,
+
+457
+00:23:44,798 --> 00:23:47,592
+he might say, "First thing, let's kill all the bankers."
+
+458
+00:23:49,344 --> 00:23:50,762
+Tell me, Melvin,
+
+459
+00:23:50,846 --> 00:23:53,890
+what exactly do you plan to trade on in that courtroom?
+
+460
+00:23:54,307 --> 00:23:57,602
+Your witless grin and home-style cooking?
+
+461
+00:23:57,894 --> 00:24:01,440
+Or perhaps the banking industry's stellar reputation.
+
+462
+00:24:01,523 --> 00:24:03,483
+The FBI has already claimed mortgage fraud
+
+463
+00:24:03,567 --> 00:24:06,486
+is the fastest growing white-collar crime in America.
+
+464
+00:24:06,570 --> 00:24:09,948
+In some cities, even drug dealers have turned to mortgage lending.
+
+465
+00:24:10,031 --> 00:24:12,325
+Profits are high, death rate is low.
+
+466
+00:24:12,409 --> 00:24:15,162
+Until, of course, people start shooting the suits.
+
+467
+00:24:16,913 --> 00:24:19,166
+I may not know much about law,
+
+468
+00:24:19,249 --> 00:24:21,251
+but even a gigantic hoot like me knows
+
+469
+00:24:21,334 --> 00:24:23,587
+cases always come down to emotion.
+
+470
+00:24:23,670 --> 00:24:26,923
+Who do you think the jury's heart will go out to on this one?
+
+471
+00:24:27,424 --> 00:24:31,845
+I've got a man who's lost his home and his entire life savings.
+
+472
+00:24:33,430 --> 00:24:34,264
+You've got a bank.
+
+473
+00:24:42,689 --> 00:24:46,902
+These images here are basically microscopic plaques of debris,
+
+474
+00:24:47,319 --> 00:24:50,363
+tangles of nerve endings containing a protein called tau.
+
+475
+00:24:51,156 --> 00:24:52,741
+Up to now, we've only been able to view
+
+476
+00:24:52,824 --> 00:24:54,910
+these kinds of tissue tangles in autopsies.
+
+477
+00:24:54,993 --> 00:24:56,870
+So what are you saying? I'm dead?
+
+478
+00:24:56,953 --> 00:24:59,873
+No, no. I'm just saying, with the latest PET scan developments,
+
+479
+00:24:59,956 --> 00:25:02,334
+we are now seeing things we never thought possible.
+
+480
+00:25:02,417 --> 00:25:05,003
+It's-it's beyond innovation. This is really the cutting edge.
+
+481
+00:25:05,086 --> 00:25:07,672
+Look, just tell me what all this crap means.
+
+482
+00:25:07,756 --> 00:25:10,967
+Well, uh, you have MCI, but that doesn't mean--
+
+483
+00:25:11,051 --> 00:25:14,679
+I've got AT&T. I know my phone service. I'm not that far gone.
+
+484
+00:25:14,763 --> 00:25:17,807
+No. MCI stands for Mild Cognitive Impairment.
+
+485
+00:25:17,891 --> 00:25:20,435
+And this debris here represents signs of MCI.
+
+486
+00:25:20,519 --> 00:25:22,771
+Did I not just tell him I have AT&T?
+
+487
+00:25:22,979 --> 00:25:24,898
+So, is this Alzheimer's?
+
+488
+00:25:25,106 --> 00:25:27,025
+Could be the early stages, but nothing's definitive.
+
+489
+00:25:27,108 --> 00:25:31,613
+Uh, sometimes MCI is a transition stage between normal aging and Alzheimer's.
+
+490
+00:25:31,696 --> 00:25:33,365
+Other times, it's just normal aging.
+
+491
+00:25:33,740 --> 00:25:36,243
+And we see this in about 29 percent of people under 85.
+
+492
+00:25:36,326 --> 00:25:40,413
+Of those people, roughly 12 percent progress to Alzheimer's each year.
+
+493
+00:25:40,497 --> 00:25:43,583
+What do I look like, Rain Man? Just crunch the numbers for me!
+
+494
+00:25:43,667 --> 00:25:47,671
+Well, um, in about six years, 80 percent have Alzheimer's.
+
+495
+00:25:50,924 --> 00:25:53,760
+So... let me understand what we have here.
+
+496
+00:25:55,845 --> 00:26:00,392
+I have an 80 percent chance of getting Alzheimer's in six years?
+
+497
+00:26:01,434 --> 00:26:02,310
+Yes.
+
+498
+00:26:06,856 --> 00:26:08,400
+If it's any consolation at all,
+
+499
+00:26:09,609 --> 00:26:14,906
+you're 75, you drink, you smoke; you probably won't live that long.
+
+500
+00:26:14,990 --> 00:26:15,824
+(gasps)
+
+501
+00:26:31,840 --> 00:26:34,426
+Denny Crane wasn't honest.
+
+502
+00:26:35,218 --> 00:26:37,512
+He told Walter Bonner that Crane, Poole & Schmidt
+
+503
+00:26:37,596 --> 00:26:39,097
+was a green firm.
+
+504
+00:26:39,180 --> 00:26:40,056
+It wasn't.
+
+505
+00:26:40,140 --> 00:26:43,685
+I don't know about you, but I'm a little sick of the widespread practice
+
+506
+00:26:43,768 --> 00:26:46,146
+of the "tell-the-customer- what-he-wants-to-hear,"
+
+507
+00:26:46,229 --> 00:26:47,939
+"whatever-it-takes-to-get- the-account" mentality."
+
+508
+00:26:48,398 --> 00:26:50,859
+It's fraud. They're not green.
+
+509
+00:26:51,318 --> 00:26:53,486
+It's bait and switch. It's wrong.
+
+510
+00:26:53,570 --> 00:26:57,616
+These people need to be held accountable for their lies and deception.
+
+511
+00:26:57,699 --> 00:27:00,118
+You have to help hold them accountable
+
+512
+00:27:00,952 --> 00:27:06,333
+even if my client eats meat and I drink bottled water.
+
+513
+00:27:17,469 --> 00:27:20,639
+It's hard to know what the hell is good for the environment these days.
+
+514
+00:27:24,184 --> 00:27:26,144
+One minute, we're being told,
+
+515
+00:27:26,519 --> 00:27:30,398
+"Eat farmed salmon to spare the wild stocks,"
+
+516
+00:27:30,482 --> 00:27:34,694
+while another study says that may be the worst thing we can do
+
+517
+00:27:34,778 --> 00:27:36,112
+for the wild salmon.
+
+518
+00:27:36,196 --> 00:27:39,866
+There's a new study out that says people contribute more
+
+519
+00:27:39,949 --> 00:27:44,162
+to greenhouse gas emissions by walking than by driving,
+
+520
+00:27:44,245 --> 00:27:47,666
+since the increased energy it takes to walk makes people eat more,
+
+521
+00:27:47,749 --> 00:27:50,877
+which causes the proliferation of slaughterhouses.
+
+522
+00:27:51,461 --> 00:27:54,130
+Ridiculous? Well, could be.
+
+523
+00:27:55,173 --> 00:27:56,800
+Everyone talks about ethanol.
+
+524
+00:27:57,175 --> 00:28:02,639
+Well, it turns out, to fill one SUV with pure ethanol,
+
+525
+00:28:02,764 --> 00:28:05,975
+would require 450 pounds of corn.
+
+526
+00:28:06,059 --> 00:28:11,147
+Or roughly, the amount of calories to feed a person for a year.
+
+527
+00:28:11,231 --> 00:28:12,691
+That's just one tankful.
+
+528
+00:28:13,233 --> 00:28:17,320
+We've heard how hybrid cars may not be all they're cracked up to be.
+
+529
+00:28:17,946 --> 00:28:21,866
+I mean, the information can sometimes become so contradictory,
+
+530
+00:28:21,950 --> 00:28:23,660
+it's confusing.
+
+531
+00:28:23,743 --> 00:28:26,454
+And as a consequence, it's easy to feel overwhelmed
+
+532
+00:28:26,538 --> 00:28:29,874
+and an utter sense of futility,
+
+533
+00:28:29,958 --> 00:28:33,044
+especially when people are running around screaming, "The end is near!"
+
+534
+00:28:34,129 --> 00:28:37,173
+One thing that would really be helpful is if all the Chicken Littles
+
+535
+00:28:37,257 --> 00:28:39,134
+would just stop yelling doom...
+
+536
+00:28:40,301 --> 00:28:44,764
+(sighs) ...calm down and instead, promote a little common sense.
+
+537
+00:28:45,640 --> 00:28:48,184
+We're not gonna stop driving cars.
+
+538
+00:28:48,268 --> 00:28:53,189
+People are not going to give up meat or Christmas.
+
+539
+00:28:53,982 --> 00:28:57,694
+Now, we can stop eating farmed salmon.
+
+540
+00:28:58,236 --> 00:29:01,614
+We can recycle. We can drive less.
+
+541
+00:29:02,782 --> 00:29:07,328
+We can use, uh, fluorescent light bulbs. Little things.
+
+542
+00:29:07,412 --> 00:29:10,206
+Maybe, if we get the message out,
+
+543
+00:29:10,290 --> 00:29:13,168
+that the little things really make a difference,
+
+544
+00:29:14,043 --> 00:29:15,253
+we'll all start doing them.
+
+545
+00:29:15,962 --> 00:29:19,007
+But suing people for not doing enough...
+
+546
+00:29:20,592 --> 00:29:21,843
+that's just silly, isn't it?
+
+547
+00:29:33,396 --> 00:29:35,148
+I wasn't listening. Any good?
+
+548
+00:29:42,530 --> 00:29:45,533
+-KATIE: Hello, Jerry. -Busy.
+
+549
+00:29:48,787 --> 00:29:49,913
+Jerry?
+
+550
+00:29:51,539 --> 00:29:52,832
+(purring)
+
+551
+00:29:54,417 --> 00:29:56,628
+What, improper to make fun of the disabled?
+
+552
+00:29:57,045 --> 00:29:58,421
+You're not disabled, Jerry.
+
+553
+00:29:58,505 --> 00:30:01,424
+You're a very abled man who happens to have Asperger's
+
+554
+00:30:01,508 --> 00:30:02,675
+and a few eccentric tics.
+
+555
+00:30:02,759 --> 00:30:06,054
+But you're intelligent, you're mainstream,
+
+556
+00:30:06,137 --> 00:30:08,473
+and when it comes to finding a romantic partner,
+
+557
+00:30:08,890 --> 00:30:10,892
+it's simply wrong for you to reduce the playing field
+
+558
+00:30:10,975 --> 00:30:14,979
+to people who suffer mental disorders, which Leigh Swift very much does.
+
+559
+00:30:15,063 --> 00:30:16,940
+With all due sensitivity to objectophilia,
+
+560
+00:30:17,023 --> 00:30:19,025
+she needs serious medical attention.
+
+561
+00:30:20,235 --> 00:30:23,279
+For God's sake, you cannot be expected to compete with a gadget.
+
+562
+00:30:23,363 --> 00:30:27,659
+You need to start setting your sights a little... higher.
+
+563
+00:30:27,742 --> 00:30:31,162
+That would make a lovely Valentine's movie, but in the real world--
+
+564
+00:30:31,246 --> 00:30:33,540
+In the real world, women fall in love with men who beat them,
+
+565
+00:30:33,623 --> 00:30:34,791
+men fall in love with their mothers.
+
+566
+00:30:34,874 --> 00:30:39,295
+Love is the most inexplicable, unscientific, irrational of all phenomena.
+
+567
+00:30:39,379 --> 00:30:42,340
+The only thing we know for sure is it can happen to anyone.
+
+568
+00:30:42,423 --> 00:30:43,508
+It usually does.
+
+569
+00:30:43,967 --> 00:30:46,761
+For you to be moping around with the idea it never will for you
+
+570
+00:30:47,345 --> 00:30:48,555
+is simply unacceptable.
+
+571
+00:30:56,479 --> 00:30:58,314
+-Okay. -Okay. Fine.
+
+572
+00:30:59,023 --> 00:31:01,693
+Actually, I'm writing a letter to Leigh now to get closure.
+
+573
+00:31:01,776 --> 00:31:02,610
+Excellent.
+
+574
+00:31:02,694 --> 00:31:04,237
+I thought it best to keep it short,
+
+575
+00:31:04,320 --> 00:31:05,989
+but I'm wondering if it's a little too short.
+
+576
+00:31:06,072 --> 00:31:07,740
+-May I read it to you? -Of course.
+
+577
+00:31:08,950 --> 00:31:09,909
+(Katie clears throat)
+
+578
+00:31:12,287 --> 00:31:16,916
+"Dear Leigh, go to hell. Sincerely, Jerry."
+
+579
+00:31:21,337 --> 00:31:22,338
+It is a bit short.
+
+580
+00:31:25,425 --> 00:31:29,512
+This offer in no way represents any admission of liability on our part,
+
+581
+00:31:29,596 --> 00:31:33,933
+but rather the charity that runs to my client's heart,
+
+582
+00:31:34,225 --> 00:31:36,144
+to the Christmas season itself.
+
+583
+00:31:36,227 --> 00:31:37,270
+Ooh, Santa.
+
+584
+00:31:38,521 --> 00:31:41,357
+If your client brings his payment schedule current,
+
+585
+00:31:41,441 --> 00:31:43,860
+we will hold off on foreclosure.
+
+586
+00:31:44,903 --> 00:31:46,654
+-Rejected. -MELVIN: What?
+
+587
+00:31:47,030 --> 00:31:48,781
+This... This is a gift.
+
+588
+00:31:48,865 --> 00:31:50,408
+Because you're my buddy, yes.
+
+589
+00:31:50,491 --> 00:31:53,202
+And since no gift should go unpunished, these are the terms.
+
+590
+00:31:53,286 --> 00:31:55,830
+He gets 60 days to bring his scheduled payments current,
+
+591
+00:31:55,914 --> 00:31:58,166
+and from thereon, he gets a fixed rate at eight.
+
+592
+00:31:58,249 --> 00:32:00,543
+Eight? Why on earth would we agree--
+
+593
+00:32:00,627 --> 00:32:01,628
+Because you gave him two
+
+594
+00:32:02,170 --> 00:32:04,130
+with the implied promise it would fluctuate,
+
+595
+00:32:04,213 --> 00:32:05,798
+but certainly not detonate.
+
+596
+00:32:05,882 --> 00:32:08,259
+-I'm sorry. That-- -Not nearly as sorry
+
+597
+00:32:08,343 --> 00:32:10,803
+as you'll be if you take your chances with me in court.
+
+598
+00:32:11,554 --> 00:32:14,641
+-My friend-- -I am not your friend.
+
+599
+00:32:14,724 --> 00:32:18,561
+I find the possibility of such a friendship vile.
+
+600
+00:32:19,646 --> 00:32:23,024
+Your best hope, Mr. Milk, is that the first subprime lawsuit
+
+601
+00:32:23,107 --> 00:32:25,193
+is brought against you by a buffoon like Mr. Palmer.
+
+602
+00:32:25,485 --> 00:32:28,696
+You do not want the precedent set by me because I will get you.
+
+603
+00:32:29,864 --> 00:32:31,449
+Search my eyes, Mr. Milk.
+
+604
+00:32:31,991 --> 00:32:34,202
+This is what the truth looks like.
+
+605
+00:32:39,040 --> 00:32:41,292
+-Nine percent. -Let's split the difference.
+
+606
+00:32:41,376 --> 00:32:42,335
+Call it eight.
+
+607
+00:32:46,339 --> 00:32:47,882
+-Make the deal. -Oh, Norris, I assure you--
+
+608
+00:32:47,966 --> 00:32:49,175
+Make the deal!
+
+609
+00:32:54,430 --> 00:32:56,432
+You have some dog doo on your shoe.
+
+610
+00:33:02,897 --> 00:33:04,857
+("Run Rudolph Run" playing)
+
+611
+00:33:09,529 --> 00:33:13,783
+♪ Out of all the reindeers you know you're the mastermind ♪
+
+612
+00:33:13,866 --> 00:33:15,284
+♪ Ooh, ooh ♪
+
+613
+00:33:15,368 --> 00:33:18,871
+♪ Run, run, Rudolph 'cause Randolph ain't too far behind ♪
+
+614
+00:33:18,955 --> 00:33:20,832
+♪ Ooh, ooh, ooh, ooh ♪
+
+615
+00:33:21,874 --> 00:33:24,085
+-Merry Christmas. -Hey!
+
+616
+00:33:24,168 --> 00:33:26,671
+-You remember Doris? -Yes, of course. How are you?
+
+617
+00:33:26,754 --> 00:33:29,298
+-Fine. -Doris is gonna sing a song later.
+
+618
+00:33:29,382 --> 00:33:33,428
+Fantastic. Doris, this is Denny. Stop it.
+
+619
+00:33:34,762 --> 00:33:37,765
+Alan, I don't know how to thank you.
+
+620
+00:33:38,474 --> 00:33:39,851
+Then why don't we just skip it?
+
+621
+00:33:42,311 --> 00:33:43,271
+♪ Said Santa to a girl ♪
+
+622
+00:33:43,354 --> 00:33:45,732
+♪ "Child, what would please you most to get?" ♪
+
+623
+00:33:46,816 --> 00:33:48,151
+♪ Mm-hmm ♪
+
+624
+00:33:48,234 --> 00:33:51,571
+♪ "A little baby doll that can cry, sleep, drink and wet" ♪
+
+625
+00:33:51,654 --> 00:33:54,157
+♪ Mm-hmm, mm-hmm ♪
+
+626
+00:33:54,240 --> 00:33:57,493
+-Hello, Jerry. -Lorraine, hello. Well, hello.
+
+627
+00:33:59,454 --> 00:34:02,081
+I heard you'll be staying. I'm very pleased.
+
+628
+00:34:02,790 --> 00:34:05,168
+That's very nice of you to say. Thank you, Jerry.
+
+629
+00:34:11,883 --> 00:34:14,427
+-Was that a mercy kiss? -A mercy kiss?
+
+630
+00:34:14,802 --> 00:34:17,805
+Don't be ridiculous. That was mistletoe.
+
+631
+00:34:19,223 --> 00:34:21,309
+(Jerry laughing)
+
+632
+00:34:22,935 --> 00:34:26,022
+-Merry Christmas, Jerry. -You, too. Happy holidays.
+
+633
+00:34:29,442 --> 00:34:33,821
+♪ Oh, run, run, Rudolph I'm reelin' like a merry-go-round ♪
+
+634
+00:34:33,905 --> 00:34:36,824
+-Where the hell were you? -I lost interest. We win?
+
+635
+00:34:38,117 --> 00:34:40,119
+We did, actually. The jury found for us.
+
+636
+00:34:40,203 --> 00:34:42,622
+See, I told you. Deep down, people hate the environment.
+
+637
+00:34:42,705 --> 00:34:45,208
+That wasn't it, Denny, but you're welcome.
+
+638
+00:34:46,584 --> 00:34:47,460
+Thank you.
+
+639
+00:34:47,543 --> 00:34:49,462
+♪ Oh, run, run, Rudolph ♪
+
+640
+00:34:49,545 --> 00:34:54,634
+♪ I'm reelin' like a merry-go-round ♪
+
+641
+00:34:54,717 --> 00:34:55,593
+Merry Christmas.
+
+642
+00:34:55,927 --> 00:34:58,012
+(people cheering, applauding)
+
+643
+00:34:58,096 --> 00:34:59,597
+(chuckles) Merry Christmas, Denny.
+
+644
+00:35:03,518 --> 00:35:05,686
+("What Are You Doing New Year's Eve?" playing)
+
+645
+00:35:07,396 --> 00:35:12,777
+♪ Maybe it's much too early in the game ♪
+
+646
+00:35:13,569 --> 00:35:16,656
+♪ Oh, but I thought ♪
+
+647
+00:35:16,739 --> 00:35:19,492
+Hello. Happy holidays. Hello.
+
+648
+00:35:19,575 --> 00:35:20,409
+Hey, Jerry.
+
+649
+00:35:21,244 --> 00:35:23,955
+-I was wondering if you'd like to dance. -I'd love to.
+
+650
+00:35:24,997 --> 00:35:26,582
+What am I? Chopped liver?
+
+651
+00:35:27,083 --> 00:35:28,668
+Maybe Whitney could have the next dance.
+
+652
+00:35:28,751 --> 00:35:30,711
+Of course. Hello. Welcome.
+
+653
+00:35:30,795 --> 00:35:33,297
+Yeah. I'll be waiting right here for you, Jerry boy.
+
+654
+00:35:35,133 --> 00:35:38,469
+♪ Will hold you good and tight ♪
+
+655
+00:35:41,013 --> 00:35:42,390
+Would you like to dance, Whitney?
+
+656
+00:35:44,976 --> 00:35:48,062
+Okay, Clarence. Don't you try anything.
+
+657
+00:35:48,146 --> 00:35:50,773
+(chuckles)
+
+658
+00:35:51,524 --> 00:35:56,988
+♪ New Year's Eve ♪
+
+659
+00:35:58,948 --> 00:36:01,325
+♪ Maybe I'm crazy ♪
+
+660
+00:36:01,826 --> 00:36:04,370
+♪ To suppose ♪
+
+661
+00:36:04,829 --> 00:36:11,043
+♪ I'd ever be the one you chose ♪
+
+662
+00:36:11,502 --> 00:36:17,049
+♪ Out of a thousand invitations ♪
+
+663
+00:36:17,133 --> 00:36:22,513
+♪ You'll receive ♪
+
+664
+00:36:23,306 --> 00:36:25,099
+Can you imagine the nerve of that doctor
+
+665
+00:36:25,683 --> 00:36:28,394
+telling me I wouldn't live long enough to get Alzheimer's?
+
+666
+00:36:29,478 --> 00:36:31,439
+I'll make it. You watch.
+
+667
+00:36:31,522 --> 00:36:35,318
+What are the odds of somebody getting mad cow and Alzheimer's?
+
+668
+00:36:35,401 --> 00:36:38,487
+Right. (chuckles)
+
+669
+00:36:38,571 --> 00:36:40,656
+See? Now I feel good.
+
+670
+00:36:41,449 --> 00:36:44,744
+I think it's good to live life as though it were a finite thing, 'cause it is.
+
+671
+00:36:46,037 --> 00:36:47,371
+I appreciate today.
+
+672
+00:36:49,081 --> 00:36:54,503
+And tomorrow, I'll wake up, and there'll be another day to savor.
+
+673
+00:36:57,173 --> 00:37:00,009
+And after it, I'll go to bed, and I'll wake up, and there'll be another.
+
+674
+00:37:01,427 --> 00:37:03,596
+Another and another and a...
+
+675
+00:37:07,433 --> 00:37:10,853
+Besides, I can reverse this, uh,
+
+676
+00:37:11,562 --> 00:37:13,439
+MCI thing anytime I want.
+
+677
+00:37:13,522 --> 00:37:15,858
+-You can? -DENNY: I-I read a study.
+
+678
+00:37:15,942 --> 00:37:18,402
+Blood goes to your brain, blood goes to your penis,
+
+679
+00:37:18,486 --> 00:37:19,612
+but not at the same time.
+
+680
+00:37:19,987 --> 00:37:23,699
+So, if I wanna hone my mental skills, I just cut down on the sex.
+
+681
+00:37:24,367 --> 00:37:26,994
+Question is, is it really worth it?
+
+682
+00:37:28,955 --> 00:37:31,249
+-I think Plato once asked that. -(Denny chuckles)
+
+683
+00:37:32,208 --> 00:37:34,293
+Ah. (chuckles)
+
+684
+00:37:34,377 --> 00:37:36,671
+Don't you love Christmas?
+
+685
+00:37:36,754 --> 00:37:38,798
+(siren wailing in the distance)
+
+686
+00:37:39,298 --> 00:37:42,009
+Anything goes wrong in the world, Christmas makes it go away.
+
+687
+00:37:43,177 --> 00:37:46,597
+Decorations, carols...
+
+688
+00:37:48,391 --> 00:37:49,225
+tree.
+
+689
+00:37:51,143 --> 00:37:56,190
+I don't tell this to many people, but I once had sex with a Christmas tree.
+
+690
+00:37:58,109 --> 00:37:58,985
+Not a real tree.
+
+691
+00:38:00,027 --> 00:38:01,112
+When I was in college,
+
+692
+00:38:01,195 --> 00:38:04,615
+my parents had one of those Christmas masquerade party things.
+
+693
+00:38:04,699 --> 00:38:08,703
+And, um, Diana Korolog, I think I've mentioned her to you.
+
+694
+00:38:08,786 --> 00:38:11,414
+She brought her slutty cousin along,
+
+695
+00:38:11,497 --> 00:38:16,127
+and-and she was dressed so beautifully in uh...
+
+696
+00:38:16,460 --> 00:38:18,504
+She had the popcorn strings around her,
+
+697
+00:38:18,587 --> 00:38:22,591
+and icicles, and candy cane from both...
+
+698
+00:38:24,927 --> 00:38:26,012
+She was magic.
+
+699
+00:38:28,681 --> 00:38:30,558
+So, up to the room.
+
+700
+00:38:32,018 --> 00:38:34,145
+And my mother walked in and caught me humping a tree.
+
+701
+00:38:34,228 --> 00:38:35,730
+(both chuckle)
+
+702
+00:38:36,105 --> 00:38:36,939
+That was trouble.
+
+703
+00:38:37,648 --> 00:38:39,775
+And she was already mad at me for sucking face
+
+704
+00:38:39,859 --> 00:38:41,610
+with the Virgin Mary under a mistletoe.
+
+705
+00:38:41,694 --> 00:38:43,362
+(both laughing)
+
+706
+00:38:43,446 --> 00:38:46,032
+That was a tough party. (laughs)
+
+707
+00:38:48,993 --> 00:38:53,247
+-Have you bought my present yet? -Well, it's still a little early.
+
+708
+00:38:53,331 --> 00:38:56,125
+-I know what I want. -Tell me.
+
+709
+00:38:56,834 --> 00:39:00,921
+Well, I saw you dancing close with Lorraine.
+
+710
+00:39:01,005 --> 00:39:02,965
+A lot closer than I'll ever get.
+
+711
+00:39:03,049 --> 00:39:04,550
+But I've resigned myself to that.
+
+712
+00:39:05,551 --> 00:39:10,264
+And her perfume rubbed off on you. I can smell it from here.
+
+713
+00:39:11,515 --> 00:39:12,767
+And?
+
+714
+00:39:14,018 --> 00:39:16,145
+Alan, can I smell you?
+
+715
+00:39:16,228 --> 00:39:17,063
+(scoffs)
+
+716
+00:39:20,149 --> 00:39:22,485
+-That's all you want for Christmas? -Please.
+
+717
+00:39:25,529 --> 00:39:28,157
+-Better not try anything. -I won't!
+
+718
+00:39:28,657 --> 00:39:31,118
+I just want to drink her in a little.
+
+719
+00:39:33,913 --> 00:39:36,207
+-And pretend. -(chuckles)
+
+720
+00:39:38,751 --> 00:39:40,544
+(sniffs) Mm. Oh, my.
+
+721
+00:39:41,879 --> 00:39:43,381
+What's this perfume on you?
+
+722
+00:39:43,798 --> 00:39:45,758
+It's, uh, one of the go-go dancers.
+
+723
+00:39:46,300 --> 00:39:48,552
+-Mm. It's very good. -Mm.
+
+724
+00:39:48,636 --> 00:39:51,222
+-Wow. -Alan, don't talk.
+
+725
+00:39:51,305 --> 00:39:54,934
+It makes it harder to pretend you're Lorraine.
+
+726
+00:39:55,768 --> 00:39:57,269
+Did she say what it was, this go-go girl?
+
+727
+00:39:57,353 --> 00:39:59,522
+Smell all you want, Alan. Just don't talk.
+
+728
+00:39:59,605 --> 00:40:01,399
+("Let it Snow" playing)
+
+729
+00:40:01,482 --> 00:40:02,900
+♪ Let it snow, let it snow ♪
+
+730
+00:40:02,983 --> 00:40:05,861
+May I say just one thing since this is my gift?
+
+731
+00:40:05,945 --> 00:40:07,238
+What?
+
+732
+00:40:08,489 --> 00:40:09,657
+Merry Christmas, Denny.
+
+733
+00:40:12,201 --> 00:40:15,246
+♪ But if you'll really grab me tight ♪
+
+734
+00:40:15,996 --> 00:40:17,248
+Merry Christmas, my friend.
+
+735
+00:40:19,125 --> 00:40:22,503
+♪ Oh, the fire is slowly dying ♪
+
+736
+00:40:22,586 --> 00:40:26,257
+♪ And my dear, we're still good-bye-ing ♪
+
+737
+00:40:26,340 --> 00:40:29,218
+♪ But as long as you love me so ♪
+
+738
+00:40:29,635 --> 00:40:33,055
+♪ Let it snow, let it snow ♪
+
+739
+00:40:33,347 --> 00:40:36,142
+♪ Let it snow ♪
+
+740
+00:40:39,103 --> 00:40:40,354
+NARRATOR: Next on Boston Legal...
+
+741
+00:40:41,730 --> 00:40:42,565
+Walt!
+
+742
+00:40:42,648 --> 00:40:45,734
+Oh, my God, I killed my husband!
+
+743
+00:40:45,818 --> 00:40:47,903
+-Are the police gonna arrest me? -I'll defend you.
+
+744
+00:40:47,987 --> 00:40:50,197
+Denny Crane representing the defendant.
+
+745
+00:40:50,281 --> 00:40:52,741
+-Let's set a date. -Friday night. I'll bring the condoms.
+
+746
+00:40:52,825 --> 00:40:55,244
+Why the hell didn't I plead this out? Am I insane?
+
+747
+00:40:55,327 --> 00:40:57,913
+Or is Penelope Kimball insane?
+
+748
+00:40:57,997 --> 00:40:59,874
+Which is it? Her or me? Me or her?
+
+749
+00:40:59,957 --> 00:41:02,918
+This is a first-degree murder trial. Are you even remotely prepared?
+
+750
+00:41:03,335 --> 00:41:07,506
+For years, I sat around watching you have your day in court.
+
+751
+00:41:07,590 --> 00:41:09,091
+Well, I want my day!
+
+752
+00:41:10,801 --> 00:41:13,512
+(theme music playing)
+
