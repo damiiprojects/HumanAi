@@ -1,0 +1,2920 @@
+﻿1
+00:00:01,001 --> 00:00:02,711
+NARRATOR: Previously on Boston Legal...
+
+2
+00:00:02,794 --> 00:00:04,587
+-What's going on? -I'm afraid of clowns.
+
+3
+00:00:04,671 --> 00:00:06,047
+-(nose squeaking) -What's going on?
+
+4
+00:00:06,131 --> 00:00:07,757
+-He's afraid of clowns. -I am not.
+
+5
+00:00:07,841 --> 00:00:11,219
+-Shirley's the one for me, Alan. -I don't think it's working out.
+
+6
+00:00:11,302 --> 00:00:13,138
+-What isn't working out? -Us.
+
+7
+00:00:13,221 --> 00:00:15,015
+Whatever you need, Shirley. A shoulder,
+
+8
+00:00:15,098 --> 00:00:17,017
+-a hug, an erection. -(groans)
+
+9
+00:00:17,100 --> 00:00:18,268
+Melvin Palmer. How are you?
+
+10
+00:00:18,351 --> 00:00:20,645
+You're not gonna be cheerful about all this, are you?
+
+11
+00:00:20,729 --> 00:00:22,897
+You know, I have been told to keep my exuberance down
+
+12
+00:00:22,981 --> 00:00:24,649
+until people have had their mornin' coffee.
+
+13
+00:00:24,733 --> 00:00:27,068
+And you, Mr. Shore, you're a hoot, that's what.
+
+14
+00:00:27,152 --> 00:00:28,862
+-You know what you are? -A hoot.
+
+15
+00:00:28,945 --> 00:00:30,905
+With a capital "H." That's what you are.
+
+16
+00:00:53,178 --> 00:00:55,180
+-I say we just leave. -We can't just leave.
+
+17
+00:00:55,263 --> 00:00:57,640
+He's doing this on purpose, not arriving on time. This is--
+
+18
+00:00:57,724 --> 00:00:59,267
+Don't let him get to you.
+
+19
+00:01:06,566 --> 00:01:10,028
+Your Honor, given that the defendant's lawyer has failed to so much as appear,
+
+20
+00:01:10,111 --> 00:01:13,364
+I ask the court to summarily direct a verdict for the plaintiff,
+
+21
+00:01:13,448 --> 00:01:16,076
+and order Worldwide Pictures to pay damages in the amount--
+
+22
+00:01:16,159 --> 00:01:18,078
+Sorry, I'm late, Judge. Big Dig traffic.
+
+23
+00:01:18,161 --> 00:01:20,330
+I need a hovercraft. That's what I need.
+
+24
+00:01:20,413 --> 00:01:22,248
+Hey, Al. How we doin', sunshine?
+
+25
+00:01:22,332 --> 00:01:25,543
+JUDGE FUDD: Mr. Palmer, the court has repeatedly directed you
+
+26
+00:01:25,627 --> 00:01:29,255
+not to refer to the stenographer as "sunshine."
+
+27
+00:01:29,339 --> 00:01:32,801
+Well, maybe she should stop brightening everybody's day with that smile of hers.
+
+28
+00:01:32,884 --> 00:01:33,802
+That's what she should do.
+
+29
+00:01:33,885 --> 00:01:35,804
+JUDGE FUDD: Mr. Palmer, for the last time
+
+30
+00:01:35,887 --> 00:01:39,349
+I will ask you, please stop wasting the court's time.
+
+31
+00:01:39,432 --> 00:01:41,476
+Perhaps you should tell him he's a hoot.
+
+32
+00:01:41,559 --> 00:01:43,520
+No, that's what you are, with a capital "H."
+
+33
+00:01:43,603 --> 00:01:47,941
+Judge, as for your time, it was my hope to settle this little dispute.
+
+34
+00:01:48,024 --> 00:01:49,692
+-But my good friend Al... -I am--
+
+35
+00:01:49,776 --> 00:01:51,903
+...over here refused to even meet with me.
+
+36
+00:01:51,986 --> 00:01:54,864
+-That's what he did. Hence-- -Yes, because I've suffered
+
+37
+00:01:54,948 --> 00:01:57,450
+the stench and revulsion of meeting with you before.
+
+38
+00:01:57,534 --> 00:01:58,576
+And for the record,
+
+39
+00:01:58,660 --> 00:02:01,830
+the idea of your friendship makes me want to throw up.
+
+40
+00:02:01,913 --> 00:02:04,666
+Looks like somebody's got a bug up. Am I right?
+
+41
+00:02:04,749 --> 00:02:06,417
+-Jerry, gimme a pop, my man. -(Jerry popping)
+
+42
+00:02:06,501 --> 00:02:07,418
+Tell you what, Judge.
+
+43
+00:02:07,502 --> 00:02:12,382
+My goal was to give Mr. Beckham here some money, heaps of it, truth be told.
+
+44
+00:02:12,465 --> 00:02:15,885
+But Mr. Bug Up His Snoot refused all offers, and--
+
+45
+00:02:15,969 --> 00:02:17,887
+My client's daughter was murdered
+
+46
+00:02:17,971 --> 00:02:20,932
+as a direct result of your client's conduct.
+
+47
+00:02:21,015 --> 00:02:23,768
+Money is not about to make him whole. Nor will it have any--
+
+48
+00:02:23,852 --> 00:02:26,563
+But money is what lawsuits are about.
+
+49
+00:02:26,646 --> 00:02:29,065
+Al, am I right? Jerry, two pops for a "yes."
+
+50
+00:02:29,149 --> 00:02:30,942
+-(Jerry pops twice) -This case could have settled, Judge,
+
+51
+00:02:31,025 --> 00:02:33,111
+should have settled, would have settled,
+
+52
+00:02:33,194 --> 00:02:37,323
+but Mr. Tongue Flapper here likes to get on his soapbox.
+
+53
+00:02:37,407 --> 00:02:38,324
+That's what he does.
+
+54
+00:02:38,408 --> 00:02:42,996
+Your time is being wasted here, I agree, but not by yours truly.
+
+55
+00:02:43,079 --> 00:02:46,249
+My client has the right to sue the party who wronged him.
+
+56
+00:02:46,332 --> 00:02:48,001
+That's why we're here.
+
+57
+00:02:48,084 --> 00:02:50,920
+And as for what lawsuits are about, Mr. Palmer--
+
+58
+00:02:51,004 --> 00:02:52,547
+Flap, flap, flap.
+
+59
+00:02:52,630 --> 00:02:54,340
+Only man I know who can fire up
+
+60
+00:02:54,424 --> 00:02:57,177
+and shoot a breeze at the same time, you big hoot, you.
+
+61
+00:02:57,260 --> 00:02:59,804
+Put a button on it for me, Jerry. Bring it home.
+
+62
+00:02:59,888 --> 00:03:00,722
+(popping)
+
+63
+00:03:02,223 --> 00:03:06,060
+(theme music playing)
+
+64
+00:03:06,144 --> 00:03:07,770
+♪ Uh-huh ♪
+
+65
+00:03:10,440 --> 00:03:11,566
+♪ All right ♪
+
+66
+00:03:13,067 --> 00:03:14,652
+♪ Come on ♪
+
+67
+00:03:17,447 --> 00:03:19,365
+♪ Come on, all right ♪
+
+68
+00:03:19,449 --> 00:03:21,201
+♪ Well, yeah ♪
+
+69
+00:03:23,369 --> 00:03:24,579
+♪ Well, yeah ♪
+
+70
+00:03:30,335 --> 00:03:31,836
+♪ Outlaw ♪
+
+71
+00:03:32,378 --> 00:03:33,963
+So, are you two getting serious?
+
+72
+00:03:34,047 --> 00:03:35,715
+Not serious-- Look, we just started dating, Shirley.
+
+73
+00:03:35,798 --> 00:03:36,633
+You're having sex?
+
+74
+00:03:36,716 --> 00:03:38,968
+I-I don't think that's really a discussion we need to have. Do you?
+
+75
+00:03:39,052 --> 00:03:41,679
+-Uh, I'll have it. -(Shirley gasps)
+
+76
+00:03:41,763 --> 00:03:43,640
+-Oh, my God! -My God.
+
+77
+00:03:43,723 --> 00:03:47,227
+You look exactly the same. It's so good to see you.
+
+78
+00:03:47,310 --> 00:03:49,729
+-Another old boyfriend? -The oldest.
+
+79
+00:03:49,812 --> 00:03:52,732
+I can't believe it. What has it been? Thirty, 40 years?
+
+80
+00:03:52,815 --> 00:03:54,275
+Oh, I don't know. Something like that.
+
+81
+00:03:54,359 --> 00:03:57,862
+I-I actually came 'cause I could use your help, Shirl.
+
+82
+00:03:59,405 --> 00:04:01,699
+I've gotten myself into a little bit of trouble.
+
+83
+00:04:03,868 --> 00:04:06,371
+-Tell me. -Uh, well--
+
+84
+00:04:06,454 --> 00:04:10,833
+(clears throat) Things haven't been going exactly well for me lately.
+
+85
+00:04:11,251 --> 00:04:14,963
+And by "lately," I should say since the war, the one in Vietnam.
+
+86
+00:04:15,296 --> 00:04:17,090
+I heard you hit a rough patch.
+
+87
+00:04:17,173 --> 00:04:21,594
+Yeah, well, had my good times, bad times like most folks.
+
+88
+00:04:22,011 --> 00:04:25,390
+At least I managed to stay out of jail, by God... (chuckles)
+
+89
+00:04:25,473 --> 00:04:27,976
+...till, uh, maybe now.
+
+90
+00:04:29,102 --> 00:04:30,895
+-What happened? -Well, I--
+
+91
+00:04:30,979 --> 00:04:34,107
+Police arrested me for... (chuckles)
+
+92
+00:04:35,566 --> 00:04:36,859
+Seems I ate a seal.
+
+93
+00:04:39,445 --> 00:04:42,282
+-You-you ate a seal? -Well, I'm a fisherman.
+
+94
+00:04:42,365 --> 00:04:43,825
+You know me. It's in my blood.
+
+95
+00:04:43,908 --> 00:04:46,035
+Problem is, I'm a lousy fisherman.
+
+96
+00:04:46,869 --> 00:04:48,955
+And, well... (clears throat) see, what happens is,
+
+97
+00:04:49,038 --> 00:04:53,459
+I go two, three hours without a nibble, and then I pick up my double-aught,
+
+98
+00:04:53,543 --> 00:04:56,254
+and I just, boom, shoot myself a seal!
+
+99
+00:04:56,337 --> 00:04:59,007
+I mean, they're good eatin'. They-they really are.
+
+100
+00:04:59,340 --> 00:05:00,591
+Plus... (sighs)
+
+101
+00:05:01,342 --> 00:05:03,636
+...cupboard's a little bare, truth be told.
+
+102
+00:05:04,262 --> 00:05:07,974
+You're under the impression they want actual jail time here?
+
+103
+00:05:09,726 --> 00:05:11,853
+Shot more than one. (chuckles)
+
+104
+00:05:14,355 --> 00:05:15,565
+They're very good eating.
+
+105
+00:05:19,819 --> 00:05:23,031
+He served in Vietnam, forgoing college when he got home.
+
+106
+00:05:23,114 --> 00:05:26,326
+I'd heard that he fell on hard times, but I--
+
+107
+00:05:26,576 --> 00:05:27,994
+I hadn't really kept in touch.
+
+108
+00:05:28,619 --> 00:05:30,705
+-How many seals are we talking about? -I don't know.
+
+109
+00:05:30,788 --> 00:05:33,041
+I'm not sure he's altogether sound.
+
+110
+00:05:33,124 --> 00:05:36,878
+He thinks Ashcroft Trojan-horsed the public defender's office.
+
+111
+00:05:36,961 --> 00:05:39,797
+-Denny. -Shirley. Carl.
+
+112
+00:05:40,548 --> 00:05:42,508
+Denny, I'm-I'm feeling a draft.
+
+113
+00:05:42,592 --> 00:05:44,635
+-Do you not feel it? -Let me tell you something.
+
+114
+00:05:44,719 --> 00:05:48,264
+If we had a draft, we'd put a real surge on those terrorists in Baghdad,
+
+115
+00:05:48,348 --> 00:05:50,183
+and we wouldn't have to fight this war with mercenaries.
+
+116
+00:05:50,266 --> 00:05:52,769
+At a fraction of the cost. You can quote me on that.
+
+117
+00:05:54,562 --> 00:05:55,980
+-How's it going? -Hm.
+
+118
+00:05:57,607 --> 00:05:58,608
+What?
+
+119
+00:05:58,691 --> 00:06:00,234
+Ah, I'll bet you think
+
+120
+00:06:00,318 --> 00:06:01,861
+I don't know that I'm walking around in my boxers.
+
+121
+00:06:01,944 --> 00:06:05,114
+For your information, I know full well I'm not wearing pants.
+
+122
+00:06:05,198 --> 00:06:06,616
+Here I was underestimating you.
+
+123
+00:06:06,699 --> 00:06:07,784
+I spilled something on 'em.
+
+124
+00:06:07,867 --> 00:06:11,079
+Choice was to go around looking incontinent or eccentric.
+
+125
+00:06:11,162 --> 00:06:11,996
+Which would you choose?
+
+126
+00:06:12,080 --> 00:06:13,998
+You might choose not to walk around at all.
+
+127
+00:06:14,082 --> 00:06:17,126
+-Just a thought. -Sit on my own in my room?
+
+128
+00:06:17,543 --> 00:06:19,087
+Life's a cabaret, man.
+
+129
+00:06:23,466 --> 00:06:25,802
+He is getting worse, you do realize that.
+
+130
+00:06:27,553 --> 00:06:28,554
+I'll talk to him.
+
+131
+00:06:40,108 --> 00:06:43,861
+And I wanna spend the rest of my life with you, Jody.
+
+132
+00:06:46,030 --> 00:06:46,948
+Will you marry me?
+
+133
+00:06:47,031 --> 00:06:48,199
+AUDIENCE (on TV): Awww!
+
+134
+00:06:50,284 --> 00:06:52,787
+JODY: Steve, I don't know what to say.
+
+135
+00:06:54,247 --> 00:06:55,373
+We broke up.
+
+136
+00:06:55,998 --> 00:06:58,543
+It's the reason why I'm on this program.
+
+137
+00:06:58,626 --> 00:07:00,962
+I-I'm trying to move on with my life.
+
+138
+00:07:01,045 --> 00:07:04,507
+I know, and I want to start over, you and me.
+
+139
+00:07:06,217 --> 00:07:07,635
+I can't marry you, Steve.
+
+140
+00:07:10,096 --> 00:07:13,391
+It's time for me to move on. I-I've told you this. I--
+
+141
+00:07:15,059 --> 00:07:16,853
+It's okay. It's okay.
+
+142
+00:07:18,604 --> 00:07:20,064
+(blowing nose loudly)
+
+143
+00:07:24,444 --> 00:07:26,779
+Mr. Beckham, that was your daughter on the talk show?
+
+144
+00:07:26,863 --> 00:07:30,366
+Yes. She'd been somehow convinced by the show's producers
+
+145
+00:07:30,450 --> 00:07:33,202
+to go on and discuss her relationship problems
+
+146
+00:07:33,911 --> 00:07:36,080
+in front of a national television audience.
+
+147
+00:07:36,164 --> 00:07:38,624
+-And Steve was her boyfriend. -Ex-boyfriend.
+
+148
+00:07:38,708 --> 00:07:40,209
+And, as you can tell,
+
+149
+00:07:40,293 --> 00:07:43,212
+she was totally unprepared for a marriage proposal.
+
+150
+00:07:43,963 --> 00:07:48,217
+And what happened after the taping of this program?
+
+151
+00:07:49,343 --> 00:07:50,928
+After the airing of the program,
+
+152
+00:07:51,512 --> 00:07:55,641
+Steve went to my daughter's apartment, and he murdered her.
+
+153
+00:07:56,934 --> 00:07:58,644
+He stabbed her 16 times.
+
+154
+00:08:00,813 --> 00:08:05,109
+Sir, to your knowledge, did Steve have any history of violence?
+
+155
+00:08:05,193 --> 00:08:08,154
+Yes. He'd been physically abusive to Jody many times.
+
+156
+00:08:08,237 --> 00:08:10,323
+That was the primary cause of their breakup.
+
+157
+00:08:10,948 --> 00:08:12,575
+On two occasions,
+
+158
+00:08:12,658 --> 00:08:16,162
+Jody called the police because he got physical with her,
+
+159
+00:08:16,496 --> 00:08:18,998
+which she told the television producers.
+
+160
+00:08:20,541 --> 00:08:22,919
+First of all, it should be said,
+
+161
+00:08:23,586 --> 00:08:26,714
+my heart goes completely out to you.
+
+162
+00:08:26,797 --> 00:08:29,258
+It also probably should be said there's no mileage on that heart,
+
+163
+00:08:29,342 --> 00:08:31,135
+so, in effect, you'd be getting a new one.
+
+164
+00:08:31,219 --> 00:08:32,428
+Mr. Shore--
+
+165
+00:08:32,512 --> 00:08:34,138
+He's a quipster. That's what he is.
+
+166
+00:08:34,555 --> 00:08:39,227
+Sir, your daughter knew this young man better than Dr. Ray
+
+167
+00:08:39,310 --> 00:08:43,105
+or any of the television producers over at Worldwide Pictures.
+
+168
+00:08:43,189 --> 00:08:45,441
+-Am I right about that? -Probably.
+
+169
+00:08:45,525 --> 00:08:49,570
+And after this television program was taped and aired,
+
+170
+00:08:49,654 --> 00:08:54,116
+did she have reason to believe this young man might endanger her life?
+
+171
+00:08:54,951 --> 00:08:56,661
+Well, I don't know. (exhales)
+
+172
+00:08:56,744 --> 00:08:59,705
+Well, never called the police to say she was in fear.
+
+173
+00:09:00,206 --> 00:09:01,290
+Did she call you?
+
+174
+00:09:01,666 --> 00:09:04,544
+She said that she was worried about how he might react.
+
+175
+00:09:04,627 --> 00:09:06,837
+-She told me that. -Did you do anything?
+
+176
+00:09:10,174 --> 00:09:14,136
+I mean, if a father thought his daughter was in danger,
+
+177
+00:09:14,220 --> 00:09:17,014
+I assume he'd take steps. That's what I assume.
+
+178
+00:09:18,140 --> 00:09:19,016
+What did you do?
+
+179
+00:09:20,810 --> 00:09:24,355
+The fact is, no reasonable person would have seen this comin'.
+
+180
+00:09:25,314 --> 00:09:26,232
+Right, Mr. Beckham?
+
+181
+00:09:27,066 --> 00:09:28,234
+Not your daughter,
+
+182
+00:09:29,026 --> 00:09:32,738
+not you... nobody.
+
+183
+00:09:41,455 --> 00:09:45,001
+So, I spoke to the US Attorney handling the matter--
+
+184
+00:09:45,084 --> 00:09:47,920
+-And? -And you've been arrested nine times.
+
+185
+00:09:48,713 --> 00:09:52,466
+Each time you promise not to do it again, and then, boom, there goes another seal.
+
+186
+00:09:52,883 --> 00:09:53,884
+I'm trying to quit.
+
+187
+00:09:56,053 --> 00:10:01,517
+Ethan, I-I'm going to say this as your lawyer and your friend.
+
+188
+00:10:02,643 --> 00:10:04,979
+I-I don't think you're entirely stable.
+
+189
+00:10:06,606 --> 00:10:07,815
+Is anybody?
+
+190
+00:10:08,774 --> 00:10:12,069
+Have you thought of seeing a doctor to get any help?
+
+191
+00:10:12,153 --> 00:10:13,613
+Oh! I have no insurance.
+
+192
+00:10:13,696 --> 00:10:15,573
+How can that be? You're a veteran.
+
+193
+00:10:15,656 --> 00:10:19,118
+All right, there's over two million of us without insurance, Shirl.
+
+194
+00:10:19,201 --> 00:10:22,079
+I mean, George, our fearless leader, he cut enrollment
+
+195
+00:10:22,163 --> 00:10:26,042
+for, uh, veterans earning more than $28,000, for some families.
+
+196
+00:10:27,752 --> 00:10:30,671
+When was the last time you saw a doctor?
+
+197
+00:10:32,214 --> 00:10:33,049
+Three years ago.
+
+198
+00:10:34,008 --> 00:10:35,551
+I was diagnosed as bipolar,
+
+199
+00:10:36,052 --> 00:10:38,220
+likely suffer from post-traumatic stress.
+
+200
+00:10:38,929 --> 00:10:40,431
+Was put on lithium, which helped,
+
+201
+00:10:40,765 --> 00:10:46,187
+uh, but since my insurance lapsed, I haven't taken anything
+
+202
+00:10:46,270 --> 00:10:47,605
+for, you know, a few years.
+
+203
+00:10:47,688 --> 00:10:50,232
+But I'm still charming.
+
+204
+00:10:52,818 --> 00:10:55,404
+I'd like to go with the diminished capacity defense.
+
+205
+00:10:55,488 --> 00:10:57,615
+No! I'm not crazy.
+
+206
+00:10:57,698 --> 00:11:01,035
+I mean, I have my issues, but I am not insane.
+
+207
+00:11:02,328 --> 00:11:03,162
+I needed to eat.
+
+208
+00:11:04,705 --> 00:11:06,457
+You know what would be crazy? (clears throat)
+
+209
+00:11:06,540 --> 00:11:10,544
+What would be crazy is if I just let myself starve to death.
+
+210
+00:11:15,925 --> 00:11:19,762
+It's not that I can't handle defeat, but if I lose to Melvin Palmer--
+
+211
+00:11:19,845 --> 00:11:22,932
+-Have you ever lost to him? -No.
+
+212
+00:11:23,808 --> 00:11:28,771
+But no matter how hard I smack him down, he just keeps getting back up again.
+
+213
+00:11:28,854 --> 00:11:32,983
+He reminds me of this inflatable Bobo doll I had as a kid.
+
+214
+00:11:33,067 --> 00:11:35,528
+I'd knock it down, and it would come back up smiling.
+
+215
+00:11:35,611 --> 00:11:39,031
+I hated that Bobo doll,
+
+216
+00:11:39,115 --> 00:11:41,742
+the way it just kept popping back up, mocking me.
+
+217
+00:11:41,826 --> 00:11:43,035
+One day I finally...
+
+218
+00:11:44,745 --> 00:11:45,705
+stabbed it.
+
+219
+00:11:46,205 --> 00:11:49,834
+-You stabbed your Bobo doll? -Yeah.
+
+220
+00:11:50,876 --> 00:11:52,545
+I murdered several of my toys.
+
+221
+00:11:54,422 --> 00:11:56,340
+-Is that bad? -Well...
+
+222
+00:11:57,508 --> 00:12:00,302
+I sank some boats in a lake,
+
+223
+00:12:01,137 --> 00:12:02,346
+buried a truck.
+
+224
+00:12:04,265 --> 00:12:06,475
+I abandoned Mr. Machine in a park.
+
+225
+00:12:07,309 --> 00:12:08,894
+Did you have any stuffed animals?
+
+226
+00:12:10,980 --> 00:12:14,024
+I only had one, a teddy bear, when I was very young.
+
+227
+00:12:14,525 --> 00:12:17,403
+-Did you kill him? -(laughing) No, of course not.
+
+228
+00:12:23,826 --> 00:12:25,578
+We did part on bad terms.
+
+229
+00:12:26,245 --> 00:12:28,372
+He would always judge me in such a...
+
+230
+00:12:29,832 --> 00:12:33,919
+I donated him to one of those used toy banks.
+
+231
+00:12:39,216 --> 00:12:41,719
+-What? -(mouths)
+
+232
+00:12:43,053 --> 00:12:44,096
+(Denny grunting)
+
+233
+00:12:49,643 --> 00:12:51,645
+-What are you doing? -Boxing.
+
+234
+00:12:52,354 --> 00:12:56,108
+Interactive video. (grunting)
+
+235
+00:12:56,192 --> 00:12:58,152
+Um, Denny, the-the game's not on.
+
+236
+00:12:58,235 --> 00:12:59,236
+I'm in training.
+
+237
+00:12:59,320 --> 00:13:02,323
+I can never beat the black guy. I gotta be ready.
+
+238
+00:13:02,406 --> 00:13:04,033
+-Oy. -What?
+
+239
+00:13:04,992 --> 00:13:07,036
+Oh, it just sounded a little racist, that's all.
+
+240
+00:13:07,119 --> 00:13:08,954
+Oh, please, I'm not racist. It's the game.
+
+241
+00:13:09,038 --> 00:13:11,040
+At the easy levels, they give you a scrawny white guy.
+
+242
+00:13:11,123 --> 00:13:14,126
+At the more difficult levels, big, black killer thug
+
+243
+00:13:14,210 --> 00:13:15,961
+or a Muslim terrorist.
+
+244
+00:13:17,004 --> 00:13:18,881
+Denny, do you wanna grab dinner sometime?
+
+245
+00:13:19,715 --> 00:13:21,467
+-Why? -Well, nothing.
+
+246
+00:13:21,550 --> 00:13:22,843
+I just thought we'd catch up a little.
+
+247
+00:13:22,927 --> 00:13:25,846
+-What's the catch? -There's no catch. It's--
+
+248
+00:13:25,930 --> 00:13:27,765
+Well, actually, it's my New Year's resolution,
+
+249
+00:13:27,848 --> 00:13:30,059
+try to reconnect with people I care about.
+
+250
+00:13:30,142 --> 00:13:32,561
+And since I care about you-- Just yea or nay.
+
+251
+00:13:32,645 --> 00:13:34,313
+-Yea. -Great.
+
+252
+00:13:34,396 --> 00:13:36,524
+And, um, if you think of it, wear pants.
+
+253
+00:13:38,818 --> 00:13:41,111
+She loves me. I knew it.
+
+254
+00:13:54,834 --> 00:13:58,295
+There was no indication anywhere that this young man could be homicidal.
+
+255
+00:13:58,379 --> 00:14:01,006
+Well, let's be fair now. He had been violent.
+
+256
+00:14:01,090 --> 00:14:03,133
+But he never endangered anybody's life.
+
+257
+00:14:03,217 --> 00:14:07,179
+Plus, Miss Beckham had been warned that these tapings were often volatile,
+
+258
+00:14:07,263 --> 00:14:11,058
+that they evoked strong emotional responses from guests.
+
+259
+00:14:11,308 --> 00:14:12,351
+She signed a waiver.
+
+260
+00:14:12,434 --> 00:14:15,646
+MELVIN: Did she know that you planned to bring her ex-boyfriend on?
+
+261
+00:14:15,729 --> 00:14:18,399
+-She was told that we may. -Huh.
+
+262
+00:14:18,482 --> 00:14:20,192
+But this was a staple of our program.
+
+263
+00:14:20,276 --> 00:14:23,821
+We were always bringing the exes on, the abusive fathers.
+
+264
+00:14:23,904 --> 00:14:28,075
+This is what Dr. Ray is all about, cathartic confrontation.
+
+265
+00:14:28,158 --> 00:14:29,910
+Now, when you told her
+
+266
+00:14:29,994 --> 00:14:34,123
+that you were gonna bring on her ex-boyfriend, did-did she object?
+
+267
+00:14:34,206 --> 00:14:36,876
+No. Absolutely not.
+
+268
+00:14:37,376 --> 00:14:40,087
+So she assumed the risk of being murdered.
+
+269
+00:14:40,462 --> 00:14:42,047
+-That's a cheap shot. -Oh, come on.
+
+270
+00:14:42,131 --> 00:14:45,759
+Mr. Hamilton, the staple of your program, as you readily admit,
+
+271
+00:14:45,843 --> 00:14:49,638
+is to inflame, to stir up cathartic confrontation.
+
+272
+00:14:49,722 --> 00:14:51,849
+Here you had a volatile ex-boyfriend
+
+273
+00:14:51,932 --> 00:14:55,603
+who had a history of abuse and physical violence--
+
+274
+00:14:55,686 --> 00:14:57,771
+She's the person that knew him best, and never once--
+
+275
+00:14:57,855 --> 00:15:01,483
+And you were more than tickled to exploit her bad judgment.
+
+276
+00:15:01,567 --> 00:15:04,069
+By the way, how many times have you rerun
+
+277
+00:15:04,153 --> 00:15:06,280
+that particular episode where he proposed marriage?
+
+278
+00:15:06,363 --> 00:15:07,823
+The one that led to her murder?
+
+279
+00:15:09,742 --> 00:15:11,535
+-I don't know. -My count is three,
+
+280
+00:15:11,619 --> 00:15:13,579
+including once after he killed her.
+
+281
+00:15:13,662 --> 00:15:17,791
+Whenever something bad happens, we all feel a need to blame somebody.
+
+282
+00:15:17,875 --> 00:15:19,627
+Hell, I do it. You do it.
+
+283
+00:15:19,710 --> 00:15:21,921
+-We all do-- -I move that this man be sanctioned
+
+284
+00:15:22,004 --> 00:15:22,922
+-for continuing-- -Sanctioned?
+
+285
+00:15:23,005 --> 00:15:25,257
+-Hoo-wee, that bug's gone deeper up. -(popping)
+
+286
+00:15:25,341 --> 00:15:27,509
+A deliberate attempt to blunt questions, distract the jury.
+
+287
+00:15:27,593 --> 00:15:29,386
+MELVIN: We need an exterminator before it gets to his brain.
+
+288
+00:15:29,470 --> 00:15:31,680
+Willful, illegal-- Shut up, you Bobo-head!
+
+289
+00:15:31,764 --> 00:15:32,598
+(pops)
+
+290
+00:15:37,019 --> 00:15:39,063
+-You called him that in open court? -It's like he--
+
+291
+00:15:39,146 --> 00:15:41,649
+I seem to regress to a child when...
+
+292
+00:15:42,942 --> 00:15:46,278
+Denny, did you ever murder any of your toys as a child?
+
+293
+00:15:46,362 --> 00:15:49,698
+I shot my flat-screen Super Sunday.
+
+294
+00:15:50,324 --> 00:15:55,120
+No, but growing up, did you ever visit your toys with violence?
+
+295
+00:15:55,204 --> 00:15:57,748
+Well, my war toys, I'd blow them up.
+
+296
+00:15:57,831 --> 00:15:59,792
+And some of my sister's dolls,
+
+297
+00:15:59,875 --> 00:16:02,252
+I'd twist their heads off after I finished, um...
+
+298
+00:16:03,462 --> 00:16:05,297
+you know, touching them, and...
+
+299
+00:16:06,465 --> 00:16:07,591
+Why are you looking at me like that?
+
+300
+00:16:08,634 --> 00:16:10,636
+Why is everybody looking at me funny these days?
+
+301
+00:16:10,719 --> 00:16:13,681
+-What are you doing with the onion? -Oh.
+
+302
+00:16:14,264 --> 00:16:16,350
+Well, I'm having dinner with Shirley.
+
+303
+00:16:16,684 --> 00:16:19,478
+-I plan to cry. -Sorry?
+
+304
+00:16:19,561 --> 00:16:21,438
+Well, I remember when she first fell in love with me.
+
+305
+00:16:21,522 --> 00:16:22,564
+She thought I was vulnerable.
+
+306
+00:16:22,648 --> 00:16:24,984
+So tonight, I plan to cry.
+
+307
+00:16:25,067 --> 00:16:29,196
+Like, uh, Robert Frost said, "No tears for the writer, no sex."
+
+308
+00:16:29,279 --> 00:16:32,783
+He said, "No tears for the writer, no tears for the reader."
+
+309
+00:16:32,866 --> 00:16:34,535
+Whatever. I'll pull a Muskie.
+
+310
+00:16:34,618 --> 00:16:36,620
+It worked for Hillary for about a week.
+
+311
+00:16:37,079 --> 00:16:40,958
+Only problem is, I can't cry without an onion.
+
+312
+00:16:42,710 --> 00:16:44,169
+Tear ducts are all shot.
+
+313
+00:16:46,296 --> 00:16:48,590
+We'd gotten reports some old guy was shootin' seals.
+
+314
+00:16:48,674 --> 00:16:50,342
+We went down to the pier, and we saw him.
+
+315
+00:16:50,426 --> 00:16:52,094
+-In the Boston Harbor? -Yeah,
+
+316
+00:16:52,177 --> 00:16:56,640
+in this five-foot, rickety old skiff, with a fishing rod and a shotgun.
+
+317
+00:16:56,724 --> 00:16:58,350
+Did you ever actually see him shoot a seal?
+
+318
+00:16:59,268 --> 00:17:00,519
+On more than one occasion.
+
+319
+00:17:00,894 --> 00:17:02,980
+He told you he was fishing in order to eat?
+
+320
+00:17:03,647 --> 00:17:05,774
+Yes, but the Marine Mammal Protection Act
+
+321
+00:17:05,858 --> 00:17:11,530
+expressly makes seals a protected species, which we informed him of many, many times.
+
+322
+00:17:11,613 --> 00:17:13,490
+I saw in your police report,
+
+323
+00:17:13,574 --> 00:17:15,743
+you made mention of my client's mental status.
+
+324
+00:17:16,452 --> 00:17:18,662
+-OFFICER: Yes. -Do you remember what you said?
+
+325
+00:17:19,997 --> 00:17:22,041
+I said, he appeared mentally unbalanced.
+
+326
+00:17:24,126 --> 00:17:25,669
+-You deliberately defied me. -No, I did not.
+
+327
+00:17:25,753 --> 00:17:27,629
+I asked you not to make it about that,
+
+328
+00:17:27,713 --> 00:17:28,922
+-and you did. -No.
+
+329
+00:17:29,006 --> 00:17:32,217
+I was just laying the groundwork to negate mental intent,
+
+330
+00:17:32,301 --> 00:17:33,969
+which is one element of this crime.
+
+331
+00:17:34,053 --> 00:17:37,139
+-I don't want to be called crazy. -I'm not doing that.
+
+332
+00:17:37,222 --> 00:17:40,225
+Yes, you are! I am a war hero.
+
+333
+00:17:40,309 --> 00:17:44,772
+I earned the right to be proud. I am not a victim! I am not a victim.
+
+334
+00:17:46,940 --> 00:17:49,359
+I don't need anybody feeling sorry for me.
+
+335
+00:17:52,321 --> 00:17:55,157
+-Okay. I hear you. -All right.
+
+336
+00:17:55,240 --> 00:17:57,826
+Now, you need to hear me.
+
+337
+00:17:57,910 --> 00:18:01,121
+You must let me fight this case on the elements,
+
+338
+00:18:01,205 --> 00:18:03,749
+one element being mental intent.
+
+339
+00:18:03,832 --> 00:18:06,418
+Otherwise, you're looking at prison.
+
+340
+00:18:30,234 --> 00:18:32,069
+Denny, do you know what...
+
+341
+00:18:35,823 --> 00:18:37,658
+-I'm afraid to even ask. -Keep a secret?
+
+342
+00:18:39,451 --> 00:18:41,829
+This water pack goes in my pocket. I hit this remote,
+
+343
+00:18:41,912 --> 00:18:44,540
+the water goes through the tubes, into the wires...
+
+344
+00:18:46,250 --> 00:18:47,251
+tears.
+
+345
+00:18:49,002 --> 00:18:50,712
+-And the point is? -To show I'm vulnerable.
+
+346
+00:18:50,796 --> 00:18:53,757
+I need to impress Shirley with my sensitivity.
+
+347
+00:18:53,841 --> 00:18:55,092
+Tip her off, and you're fired.
+
+348
+00:18:55,175 --> 00:18:57,302
+Well, might the desired effect
+
+349
+00:18:57,386 --> 00:19:00,639
+be blunted by the sight of all that technology on your cheeks?
+
+350
+00:19:00,722 --> 00:19:04,143
+Ah, we'll cover it with makeup. And if my face is swollen,
+
+351
+00:19:04,226 --> 00:19:05,477
+I'll tell her I've been drinking.
+
+352
+00:19:06,019 --> 00:19:07,729
+Denny, this is preposterous even for you.
+
+353
+00:19:08,522 --> 00:19:10,357
+This is grounds for the rubber room even.
+
+354
+00:19:10,816 --> 00:19:11,733
+Gosh, Carl.
+
+355
+00:19:12,526 --> 00:19:15,863
+-That hurts my feelings. -(device beeps)
+
+356
+00:19:34,298 --> 00:19:36,049
+MELVIN: Know what I love about the human spirit?
+
+357
+00:19:37,009 --> 00:19:38,177
+Our compassion.
+
+358
+00:19:39,011 --> 00:19:42,848
+Our capacity to feel sorry for those in pain.
+
+359
+00:19:43,640 --> 00:19:45,517
+Hell, we had a case last year.
+
+360
+00:19:45,851 --> 00:19:49,354
+A woman sued a department store because she tripped over a toddler.
+
+361
+00:19:49,730 --> 00:19:51,398
+Jury handed her a six-figure verdict.
+
+362
+00:19:51,481 --> 00:19:53,150
+Never mind the fact
+
+363
+00:19:53,233 --> 00:19:56,486
+that the toddler she tripped over was her own child.
+
+364
+00:19:56,570 --> 00:20:02,659
+I kid you not. Juries can get nutty with compassion sometimes.
+
+365
+00:20:03,577 --> 00:20:05,537
+That man lost his daughter.
+
+366
+00:20:05,871 --> 00:20:07,497
+Now you wouldn't be human
+
+367
+00:20:07,581 --> 00:20:11,126
+if you didn't wanna lessen his pain any way you could.
+
+368
+00:20:11,210 --> 00:20:12,878
+But let's be fair.
+
+369
+00:20:13,295 --> 00:20:15,380
+No one could have predicted this,
+
+370
+00:20:15,714 --> 00:20:18,258
+not even the victim, the one who knew him best.
+
+371
+00:20:18,342 --> 00:20:20,135
+And by the way, she was the one
+
+372
+00:20:20,219 --> 00:20:23,847
+who rejected his proposal on national television.
+
+373
+00:20:23,931 --> 00:20:26,683
+She could have said, "Let's talk about this later,"
+
+374
+00:20:26,767 --> 00:20:30,103
+but she chose to turn him down with cameras rolling.
+
+375
+00:20:30,604 --> 00:20:32,147
+And even after it all went wrong,
+
+376
+00:20:32,231 --> 00:20:35,108
+she never said to the police or-or even to her own father,
+
+377
+00:20:35,192 --> 00:20:38,487
+"Hey, I think he's a risk to my safety."
+
+378
+00:20:38,570 --> 00:20:41,865
+Why? She couldn't predict that.
+
+379
+00:20:43,784 --> 00:20:45,160
+Neither could my client.
+
+380
+00:20:46,245 --> 00:20:51,667
+As much as you feel for this man,
+
+381
+00:20:52,292 --> 00:20:53,585
+and you all should.
+
+382
+00:20:54,211 --> 00:20:56,672
+He lost his little girl.
+
+383
+00:20:57,756 --> 00:21:00,968
+Cry for him, pray for him,
+
+384
+00:21:02,261 --> 00:21:05,347
+but don't get nutty.
+
+385
+00:21:21,238 --> 00:21:26,034
+I remember the movie Network, by Paddy Chayefsky.
+
+386
+00:21:26,118 --> 00:21:30,247
+It depicted the extremes and perversities
+
+387
+00:21:30,330 --> 00:21:33,875
+that television would resort to for the sake of ratings.
+
+388
+00:21:33,959 --> 00:21:36,712
+It was a film way ahead of its time,
+
+389
+00:21:36,795 --> 00:21:38,672
+and yet now it seems dated,
+
+390
+00:21:38,755 --> 00:21:41,425
+given the depths to which television has sunk.
+
+391
+00:21:42,092 --> 00:21:44,303
+I doubt even Chayefsky could ever have imagined
+
+392
+00:21:44,386 --> 00:21:48,390
+putting contestants on a program to eat worms or raw animal parts,
+
+393
+00:21:48,473 --> 00:21:52,686
+or women humiliating themselves, uh, to marry fake millionaires.
+
+394
+00:21:52,769 --> 00:21:56,231
+One network made a deal for OJ Simpson
+
+395
+00:21:56,315 --> 00:22:00,444
+to do a prime-time special on how he might have killed his ex-wife.
+
+396
+00:22:01,320 --> 00:22:03,697
+Television is a noble beast, isn't it?
+
+397
+00:22:04,156 --> 00:22:06,158
+Well, the shame is, it once was.
+
+398
+00:22:06,450 --> 00:22:10,537
+And to many, it still should be. Television took us to the moon.
+
+399
+00:22:10,620 --> 00:22:16,084
+It let us cry together as a nation when a beloved president was assassinated.
+
+400
+00:22:16,168 --> 00:22:20,172
+Its unflinching and comprehensive coverage in Vietnam
+
+401
+00:22:20,255 --> 00:22:22,090
+served to end that war.
+
+402
+00:22:22,174 --> 00:22:24,259
+Television gave us Edward R. Murrow,
+
+403
+00:22:24,343 --> 00:22:27,137
+Walter Cronkite, Rod Serling, Ernie Kovacs.
+
+404
+00:22:27,220 --> 00:22:30,140
+We had shows like The Defenders, All in the Family--
+
+405
+00:22:30,223 --> 00:22:31,683
+I'm a nostalgia buff myself,
+
+406
+00:22:31,767 --> 00:22:33,810
+but maybe we could stick to current events here.
+
+407
+00:22:33,894 --> 00:22:36,688
+-How about it, Al? -(laughs) Current events. How fitting.
+
+408
+00:22:37,272 --> 00:22:39,983
+One could argue that the steep decline of TV
+
+409
+00:22:40,067 --> 00:22:42,235
+began with a show called A Current Affair,
+
+410
+00:22:42,319 --> 00:22:44,571
+which introduced tabloid journalism--
+
+411
+00:22:44,654 --> 00:22:46,615
+-Headed down memory lane again. -Will you shut up!
+
+412
+00:22:52,454 --> 00:22:56,375
+There used to be standards of excellence in television.
+
+413
+00:22:56,541 --> 00:22:59,336
+I'm not talking only about Emmys and Peabodys.
+
+414
+00:22:59,419 --> 00:23:03,465
+But not so long ago, broadcasters had a real sense of responsibility.
+
+415
+00:23:03,548 --> 00:23:06,009
+They took their statutory obligation to operate
+
+416
+00:23:06,093 --> 00:23:08,678
+in the public interest very seriously.
+
+417
+00:23:09,221 --> 00:23:10,597
+Now the networks
+
+418
+00:23:10,680 --> 00:23:13,767
+look for our guilty pleasures and morbid curiosities,
+
+419
+00:23:13,850 --> 00:23:16,937
+and pander to those with the hope that they'll get us addicted.
+
+420
+00:23:17,020 --> 00:23:19,398
+Once you get people hooked, you've got 'em.
+
+421
+00:23:19,481 --> 00:23:21,191
+And you have to get people hooked,
+
+422
+00:23:21,274 --> 00:23:26,905
+because everything today is ratings, demographics, market share, money.
+
+423
+00:23:26,988 --> 00:23:29,908
+Even the news divisions are now profit centers.
+
+424
+00:23:29,991 --> 00:23:32,619
+Which means that if good-looking, white-toothed anchors
+
+425
+00:23:32,702 --> 00:23:35,288
+have better TVQ's than credentialed journalists, you get the eye candy.
+
+426
+00:23:35,372 --> 00:23:38,250
+And if positive coverage of the war in Iraq
+
+427
+00:23:38,333 --> 00:23:40,794
+reaches more households, you get Fox News.
+
+428
+00:23:40,877 --> 00:23:42,504
+In fact, today you can switch back and forth
+
+429
+00:23:42,587 --> 00:23:44,881
+between the right-wing news and the left-wing news.
+
+430
+00:23:44,965 --> 00:23:48,135
+Whatever happened to Huntley and Brinkley, John Chancellor?
+
+431
+00:23:48,218 --> 00:23:50,178
+To news? It was just "the news."
+
+432
+00:23:50,470 --> 00:23:54,891
+Now we have partisan junk appealing to the lowest common denominator--
+
+433
+00:23:54,975 --> 00:23:55,809
+MELVIN: Your Honor?
+
+434
+00:23:55,892 --> 00:23:58,520
+Which brings us currently to the program at issue, Dr. Ray.
+
+435
+00:23:58,812 --> 00:24:03,191
+Mr. Palmer said his client couldn't possibly have seen this coming.
+
+436
+00:24:03,275 --> 00:24:04,568
+Well, that simply isn't true.
+
+437
+00:24:05,485 --> 00:24:08,071
+This tragedy was inevitable.
+
+438
+00:24:08,155 --> 00:24:10,240
+It's practically scripted.
+
+439
+00:24:10,323 --> 00:24:11,741
+It's happened before.
+
+440
+00:24:12,409 --> 00:24:16,913
+Talk show ambushes have gone awry leading to murder or suicide.
+
+441
+00:24:16,997 --> 00:24:20,959
+This isn't a first. But here's what's truly horrifying.
+
+442
+00:24:21,042 --> 00:24:24,421
+A tragedy occurred here. A woman was killed.
+
+443
+00:24:24,504 --> 00:24:28,592
+But for the show-- For the show, the real tragedy was
+
+444
+00:24:28,675 --> 00:24:30,302
+that the killing didn't happen on the show.
+
+445
+00:24:30,385 --> 00:24:31,386
+Oh, Your Honor, I object.
+
+446
+00:24:31,470 --> 00:24:32,512
+ALAN: That would've been the ratings blockbuster.
+
+447
+00:24:32,596 --> 00:24:35,599
+That would've been the big score everybody was hoping for.
+
+448
+00:24:35,682 --> 00:24:37,809
+But they had to settle for the next best thing,
+
+449
+00:24:37,893 --> 00:24:39,769
+which was that the murder became news.
+
+450
+00:24:39,853 --> 00:24:43,023
+The nightly news was perfectly happy to do the job for them.
+
+451
+00:24:43,106 --> 00:24:45,734
+They gave Dr. Ray all the promotion it could possibly want,
+
+452
+00:24:45,817 --> 00:24:49,154
+airing sensational clips and graphics from the show
+
+453
+00:24:49,237 --> 00:24:50,614
+again and again and again.
+
+454
+00:24:50,697 --> 00:24:53,742
+And you see how it all works so beautifully together.
+
+455
+00:24:53,825 --> 00:24:54,826
+The girl is killed.
+
+456
+00:24:54,910 --> 00:24:57,454
+The show benefits, the news benefits, and we eat it up.
+
+457
+00:25:00,290 --> 00:25:05,253
+Psychologically damaged people are paraded onstage
+
+458
+00:25:05,337 --> 00:25:08,965
+to be exploited, ridiculed, taunted.
+
+459
+00:25:10,050 --> 00:25:11,718
+Of course this is what we get.
+
+460
+00:25:12,052 --> 00:25:15,055
+And we stand to get a lot more of it, because it sells,
+
+461
+00:25:15,138 --> 00:25:17,933
+and it costs almost nothing to produce. And what's not to love?
+
+462
+00:25:18,767 --> 00:25:22,437
+Here we had an emotionally unstable ex-boyfriend with a history of violence
+
+463
+00:25:22,521 --> 00:25:24,105
+armed with a marriage proposal
+
+464
+00:25:24,189 --> 00:25:26,525
+certain to be rejected in front of the world.
+
+465
+00:25:26,608 --> 00:25:29,027
+And the fact that an innocent young woman ended up butchered
+
+466
+00:25:29,110 --> 00:25:32,364
+was good business for all. Just business.
+
+467
+00:25:34,366 --> 00:25:35,492
+Well, so is a lawsuit.
+
+468
+00:25:38,995 --> 00:25:42,249
+The most memorable part of the movie Network
+
+469
+00:25:42,332 --> 00:25:45,126
+was when Howard Beale started shouting on national television,
+
+470
+00:25:45,210 --> 00:25:47,837
+"I'm mad as hell, and I'm not gonna take it anymore,"
+
+471
+00:25:47,921 --> 00:25:49,923
+and the country joined in with him.
+
+472
+00:25:50,674 --> 00:25:52,342
+You need to join in now.
+
+473
+00:25:52,425 --> 00:25:55,929
+You need to go back to that room and say you're not gonna sit quietly
+
+474
+00:25:56,012 --> 00:25:58,598
+and let these networks assault decency for profit.
+
+475
+00:25:58,682 --> 00:26:02,185
+You're not going to stand for the exploitation of the disenfranchised.
+
+476
+00:26:02,269 --> 00:26:04,354
+You're sick of the networks debasing a medium
+
+477
+00:26:04,437 --> 00:26:05,564
+they're supposed to be guardians of.
+
+478
+00:26:05,647 --> 00:26:11,486
+Don't take it anymore. Please. Please, get mad as hell
+
+479
+00:26:12,404 --> 00:26:13,572
+and don't take it...
+
+480
+00:26:15,448 --> 00:26:16,366
+anymore.
+
+481
+00:26:40,557 --> 00:26:42,434
+-Did you go to college, sir? -No.
+
+482
+00:26:42,726 --> 00:26:43,935
+I was drafted right out of high school.
+
+483
+00:26:44,019 --> 00:26:46,896
+When I got back from my tour of duty...
+
+484
+00:26:48,815 --> 00:26:50,817
+You were diagnosed as bipolar,
+
+485
+00:26:50,900 --> 00:26:53,278
+suffering from post-traumatic stress disorder.
+
+486
+00:26:53,987 --> 00:26:55,363
+You were prescribed lithium.
+
+487
+00:27:00,035 --> 00:27:01,161
+I'm not crazy.
+
+488
+00:27:03,163 --> 00:27:05,749
+Ethan, let's-- Let's talk about the seals.
+
+489
+00:27:05,832 --> 00:27:07,250
+ETHAN: Mainly I tried to fish.
+
+490
+00:27:07,500 --> 00:27:09,461
+I was starving. I harvested some seals.
+
+491
+00:27:09,544 --> 00:27:11,004
+Did you ever apply for welfare?
+
+492
+00:27:11,087 --> 00:27:12,464
+I don't believe in handouts.
+
+493
+00:27:13,214 --> 00:27:16,009
+If a man can provide for himself, he should, and I could,
+
+494
+00:27:16,635 --> 00:27:18,803
+only the federal government wouldn't let me.
+
+495
+00:27:19,971 --> 00:27:23,850
+I-I don't know what to argue, really. He's a serial seal-killer.
+
+496
+00:27:23,933 --> 00:27:25,810
+He won't let you argue insanity?
+
+497
+00:27:25,894 --> 00:27:28,605
+Well, I couldn't even if he would. We-we didn't plead it.
+
+498
+00:27:29,272 --> 00:27:31,983
+All I can say, really, is he lacked the capacity
+
+499
+00:27:32,067 --> 00:27:34,361
+to form the necessary intent to commit the crime.
+
+500
+00:27:36,112 --> 00:27:39,032
+-I'm sure you'll be fine. -Can you imagine?
+
+501
+00:27:39,115 --> 00:27:43,787
+He's out in the harbor in a five-foot skiff trying to fish.
+
+502
+00:27:43,870 --> 00:27:46,247
+-A 60-year-old man. -I know, it's awful.
+
+503
+00:27:47,999 --> 00:27:49,793
+-(device beeps) -I feel so badly for him.
+
+504
+00:27:52,837 --> 00:27:53,838
+And a war veteran.
+
+505
+00:27:56,383 --> 00:27:57,258
+Denny, are you okay?
+
+506
+00:27:57,342 --> 00:28:00,470
+Well, it's just the thought of a man starving.
+
+507
+00:28:00,679 --> 00:28:02,889
+-(water splattering) -(Denny sighs)
+
+508
+00:28:03,515 --> 00:28:05,183
+-What the-- -A fisherman to boot.
+
+509
+00:28:05,266 --> 00:28:07,060
+I hate it when people starve.
+
+510
+00:28:07,477 --> 00:28:09,270
+All those little babies in Africa.
+
+511
+00:28:10,063 --> 00:28:11,606
+-Is everything all right? -No!
+
+512
+00:28:11,690 --> 00:28:13,983
+World hunger? Darfur? AIDS?
+
+513
+00:28:14,442 --> 00:28:17,821
+Oh, it's sad. So sad.
+
+514
+00:28:18,405 --> 00:28:22,575
+Oh! God-- For God's sake, what have you done?
+
+515
+00:28:22,659 --> 00:28:25,870
+-Nothing. I just listened to you-- -Stop it.
+
+516
+00:28:25,954 --> 00:28:30,417
+-I found my own voice. -(device whines, stops)
+
+517
+00:28:31,042 --> 00:28:32,168
+(exhales)
+
+518
+00:28:33,878 --> 00:28:37,090
+Why do you have little hoses attached to your face? The truth.
+
+519
+00:28:37,173 --> 00:28:39,384
+Well, it's just that I-I didn't--
+
+520
+00:28:39,467 --> 00:28:41,386
+-The truth, Denny, or I'm leaving. -No, no. Don't.
+
+521
+00:28:45,432 --> 00:28:46,266
+It's just...
+
+522
+00:28:47,308 --> 00:28:48,893
+I wanted to make you love me again.
+
+523
+00:28:50,437 --> 00:28:51,271
+Excuse me?
+
+524
+00:28:51,896 --> 00:28:55,692
+I-I wanted you to be reminded of the soft, sensitive me.
+
+525
+00:28:55,775 --> 00:28:58,027
+You said you wanted to rekindle the old--
+
+526
+00:28:58,111 --> 00:29:02,282
+So I thought I'd cinch the deal with a-a few tears.
+
+527
+00:29:03,533 --> 00:29:07,162
+Denny, I-I'm not looking to rekindle that.
+
+528
+00:29:08,121 --> 00:29:09,664
+-You weren't? -No.
+
+529
+00:29:10,248 --> 00:29:12,834
+Is that what you thought this dinner was about?
+
+530
+00:29:14,586 --> 00:29:16,463
+No. (chuckles)
+
+531
+00:29:17,464 --> 00:29:20,383
+I was just kidding around. Don't be silly.
+
+532
+00:29:20,467 --> 00:29:23,344
+-Denny, you're-you're a dear friend, but-- -I gotta go.
+
+533
+00:29:30,810 --> 00:29:32,562
+-What were you thinking? -I don't know.
+
+534
+00:29:32,645 --> 00:29:35,482
+-You wired your face for tears! -Oh, lay off, will you?
+
+535
+00:29:35,565 --> 00:29:37,025
+Hindsight is always easy.
+
+536
+00:29:43,239 --> 00:29:46,785
+I thought maybe you were experiencing issues of guilt over the murder,
+
+537
+00:29:46,868 --> 00:29:49,662
+and, well, you could maybe start over.
+
+538
+00:29:50,246 --> 00:29:52,791
+-You think you're funny. -It's the clown issue too, isn't it?
+
+539
+00:29:52,874 --> 00:29:55,251
+No, no. No, it's simply a mocking issue. Look at the way--
+
+540
+00:29:55,335 --> 00:29:57,170
+(toy clown laughing)
+
+541
+00:29:57,253 --> 00:29:59,714
+Take it away, would you, please? Take it away!
+
+542
+00:30:00,423 --> 00:30:02,217
+I think you two will eventually work this out.
+
+543
+00:30:02,967 --> 00:30:05,345
+-As you say, it's all harmless pretending. -(scoffs)
+
+544
+00:30:07,222 --> 00:30:08,139
+Uh...
+
+545
+00:30:22,904 --> 00:30:24,989
+-(yells) -What are you doing?
+
+546
+00:30:25,073 --> 00:30:27,951
+You see? No matter-- You can't-- It--
+
+547
+00:30:28,034 --> 00:30:30,829
+It always comes up smiling, taunting me! It won't stay down!
+
+548
+00:30:31,579 --> 00:30:33,039
+-(gunshot) -Oh, gee-- Denny!
+
+549
+00:30:33,122 --> 00:30:35,500
+-Well, that's what you wanted, isn't it? -You carry a gun on you?
+
+550
+00:30:35,583 --> 00:30:36,793
+So what? I know exact--
+
+551
+00:30:36,876 --> 00:30:39,337
+-(woman gasps) -Judas Priest.
+
+552
+00:30:39,712 --> 00:30:42,215
+(air hissing)
+
+553
+00:30:44,551 --> 00:30:45,760
+(grunts)
+
+554
+00:30:49,389 --> 00:30:51,516
+LAWYER: It's not like we're out to get Mr. Melman.
+
+555
+00:30:51,933 --> 00:30:54,936
+But he willfully, repeatedly, overtly broke a federal law,
+
+556
+00:30:55,019 --> 00:30:57,021
+in a dangerous manner, I might add.
+
+557
+00:30:57,313 --> 00:30:59,858
+How many times are we gonna let it go before we finally say, "Enough."
+
+558
+00:30:59,941 --> 00:31:02,527
+We're gonna prosecute and put you in prison?"
+
+559
+00:31:11,870 --> 00:31:15,331
+When I drive to work, I periodically come to street corners
+
+560
+00:31:15,415 --> 00:31:20,837
+where homeless Vietnam vets or Gulf War vets beg for food money.
+
+561
+00:31:21,379 --> 00:31:24,340
+I try not to look. It makes me uncomfortable.
+
+562
+00:31:24,757 --> 00:31:29,137
+Just easier to look the other way, and boy, have we as a nation done that.
+
+563
+00:31:31,806 --> 00:31:35,226
+Thousands and thousands of Vietnam vets have been lost
+
+564
+00:31:35,310 --> 00:31:38,187
+to poverty, drugs or suicide in this country,
+
+565
+00:31:38,271 --> 00:31:41,024
+and our statistics on the military in Iraq are even worse.
+
+566
+00:31:41,482 --> 00:31:44,986
+With repeated tours of duty, soldiers are 50 percent more likely
+
+567
+00:31:45,069 --> 00:31:49,574
+to suffer serious mental illnesses including post-traumatic stress disorder.
+
+568
+00:31:50,533 --> 00:31:55,038
+We've all heard about the 4,000 kids we've lost in battle in Iraq.
+
+569
+00:31:55,121 --> 00:32:00,543
+But here at home, in the year 2005 alone,
+
+570
+00:32:01,044 --> 00:32:06,049
+we had 6,200 suicides among those who serve in our armed services.
+
+571
+00:32:06,132 --> 00:32:07,675
+It is an epidemic.
+
+572
+00:32:07,759 --> 00:32:11,429
+Excuse me, but this case is not about the plight of soldiers that fight in Iraq.
+
+573
+00:32:11,512 --> 00:32:14,599
+It's about soldiers, period, of which my client was one.
+
+574
+00:32:14,682 --> 00:32:17,852
+Yes, but are you suggesting special treatment for soldiers that break the law?
+
+575
+00:32:17,936 --> 00:32:23,650
+Special treatment? Judge, these veterans sacrificed their lives.
+
+576
+00:32:23,733 --> 00:32:26,027
+Some of them are maimed. Some of them are rendered mentally ill,
+
+577
+00:32:26,110 --> 00:32:29,322
+and we can't even guarantee them soup.
+
+578
+00:32:30,239 --> 00:32:33,368
+No, they hardly get special treatment. The seal seems to.
+
+579
+00:32:34,035 --> 00:32:37,789
+We can shoot coyotes, hunt moose, slaughter cattle,
+
+580
+00:32:37,872 --> 00:32:39,832
+let's not even discuss what we do to chickens,
+
+581
+00:32:39,916 --> 00:32:42,377
+but we actually have a law protecting the seal.
+
+582
+00:32:42,460 --> 00:32:45,880
+Why? They're not endangered. Is it because they're cute?
+
+583
+00:32:46,339 --> 00:32:50,468
+Easy to look at, as opposed to starving, mentally ill war veterans?
+
+584
+00:32:52,261 --> 00:32:53,972
+We're the United States,
+
+585
+00:32:54,639 --> 00:32:58,726
+the richest nation in the world, and we abandon our vets.
+
+586
+00:32:58,810 --> 00:33:01,938
+We let them starve. We do not take care of them.
+
+587
+00:33:02,814 --> 00:33:07,235
+But, hey, as long as we slap a bumper sticker on our car
+
+588
+00:33:07,318 --> 00:33:10,780
+that says we support our troops, I-I guess it's okay.
+
+589
+00:33:12,323 --> 00:33:15,159
+Ethan Melman is a war-decorated hero.
+
+590
+00:33:15,243 --> 00:33:18,246
+He returned suffering from post-traumatic stress disorder.
+
+591
+00:33:18,329 --> 00:33:21,082
+It made holding down employment difficult,
+
+592
+00:33:21,165 --> 00:33:23,876
+so his insurance lapsed, and he didn't get treatment,
+
+593
+00:33:24,335 --> 00:33:25,753
+and he began to starve.
+
+594
+00:33:27,046 --> 00:33:28,423
+He didn't rob anybody.
+
+595
+00:33:28,506 --> 00:33:32,760
+He didn't break into a bank, or knock over a liquor store,
+
+596
+00:33:32,844 --> 00:33:35,763
+or snatch a popsicle out of someone's hand.
+
+597
+00:33:36,973 --> 00:33:40,393
+He went fishing, perhaps hunting,
+
+598
+00:33:41,436 --> 00:33:44,022
+and the federal government, instead of offering him a meal,
+
+599
+00:33:44,105 --> 00:33:47,984
+decides to spend 30 to $40,000 of money we do not have
+
+600
+00:33:48,067 --> 00:33:49,902
+to offer him a jail cell.
+
+601
+00:33:53,406 --> 00:33:54,991
+Special treatment, no.
+
+602
+00:33:56,409 --> 00:33:58,536
+Decent treatment might be nice.
+
+603
+00:34:22,810 --> 00:34:24,604
+MELVIN: 750. Take it or leave it.
+
+604
+00:34:25,688 --> 00:34:26,856
+(door opens)
+
+605
+00:34:29,901 --> 00:34:30,902
+Leave it.
+
+606
+00:34:31,444 --> 00:34:34,822
+Alan, if they find her contributorily negligent, we could get nothing.
+
+607
+00:34:34,906 --> 00:34:36,324
+-Plus unforeseeability-- -Jerry.
+
+608
+00:34:37,867 --> 00:34:40,661
+-Tick tock. -Your call.
+
+609
+00:34:40,745 --> 00:34:42,455
+-I think we'll get more. -Alan.
+
+610
+00:34:44,082 --> 00:34:45,124
+I think we'll get more.
+
+611
+00:34:46,542 --> 00:34:47,376
+We are at the buzzer.
+
+612
+00:34:51,547 --> 00:34:52,673
+-Reject it. -(Jerry gulps)
+
+613
+00:34:54,092 --> 00:34:55,551
+You heard him, Mr. Palmer.
+
+614
+00:34:56,052 --> 00:34:58,971
+Members of the jury, have you reached a verdict?
+
+615
+00:34:59,222 --> 00:35:01,432
+-We have, Your Honor. -And what say you?
+
+616
+00:35:02,141 --> 00:35:06,020
+Uh, we, the jury, in the matter of Beckham vs. Worldwide Pictures,
+
+617
+00:35:06,104 --> 00:35:08,106
+find in favor of the plaintiff,
+
+618
+00:35:08,189 --> 00:35:12,443
+and we order the defendant to pay damages in the amount of $4.3 million.
+
+619
+00:35:14,153 --> 00:35:15,321
+Did-did he just say--
+
+620
+00:35:15,404 --> 00:35:20,243
+Your Honor, I ask that the verdict be set aside on grounds of being excessive.
+
+621
+00:35:20,326 --> 00:35:22,328
+Mr. Palmer...
+
+622
+00:35:22,703 --> 00:35:24,372
+shut up!
+
+623
+00:35:24,789 --> 00:35:29,377
+All right. The jury is excused with the court's thanks.
+
+624
+00:35:29,460 --> 00:35:31,671
+-We are adjourned. -(gavel thuds)
+
+625
+00:35:32,213 --> 00:35:34,215
+Disappointed, Melvin? Three pops for a yes.
+
+626
+00:35:35,508 --> 00:35:38,636
+I gotta hand it to you, Al. A hoot till the end.
+
+627
+00:35:38,719 --> 00:35:42,140
+-That's me. -Hell, I get paid win or lose.
+
+628
+00:35:42,223 --> 00:35:43,683
+Hell, now that we get to appeal,
+
+629
+00:35:43,766 --> 00:35:47,520
+I just made more money. That's what I did. (clicks tongue)
+
+630
+00:35:55,862 --> 00:35:56,696
+(knocks on door)
+
+631
+00:35:58,322 --> 00:35:59,240
+Busy.
+
+632
+00:36:02,493 --> 00:36:03,494
+Denny.
+
+633
+00:36:08,958 --> 00:36:12,545
+Shirley, why did you invite me to dinner?
+
+634
+00:36:14,881 --> 00:36:16,841
+Because I adore you.
+
+635
+00:36:18,134 --> 00:36:21,888
+I've let some friendships either atrophy or...
+
+636
+00:36:22,680 --> 00:36:23,681
+And, well,
+
+637
+00:36:25,057 --> 00:36:28,269
+I suppose I'm worried about you.
+
+638
+00:36:29,896 --> 00:36:32,440
+That's it? You're-- You're worried about me?
+
+639
+00:36:32,982 --> 00:36:35,735
+Denny, you're walking around without your pants on,
+
+640
+00:36:35,818 --> 00:36:38,112
+-your face wired for tears. -I explained the pants.
+
+641
+00:36:40,114 --> 00:36:41,365
+The tears were for you.
+
+642
+00:36:44,702 --> 00:36:48,289
+You don't see us getting back together at all?
+
+643
+00:36:48,372 --> 00:36:50,458
+-It's so far beyond the bucket? -Pale.
+
+644
+00:36:50,541 --> 00:36:53,628
+-What? -It's "beyond the pale," not the "bucket."
+
+645
+00:36:53,711 --> 00:36:56,505
+Shirley, we love each other.
+
+646
+00:36:59,467 --> 00:37:03,804
+I do love you, Denny, but not in a romantic way.
+
+647
+00:37:03,888 --> 00:37:05,765
+Aw, come on, Shirley.
+
+648
+00:37:06,349 --> 00:37:09,936
+At our age, if our heart skips a beat, it could kill us.
+
+649
+00:37:11,437 --> 00:37:15,608
+You gotta give up on this... romance thing.
+
+650
+00:37:19,612 --> 00:37:22,657
+-Nobody ever gives up on it. -(knocks on door)
+
+651
+00:37:23,908 --> 00:37:25,493
+-Judge is back. -Thank you.
+
+652
+00:37:28,079 --> 00:37:31,499
+Denny, you're not in trial. It's my judge.
+
+653
+00:37:38,506 --> 00:37:43,010
+Had a little malfunction on the tear machine.
+
+654
+00:37:45,638 --> 00:37:47,014
+I gotta get the kinks worked out.
+
+655
+00:37:50,351 --> 00:37:51,644
+Once I do, I'll...
+
+656
+00:38:11,956 --> 00:38:14,125
+I realize our nation has a deficit,
+
+657
+00:38:14,208 --> 00:38:17,420
+and we can't feed everybody nor get them health insurance.
+
+658
+00:38:18,379 --> 00:38:19,672
+But it seems to me,
+
+659
+00:38:19,755 --> 00:38:23,843
+if a soldier risks his life in battle for this country,
+
+660
+00:38:25,428 --> 00:38:27,096
+this country owes him something in return,
+
+661
+00:38:27,763 --> 00:38:29,348
+if not legally, morally.
+
+662
+00:38:30,599 --> 00:38:32,560
+I find Mr. Melman not guilty.
+
+663
+00:38:32,935 --> 00:38:35,146
+-Oh, my! -We are adjourned.
+
+664
+00:38:35,229 --> 00:38:37,523
+-Thank you, Shirley. -(Shirley chuckles)
+
+665
+00:38:37,606 --> 00:38:38,816
+You saved my life.
+
+666
+00:38:39,692 --> 00:38:41,402
+How about I take you to dinner to celebrate?
+
+667
+00:38:41,485 --> 00:38:42,320
+Oh.
+
+668
+00:38:42,403 --> 00:38:44,572
+I know a cozy place that serves marine mammals.
+
+669
+00:38:44,655 --> 00:38:48,326
+Oh, if you don't mind, I think I'm gonna pass. (chuckles)
+
+670
+00:38:50,745 --> 00:38:52,371
+-Okay. -Okay.
+
+671
+00:38:53,080 --> 00:38:53,998
+Thank you, Shirley.
+
+672
+00:38:55,166 --> 00:38:57,960
+Oh! I-I will pay my bill.
+
+673
+00:39:19,774 --> 00:39:22,610
+And he just continued to smile as if he'd won,
+
+674
+00:39:23,569 --> 00:39:27,365
+that same horrific grin as the Bobo doll.
+
+675
+00:39:29,909 --> 00:39:30,910
+(sighs)
+
+676
+00:39:32,536 --> 00:39:35,664
+Much as I wanted to help my client in this case, I'm ashamed to admit,
+
+677
+00:39:35,956 --> 00:39:39,543
+my overriding drive was to beat Melvin Palmer.
+
+678
+00:39:40,836 --> 00:39:41,754
+I know it sounds crazy,
+
+679
+00:39:41,837 --> 00:39:45,633
+but he really did bring back memories of the Bobo doll.
+
+680
+00:39:46,133 --> 00:39:50,554
+It would just keep popping back up with that expression, "You lose."
+
+681
+00:39:53,349 --> 00:39:55,393
+Lorraine thinks it's self-loathing on my part.
+
+682
+00:39:55,476 --> 00:39:58,646
+We're all victims of our childhood, one way or another.
+
+683
+00:40:02,358 --> 00:40:05,986
+-I'm sorry about things with Shirley. -Yeah.
+
+684
+00:40:08,948 --> 00:40:10,783
+Que Saran, Saran.
+
+685
+00:40:12,952 --> 00:40:13,786
+Sera.
+
+686
+00:40:14,829 --> 00:40:18,457
+-Really? I thought it was Saran. -No, sera.
+
+687
+00:40:18,749 --> 00:40:23,379
+-What's "Saran"? -It's a-a wrap. Keeps sandwiches fresh.
+
+688
+00:40:27,174 --> 00:40:29,802
+See, if I had been the one to break it off with Shirley--
+
+689
+00:40:30,678 --> 00:40:32,930
+Nah, it's all male ego anyway.
+
+690
+00:40:33,806 --> 00:40:36,142
+It's like you having to prove yourself in court, and--
+
+691
+00:40:36,809 --> 00:40:38,769
+We're hardwired, that's, uh...
+
+692
+00:40:39,520 --> 00:40:41,647
+Just don't wanna be seen as losers.
+
+693
+00:40:43,941 --> 00:40:47,653
+I think we live our lives so afraid to be seen as weak
+
+694
+00:40:47,736 --> 00:40:51,365
+that we die, perhaps, without ever having been seen at all.
+
+695
+00:40:54,160 --> 00:40:57,037
+Denny, do you ever worry that when you die, people will
+
+696
+00:40:57,455 --> 00:41:00,207
+never have truly known you?
+
+697
+00:41:01,041 --> 00:41:03,627
+I don't want 'em to know me. I want them to believe my version.
+
+698
+00:41:06,297 --> 00:41:09,008
+Besides, you know me.
+
+699
+00:41:11,886 --> 00:41:12,803
+That's enough.
+
+700
+00:41:16,348 --> 00:41:18,642
+Lorraine thinks, until I get professional help,
+
+701
+00:41:18,726 --> 00:41:22,146
+I will forever be disabled when it comes to forging
+
+702
+00:41:22,229 --> 00:41:25,357
+a truly intimate relationship with... somebody.
+
+703
+00:41:26,817 --> 00:41:28,652
+-Who needs one? -Well, I'll tell you something.
+
+704
+00:41:29,069 --> 00:41:30,112
+You've got one with me.
+
+705
+00:41:30,404 --> 00:41:33,032
+You have met somebody who likes you for who you are.
+
+706
+00:41:33,782 --> 00:41:38,579
+I mean, cigars, Scotch, that's a true relationship.
+
+707
+00:41:39,413 --> 00:41:42,666
+And... I love you.
+
+708
+00:41:45,211 --> 00:41:46,086
+Bonus points.
+
+709
+00:41:49,757 --> 00:41:52,259
+-So I'm all right. -Yeah. We both are.
+
+710
+00:41:52,718 --> 00:41:56,764
+That's why we like to sit out here. It reminds us...
+
+711
+00:41:59,308 --> 00:42:00,351
+We're all right.
+
+712
+00:42:00,476 --> 00:42:01,560
+("Que Sere, Sera" playing)
+
+713
+00:42:01,644 --> 00:42:04,897
+♪ Que sera, sera ♪
+
+714
+00:42:04,980 --> 00:42:08,943
+♪ Whatever will be, will be ♪
+
+715
+00:42:09,026 --> 00:42:12,613
+♪ The future's not ours to see ♪
+
+716
+00:42:12,696 --> 00:42:15,741
+♪ Que sera, sera ♪
+
+717
+00:42:18,118 --> 00:42:19,370
+NARRATOR: Next on Boston Legal...
+
+718
+00:42:19,453 --> 00:42:21,038
+We want to build a weapon of mass destruction
+
+719
+00:42:21,121 --> 00:42:22,206
+that we control.
+
+720
+00:42:22,289 --> 00:42:23,582
+-By "we" you mean? -Nantucket.
+
+721
+00:42:23,666 --> 00:42:27,586
+An atomic bomb on Nantucket?
+
+722
+00:42:27,670 --> 00:42:29,964
+-I met somebody wonderful. -Fab. And?
+
+723
+00:42:30,047 --> 00:42:33,217
+She's saying I drugged her.
+
+724
+00:42:33,300 --> 00:42:36,303
+Dad? It's me. It's Shirley.
+
+725
+00:42:36,387 --> 00:42:37,888
+He doesn't recognize any of us.
+
+726
+00:42:37,972 --> 00:42:39,014
+I sympathize.
+
+727
+00:42:39,390 --> 00:42:42,560
+My own father died of Alzheimer's. But we have laws.
+
+728
+00:42:42,643 --> 00:42:44,895
+We'll be asking the court's permission to put him to sleep?
+
+729
+00:42:44,979 --> 00:42:49,900
+-Yes. -Proceeding will be rough, Shirley.
+
+730
+00:42:49,984 --> 00:42:52,236
+(theme music playing)
+
