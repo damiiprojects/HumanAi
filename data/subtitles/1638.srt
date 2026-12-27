@@ -1,0 +1,2249 @@
+1
+00:02:05,600 --> 00:02:09,080
+This here is the email
+you sent Brian Andersson,
+
+2
+00:02:09,160 --> 00:02:12,520
+when you found out he was developing
+Google Earth.
+
+3
+00:02:12,600 --> 00:02:15,840
+-Did you write this email?
+-Looks like it, yes.
+
+4
+00:02:15,920 --> 00:02:18,680
+Could you please read out what you wrote?
+
+5
+00:02:26,480 --> 00:02:29,320
+-You congratulate him for Google Earth.
+-Yes.
+
+6
+00:02:29,400 --> 00:02:31,960
+For finding a way
+to bring it to the people.
+
+7
+00:02:32,040 --> 00:02:34,880
+You could interpret the email
+along those lines, yes.
+
+8
+00:02:54,960 --> 00:02:59,400
+Did you at all mention
+that he had stolen your algorithm?
+
+9
+00:02:59,480 --> 00:03:02,360
+-It never occurred to me--
+-Just answer my question, Mr. Müller.
+
+10
+00:03:02,440 --> 00:03:06,480
+Does your email include any accusation
+that he stole your algorithm?
+
+11
+00:03:06,560 --> 00:03:07,400
+No.
+
+12
+00:03:07,480 --> 00:03:10,640
+Does your email include
+any accusation of patent infringement?
+
+13
+00:03:10,720 --> 00:03:14,560
+-You assumed Andersson was your friend.
+-Of course.
+
+14
+00:03:15,800 --> 00:03:18,880
+And would you accuse a friend,
+who you haven't seen for years,
+
+15
+00:03:18,960 --> 00:03:23,280
+of something you don't even know is true
+when you first contact him again?
+
+16
+00:03:23,360 --> 00:03:24,560
+I certainly wouldn't.
+
+17
+00:03:36,000 --> 00:03:38,400
+Is that why you didn't mention it
+in your email?
+
+18
+00:03:38,480 --> 00:03:41,640
+-Of course.
+-And what did you write instead?
+
+19
+00:03:42,640 --> 00:03:45,840
+That we had patented Terra Vision
+and that we should talk about it.
+
+20
+00:03:46,600 --> 00:03:49,760
+We didn't want to accuse him right away.
+That was important to me.
+
+21
+00:04:33,880 --> 00:04:35,960
+-Schmölders!
+-Take a photo.
+
+22
+00:04:39,200 --> 00:04:40,640
+-It's so cool.
+-Can I look?
+
+23
+00:07:05,760 --> 00:07:07,200
+-Schmölders, dude.
+-Yeah, but…
+
+24
+00:09:02,440 --> 00:09:03,600
+-He said that?
+-Yes.
+
+25
+00:09:04,120 --> 00:09:07,560
+He said without Terra Vision
+he couldn't have developed Google Earth.
+
+26
+00:09:07,640 --> 00:09:11,800
+He said Terra Vision was the inspiration
+for him to program Google Earth.
+
+27
+00:09:12,400 --> 00:09:15,360
+That it made him realize
+what was possible.
+
+28
+00:09:16,520 --> 00:09:19,000
+-You know you're under oath here.
+-Yes.
+
+29
+00:09:19,080 --> 00:09:20,720
+He knew the algorithm.
+
+30
+00:09:20,800 --> 00:09:22,440
+I had explained how it worked.
+
+31
+00:09:22,520 --> 00:09:26,560
+The quadtree, texture mapping, distributed
+data structures, floating coordinates.
+
+32
+00:09:26,640 --> 00:09:29,480
+-Everything.
+-And the interplay of all these elements?
+
+33
+00:09:29,560 --> 00:09:32,480
+He was a brilliant programmer.
+He got it immediately.
+
+34
+00:09:32,560 --> 00:09:37,600
+But in Berlin, he confirmed that without
+the knowledge of all those elements,
+
+35
+00:09:37,680 --> 00:09:40,200
+he could have never developed
+Google Earth?
+
+36
+00:09:40,280 --> 00:09:41,120
+Yes.
+
+37
+00:10:05,880 --> 00:10:08,680
+Google wants to buy
+shares in our company.
+
+38
+00:10:09,520 --> 00:10:11,760
+-That's awesome.
+-That's brilliant!
+
+39
+00:10:11,840 --> 00:10:12,800
+Seriously, man!
+
+40
+00:10:15,680 --> 00:10:17,680
+Hey, but let's contact a lawyer first.
+
+41
+00:10:19,160 --> 00:10:20,000
+What?
+
+42
+00:10:20,640 --> 00:10:23,200
+I'm not saying we shouldn't do it.
+We should, but…
+
+43
+00:10:24,320 --> 00:10:28,240
+Let's talk to a lawyer before we make
+an offer and send off all our stuff.
+
+44
+00:10:30,840 --> 00:10:33,960
+We don't hear from him for years,
+and then he suddenly shows up.
+
+45
+00:10:34,040 --> 00:10:37,880
+Yes, but he didn't to come.
+He could have just ignored us.
+
+46
+00:10:37,960 --> 00:10:39,640
+The fact he came so fast is a sign.
+
+47
+00:10:39,720 --> 00:10:42,640
+-I'm not ruining it with lawyers.
+-I don't want to ruin anything.
+
+48
+00:10:44,040 --> 00:10:45,440
+I want this as much as you do.
+
+49
+00:10:45,520 --> 00:10:48,920
+If we get lawyers involved,
+if I were him, I'd be put off immediately.
+
+50
+00:10:49,000 --> 00:10:50,760
+We've trusted him before.
+
+51
+00:10:51,480 --> 00:10:53,720
+You know I don't blame you
+for any of that.
+
+52
+00:10:53,800 --> 00:10:56,080
+All I'm saying is we should be careful.
+
+53
+00:10:58,560 --> 00:11:01,320
+-Man, Juri, just trust me.
+-I did trust you!
+
+54
+00:11:02,280 --> 00:11:03,160
+In California.
+
+55
+00:11:04,320 --> 00:11:05,400
+And where are we now?
+
+56
+00:11:09,040 --> 00:11:11,880
+-How long was Brian Andersson in Berlin?
+-Three or four days.
+
+57
+00:11:11,960 --> 00:11:13,880
+During those three or four days,
+
+58
+00:11:13,960 --> 00:11:17,840
+did you ever mention the fact
+that he had stolen your algorithm?
+
+59
+00:11:17,920 --> 00:11:18,800
+No.
+
+60
+00:11:18,880 --> 00:11:22,680
+After you saw it for the first time,
+you allegedly knew at once
+
+61
+00:11:22,760 --> 00:11:25,520
+that Terra Vision
+and Google Earth were identical.
+
+62
+00:11:25,600 --> 00:11:29,120
+-Yet in four days, you didn't discuss it.
+-No.
+
+63
+00:11:29,200 --> 00:11:34,880
+You allegedly explained everything
+in detail to him in 1995.
+
+64
+00:11:34,960 --> 00:11:36,920
+-Yet you said nothing.
+-No.
+
+65
+00:11:37,000 --> 00:11:38,880
+And despite allegedly knowing at once
+
+66
+00:11:38,960 --> 00:11:42,160
+that Terra Vision
+and Google Earth were identical,
+
+67
+00:11:42,240 --> 00:11:44,560
+you handed him all the patent documents?
+
+68
+00:11:44,640 --> 00:11:49,320
+Your question suggests a connection
+I didn't see at the time, but…
+
+69
+00:11:49,400 --> 00:11:50,440
+Yes.
+
+70
+00:11:50,520 --> 00:11:54,040
+Would you give your records,
+all documents, all photos, all videos
+
+71
+00:11:54,120 --> 00:11:57,640
+to someone you think
+has stolen your idea?
+
+72
+00:11:57,720 --> 00:12:01,360
+Yes, because I wanted to work with him.
+Because I wanted to work with Google.
+
+73
+00:12:14,720 --> 00:12:18,120
+What happened
+after Brian Andersson left Berlin?
+
+74
+00:12:18,200 --> 00:12:20,600
+I sent our patent documents to Google.
+
+75
+00:12:20,680 --> 00:12:24,400
+But they had formal concerns
+about the way the patent was formulated.
+
+76
+00:12:24,480 --> 00:12:25,960
+And how did you react?
+
+77
+00:12:26,800 --> 00:12:28,240
+I took it seriously.
+
+78
+00:12:28,320 --> 00:12:30,200
+I submitted it again
+with their comments
+
+79
+00:12:30,280 --> 00:12:33,560
+to the U.S. Patent Office.
+They re-assessed it.
+
+80
+00:12:33,640 --> 00:12:36,520
+Without a valid patent,
+there could be no agreement.
+
+81
+00:12:37,440 --> 00:12:39,560
+No one knew how long
+resubmission would take,
+
+82
+00:12:39,640 --> 00:12:42,720
+let alone whether an adjusted patent
+would even be issued.
+
+83
+00:12:43,480 --> 00:12:45,160
+So we were forced to wait.
+
+84
+00:12:45,240 --> 00:12:47,400
+Give it to me. Over there. Come on.
+
+85
+00:12:47,480 --> 00:12:50,080
+I took the chance
+to accept Julia's offer.
+
+86
+00:12:50,160 --> 00:12:54,920
+To exhibit Terra Vision Time Travel at
+the Intermediale, with Telekom's funding.
+
+87
+00:12:55,000 --> 00:12:56,840
+Up, up. Okay.
+
+88
+00:12:57,640 --> 00:13:00,360
+-Okay.
+-Three, two, one, go!
+
+89
+00:13:01,880 --> 00:13:03,760
+-And now?
+-Yes, great!
+
+90
+00:13:03,840 --> 00:13:08,120
+Meanwhile, Juri started working on demos
+to fly into the interiors of buildings.
+
+91
+00:13:09,280 --> 00:13:13,560
+He wanted to present it to Google.
+As a potential extension of Google Earth.
+
+92
+00:13:19,360 --> 00:13:20,960
+This is really good.
+
+93
+00:13:22,680 --> 00:13:24,400
+I think Brian will love this.
+
+94
+00:13:25,160 --> 00:13:26,160
+I'm sure he will.
+
+95
+00:13:27,840 --> 00:13:31,600
+How long did it take the Patent Office
+to assess the resubmission?
+
+96
+00:13:31,680 --> 00:13:34,480
+-Several months.
+-What was the outcome?
+
+97
+00:13:34,560 --> 00:13:37,080
+A new patent was issued.
+We had addressed the concerns.
+
+98
+00:13:37,160 --> 00:13:38,840
+And how did Google react?
+
+99
+00:13:39,360 --> 00:13:41,800
+They congratulated us
+and asked for another meeting.
+
+100
+00:13:43,240 --> 00:13:46,920
+What did you think when you received…
+was it an email?
+
+101
+00:13:47,000 --> 00:13:49,480
+-An email.
+-When you received that email?
+
+102
+00:13:50,800 --> 00:13:52,320
+I thought we'd finally made it.
+
+103
+00:13:52,960 --> 00:13:55,600
+That it would be the turning point
+for Terra Vision and Art+Com.
+
+104
+00:14:02,280 --> 00:14:03,200
+Here he is.
+
+105
+00:14:14,160 --> 00:14:17,080
+Sadly, Mr. Andersson couldn't make it.
+But he sends his regards.
+
+106
+00:14:17,160 --> 00:14:19,880
+Dr. Newes. I work for Google
+Germany's legal department.
+
+107
+00:14:19,960 --> 00:14:22,840
+This way, we don't need to
+conduct this meeting in English.
+
+108
+00:14:25,880 --> 00:14:26,720
+Okay.
+
+109
+00:14:27,760 --> 00:14:32,040
+We went through all the files once again,
+including the re-issued patent you sent,
+
+110
+00:14:32,120 --> 00:14:35,120
+We remain unconvinced
+regarding its formal correctness.
+
+111
+00:14:38,160 --> 00:14:41,320
+But the patent was approved.
+
+112
+00:14:42,120 --> 00:14:44,640
+But that doesn't mean
+that's formally correct.
+
+113
+00:14:46,240 --> 00:14:51,560
+Wait, we've submitted Terra Vision
+to the U.S. Patent Office twice already.
+
+114
+00:14:51,640 --> 00:14:55,400
+We adjusted for all your concerns
+in our resubmission,
+
+115
+00:14:55,480 --> 00:14:58,360
+and both times, the patent was issued.
+
+116
+00:14:59,200 --> 00:15:00,840
+What else are we supposed to do?
+
+117
+00:15:00,920 --> 00:15:03,040
+You did absolutely nothing wrong.
+
+118
+00:15:04,960 --> 00:15:08,160
+But you see, just because
+the U.S. Patent Office issues a patent,
+
+119
+00:15:08,240 --> 00:15:11,200
+doesn't mean they were permitted
+to issue that patent.
+
+120
+00:15:12,280 --> 00:15:13,120
+You understand?
+
+121
+00:15:16,080 --> 00:15:17,920
+And what does that mean?
+
+122
+00:15:19,560 --> 00:15:22,320
+That we won't be buying
+nor licensing your patent.
+
+123
+00:15:23,080 --> 00:15:26,840
+And also that Google isn't interested
+in collaborating with you.
+
+124
+00:15:33,800 --> 00:15:38,600
+Even to the lawyers, you made no mention
+of possible patent infringement?
+
+125
+00:15:39,480 --> 00:15:41,120
+The meeting wasn't about that.
+
+126
+00:15:41,200 --> 00:15:43,760
+-And you didn't mention it?
+-No.
+
+127
+00:15:43,840 --> 00:15:45,320
+At that point in time,
+
+128
+00:15:45,400 --> 00:15:48,520
+you had made no mention
+of this to Brian Andersson or Google?
+
+129
+00:15:48,600 --> 00:15:49,960
+No, obviously not.
+
+130
+00:15:50,040 --> 00:15:54,600
+It was Google's own patent lawyers
+who broached the subject.
+
+131
+00:15:55,480 --> 00:15:57,520
+But see it as an advantage for you.
+
+132
+00:15:57,600 --> 00:16:00,000
+You remain free
+to continue using your patent.
+
+133
+00:16:01,600 --> 00:16:03,160
+This is a joke, right?
+
+134
+00:16:03,240 --> 00:16:05,440
+-And…
+-What does Brian say about this?
+
+135
+00:16:06,000 --> 00:16:07,680
+Mr. Andersson isn't here.
+
+136
+00:16:08,680 --> 00:16:10,280
+I cannot speculate as to…
+
+137
+00:16:10,360 --> 00:16:12,960
+Why isn't he here?
+Why isn't he telling us himself?
+
+138
+00:16:13,560 --> 00:16:15,240
+We are here to tell you.
+
+139
+00:16:15,920 --> 00:16:19,880
+-I want to talk to Brian now.
+-Go ahead. No one is stopping you.
+
+140
+00:16:20,400 --> 00:16:24,160
+But Mr. Andersson isn't responsible
+for patent licensing.
+
+141
+00:16:25,120 --> 00:16:26,160
+We are.
+
+142
+00:16:28,560 --> 00:16:30,880
+And from your documents, we've concluded
+
+143
+00:16:30,960 --> 00:16:34,760
+that Google Earth and Terra Vision
+work completely differently.
+
+144
+00:16:38,000 --> 00:16:40,560
+Is it possible
+that you never told Brian Andersson
+
+145
+00:16:40,640 --> 00:16:44,040
+anything relevant about Terra Vision?
+
+146
+00:16:44,120 --> 00:16:44,960
+No.
+
+147
+00:16:46,680 --> 00:16:49,080
+Is it possible that you couldn't tolerate
+
+148
+00:16:49,160 --> 00:16:53,160
+the fact that Brian Andersson
+succeeded where you couldn't?
+
+149
+00:16:53,240 --> 00:16:55,680
+-Namely Google Earth.
+-No, that's not true.
+
+150
+00:17:45,880 --> 00:17:49,360
+I have a copy
+of Mr. Andersson's deposition.
+
+151
+00:17:49,440 --> 00:17:52,880
+It contains no mention of your claim
+that he allegedly said
+
+152
+00:17:52,960 --> 00:17:57,800
+that he'd never have been able to develop
+Google Earth without Terra Vision.
+
+153
+00:17:57,880 --> 00:18:01,600
+-No mention at all.
+-That's not right. Then he wasn't asked.
+
+154
+00:18:01,680 --> 00:18:04,320
+In his opinion, you were a great guy.
+
+155
+00:18:04,400 --> 00:18:08,520
+A good programmer. But a few pleasantries
+are your only mention.
+
+156
+00:18:08,600 --> 00:18:09,560
+That's a lie!
+
+157
+00:18:10,360 --> 00:18:12,320
+He said that without Terra Vision,
+
+158
+00:18:12,400 --> 00:18:14,640
+Google Earth
+would have never been possible.
+
+159
+00:18:14,720 --> 00:18:15,840
+He told me to my face!
+
+160
+00:18:15,920 --> 00:18:19,800
+-So one of you is lying. The other isn't.
+-Yes, I can tell you who.
+
+161
+00:18:19,880 --> 00:18:22,920
+Are you familiar with the term
+hyperventilation syndrome?
+
+162
+00:18:27,160 --> 00:18:30,760
+Are you familiar with the term
+hyperventilation syndrome?
+
+163
+00:18:34,880 --> 00:18:35,920
+No.
+
+164
+00:18:36,000 --> 00:18:39,880
+Are you not familiar
+with the term hyperventilation syndrome?
+
+165
+00:18:39,960 --> 00:18:43,080
+Of course I'm familiar
+with the term hyperventilation syndrome!
+
+166
+00:18:43,600 --> 00:18:44,800
+And you know that!
+
+167
+00:18:45,440 --> 00:18:47,680
+But I won't answer the question.
+
+168
+00:18:48,880 --> 00:18:49,920
+Mrs. Hauswirth.
+
+169
+00:18:51,360 --> 00:18:54,480
+Mr. Müller, please answer the question.
+
+170
+00:19:03,600 --> 00:19:04,440
+Yes.
+
+171
+00:19:05,080 --> 00:19:07,400
+-Yes, what?
+-Yes, I'm familiar with it.
+
+172
+00:19:07,920 --> 00:19:11,400
+Would you agree
+that hyperventilation syndrome
+
+173
+00:19:11,480 --> 00:19:14,360
+can be the symptom of an anxiety disorder,
+
+174
+00:19:15,000 --> 00:19:17,960
+a serious mental illness?
+
+175
+00:19:18,040 --> 00:19:19,240
+As far as I know, yes.
+
+176
+00:19:19,320 --> 00:19:21,880
+Have you ever had
+hyperventilation syndrome?
+
+177
+00:19:21,960 --> 00:19:23,520
+-Yes.
+-How many times?
+
+178
+00:19:24,160 --> 00:19:27,000
+-I don't know. I didn't count.
+-An approximation would do.
+
+179
+00:19:27,080 --> 00:19:28,840
+I didn't count!
+
+180
+00:19:29,960 --> 00:19:32,600
+-Was it more than once?
+-Yes.
+
+181
+00:19:32,680 --> 00:19:34,360
+-More than five times?
+-Probably.
+
+182
+00:19:34,440 --> 00:19:35,720
+-Ten?
+-I don't know.
+
+183
+00:19:35,800 --> 00:19:37,400
+-More than fifteen?
+-I don't know!
+
+184
+00:19:37,480 --> 00:19:39,720
+Have you ever received
+psychiatric treatment?
+
+185
+00:19:39,800 --> 00:19:41,880
+What does this have to do
+with Terra Vision?
+
+186
+00:19:41,960 --> 00:19:44,600
+Please just answer my question,
+Mr. Müller.
+
+187
+00:19:46,040 --> 00:19:47,320
+Yes, I've had treatment.
+
+188
+00:19:47,400 --> 00:19:50,520
+-Do you know of the Chaos Computer Club?
+-Why do you ask?
+
+189
+00:19:50,600 --> 00:19:53,760
+-Do you know of the Chaos Computer Club?
+-Yes, of course.
+
+190
+00:19:53,840 --> 00:19:58,560
+Are you aware that Chaos Computer Club
+hacked the German postal service?
+
+191
+00:20:00,000 --> 00:20:02,040
+-Were you involved?
+-No.
+
+192
+00:20:02,120 --> 00:20:07,120
+-But you know that they carried out hacks.
+-Yes.
+
+193
+00:20:07,200 --> 00:20:12,000
+Did you know that the club was involved
+in the so-called Pentagon hack?
+
+194
+00:20:12,080 --> 00:20:12,920
+Yes.
+
+195
+00:20:13,000 --> 00:20:15,480
+Were you aware that members of the club
+
+196
+00:20:15,560 --> 00:20:19,360
+sold data from the Pentagon hack
+to the Soviet intelligence agency, KGB?
+
+197
+00:20:19,440 --> 00:20:21,520
+-It was a different time.
+-I see.
+
+198
+00:20:21,600 --> 00:20:24,160
+-So you were aware.
+-Yes, maybe, I don't know!
+
+199
+00:20:24,240 --> 00:20:27,520
+You were part of an organization
+that perpetrated criminal acts
+
+200
+00:20:27,600 --> 00:20:30,360
+that directly threatened
+the safety of American citizens.
+
+201
+00:20:30,440 --> 00:20:32,280
+This has nothing to do with Terra Vision.
+
+202
+00:20:32,360 --> 00:20:36,600
+You yourself said one person is lying,
+and the other isn't, didn't you?
+
+203
+00:20:38,200 --> 00:20:42,920
+Could one assert that you are
+a man with psychological issues,
+
+204
+00:20:43,000 --> 00:20:45,360
+who is a member
+of a criminal organization?
+
+205
+00:20:45,440 --> 00:20:46,280
+No.
+
+206
+00:20:46,360 --> 00:20:49,320
+Looking at your statements though,
+that is my conclusion.
+
+207
+00:20:49,400 --> 00:20:51,400
+I haven't committed any crimes!
+
+208
+00:20:54,040 --> 00:20:55,920
+I've never deceived anyone.
+
+209
+00:20:56,000 --> 00:20:58,000
+I've never taken anything from anyone.
+
+210
+00:20:59,840 --> 00:21:04,200
+You know who is a criminal?
+Your client. They're criminals.
+
+211
+00:21:07,560 --> 00:21:09,400
+Just like all the corporations
+
+212
+00:21:10,480 --> 00:21:12,800
+who share a market worth trillions,
+
+213
+00:21:12,880 --> 00:21:17,640
+who hoard their users' data
+to sell it to the highest bidder,
+
+214
+00:21:18,280 --> 00:21:19,840
+who manipulate elections,
+
+215
+00:21:19,920 --> 00:21:23,680
+who screw people like me
+without ever being brought to justice.
+
+216
+00:21:25,640 --> 00:21:27,040
+They're the criminals!
+
+217
+00:21:52,240 --> 00:21:53,360
+Mr. Müller!
+
+218
+00:21:56,520 --> 00:21:57,400
+Mr. Müller!
+
+219
+00:21:58,280 --> 00:21:59,600
+That's not what we agreed.
+
+220
+00:22:00,280 --> 00:22:04,480
+You're my lawyers, you're on my side,
+and I did not agree to those questions.
+
+221
+00:22:04,560 --> 00:22:07,000
+You think that'll stop them in America?
+
+222
+00:22:09,120 --> 00:22:12,680
+The Google lawyers
+could well play that card in court,
+
+223
+00:22:13,400 --> 00:22:15,520
+so we needed to know how you'd react.
+
+224
+00:22:16,200 --> 00:22:17,400
+And what did you do?
+
+225
+00:22:17,920 --> 00:22:20,040
+Spout a bunch of conspiracy theories!
+
+226
+00:22:20,120 --> 00:22:22,280
+That's exactly what they want.
+
+227
+00:22:22,360 --> 00:22:24,880
+That is exactly what they want.
+
+228
+00:22:25,600 --> 00:22:27,080
+You should have prepared me.
+
+229
+00:22:27,720 --> 00:22:31,520
+If we had,
+the whole thing would have been pointless.
+
+230
+00:22:32,040 --> 00:22:34,480
+If I already managed
+to unhinge you like this,
+
+231
+00:22:35,040 --> 00:22:37,520
+just wait and see what happens in America.
+
+232
+00:22:40,640 --> 00:22:43,400
+We fly in here with ten staff members,
+
+233
+00:22:44,920 --> 00:22:47,040
+rehearse every scenario,
+
+234
+00:22:47,120 --> 00:22:50,760
+prepare you for every question
+you could possibly face in court,
+
+235
+00:22:50,840 --> 00:22:51,920
+and what do you do?
+
+236
+00:22:53,440 --> 00:22:58,280
+You go off on a petty, huffy,
+Google-is-evil rant!
+
+237
+00:23:00,120 --> 00:23:01,160
+No one cares.
+
+238
+00:23:01,880 --> 00:23:03,040
+Least of all me.
+
+239
+00:23:04,080 --> 00:23:05,080
+And to be honest,
+
+240
+00:23:05,920 --> 00:23:07,840
+like this, we don't stand a chance.
+
+241
+00:23:08,640 --> 00:23:11,440
+We may as well
+save ourselves the trial costs.
+
+242
+00:23:17,480 --> 00:23:18,320
+Okay.
+
+243
+00:23:19,520 --> 00:23:21,400
+We go back in there, and we continue.
+
+244
+00:23:43,360 --> 00:23:44,360
+Mr. Müller!
+
+245
+00:23:57,280 --> 00:24:00,800
+Instagram itself is art.
+And Instagram itself is the gallery.
+
+246
+00:24:02,280 --> 00:24:05,880
+Essentially, we no longer need
+traditional art markets.
+
+247
+00:24:06,520 --> 00:24:08,720
+Instagram is the gallery of the future,
+
+248
+00:24:08,800 --> 00:24:11,760
+and the artists of the future
+will in fact be influencers.
+
+249
+00:24:11,840 --> 00:24:14,360
+And if you take that idea
+even further, then…
+
+250
+00:24:19,920 --> 00:24:20,880
+Please excuse me.
+
+251
+00:24:21,880 --> 00:24:24,640
+-Juri just bailed.
+-What?
+
+252
+00:24:24,720 --> 00:24:28,960
+Eric turned up the heat today
+and now he's saying we crossed a line.
+
+253
+00:24:29,040 --> 00:24:30,680
+And where is he now?
+
+254
+00:24:30,760 --> 00:24:31,640
+I have no idea.
+
+255
+00:24:31,720 --> 00:24:35,320
+The hotel said he checked out.
+And his phone is turned off.
+
+256
+00:24:53,800 --> 00:24:55,360
+He went back to Budapest.
+
+257
+00:24:55,440 --> 00:24:59,520
+Very funny. We've been training him
+with the whole team, he can't just…
+
+258
+00:24:59,680 --> 00:25:01,080
+He's in Budapest.
+
+259
+00:25:02,600 --> 00:25:03,600
+I'll bring him back.
+
+260
+00:25:05,160 --> 00:25:07,400
+You? He won't even speak to you.
+
+261
+00:25:07,480 --> 00:25:11,680
+Well, he'll have to. Can one of your team
+book a flight? I'll head to the airport.
+
+262
+00:26:19,480 --> 00:26:21,640
+-Dos, is Realnet running?
+-Yes, I think so.
+
+263
+00:26:21,720 --> 00:26:23,480
+Okay. Has Terrabase been booted?
+
+264
+00:26:23,560 --> 00:26:24,480
+-Yes.
+-Okay.
+
+265
+00:26:29,720 --> 00:26:33,760
+What's going on with Juri?
+What is he doing in there the whole time?
+
+266
+00:26:33,880 --> 00:26:35,520
+He's writing a browser plug-in.
+
+267
+00:26:35,600 --> 00:26:36,880
+I don't understand.
+
+268
+00:26:36,960 --> 00:26:40,080
+Brian uploaded the demo of Google Earth
+to his website.
+
+269
+00:26:40,160 --> 00:26:44,120
+Juri wants to patch into the
+network traffic between client and server.
+
+270
+00:26:44,200 --> 00:26:45,200
+What for?
+
+271
+00:26:45,720 --> 00:26:50,400
+If he can see how Brian pulls data,
+he can find out how Google Earth works
+
+272
+00:26:50,480 --> 00:26:53,840
+To see if it really works differently
+to Terra Vision.
+
+273
+00:27:00,560 --> 00:27:01,400
+Here.
+
+274
+00:27:05,640 --> 00:27:06,480
+Drink.
+
+275
+00:27:11,240 --> 00:27:13,320
+-Come on, you can't--
+-Don't touch that!
+
+276
+00:27:15,200 --> 00:27:16,040
+Leave it there.
+
+277
+00:27:20,400 --> 00:27:21,600
+Would you like a drink?
+
+278
+00:27:24,600 --> 00:27:27,120
+Would you like something to drink?
+
+279
+00:27:27,200 --> 00:27:28,040
+No, thank you.
+
+280
+00:28:02,240 --> 00:28:03,160
+Here, look.
+
+281
+00:28:03,960 --> 00:28:07,560
+Intermediale, you know.
+The opening is tomorrow night.
+
+282
+00:28:09,800 --> 00:28:11,400
+I think it'll be a big deal.
+
+283
+00:28:12,840 --> 00:28:14,360
+I'd love you to come.
+
+284
+00:28:24,160 --> 00:28:25,960
+Can I quickly use your computer?
+
+285
+00:28:26,040 --> 00:28:29,120
+I need to run a few new Terra routines
+on the RealityEngine.
+
+286
+00:28:31,640 --> 00:28:35,440
+When I go to sleep,
+my computer also goes to sleep.
+
+287
+00:28:44,320 --> 00:28:46,080
+He's getting really paranoid.
+
+288
+00:29:11,600 --> 00:29:13,920
+It's such an ironic twist.
+
+289
+00:29:16,320 --> 00:29:18,880
+Terra Vision was only ever meant
+to be an artwork.
+
+290
+00:29:19,720 --> 00:29:23,640
+Then at some point, that wasn't enough,
+it had to change the world.
+
+291
+00:29:23,720 --> 00:29:28,960
+Now the only real recognition
+we're getting for it is as a work of art.
+
+292
+00:29:32,040 --> 00:29:33,480
+Oh, man!
+
+293
+00:29:37,360 --> 00:29:39,720
+-What is it?
+-It crashed.
+
+294
+00:29:46,640 --> 00:29:51,200
+I don't want to regret backing
+the wrong horse for sentimental reasons.
+
+295
+00:29:52,280 --> 00:29:53,720
+Sentimental reasons?
+
+296
+00:29:58,240 --> 00:29:59,080
+Now what?
+
+297
+00:30:00,800 --> 00:30:01,760
+I have to reboot.
+
+298
+00:30:03,240 --> 00:30:04,520
+Damn media art.
+
+299
+00:30:10,080 --> 00:30:12,760
+-I should have listened to my professors.
+-Yes.
+
+300
+00:30:12,840 --> 00:30:15,360
+-And become a painter.
+-For real.
+
+301
+00:30:15,880 --> 00:30:18,560
+The pencil drawings you applied with
+were so nice.
+
+302
+00:30:19,080 --> 00:30:20,800
+Damn media art.
+
+303
+00:30:37,720 --> 00:30:42,240
+She stood outside her dance class
+for an hour, Carsten. Waiting for you.
+
+304
+00:30:42,320 --> 00:30:45,600
+You can't fly off somewhere
+and hope someone will take care of Frida.
+
+305
+00:30:45,680 --> 00:30:46,560
+I know.
+
+306
+00:30:47,080 --> 00:30:49,560
+I have an appointment tonight
+that I can't cancel.
+
+307
+00:30:49,640 --> 00:30:50,920
+What am I supposed to do?
+
+308
+00:30:51,920 --> 00:30:54,000
+-Can she sleep over at a friend's?
+-Right.
+
+309
+00:30:54,080 --> 00:30:56,760
+Or something. I'll manage.
+
+310
+00:30:57,880 --> 00:31:00,480
+-What are you doing in Budapest anyway?
+-I'm…
+
+311
+00:31:01,080 --> 00:31:05,120
+-I'm trying to talk to Juri.
+-I thought he was in Berlin, training?
+
+312
+00:31:05,200 --> 00:31:06,600
+Yes, I thought so too.
+
+313
+00:31:08,200 --> 00:31:09,040
+Not anymore.
+
+314
+00:31:09,120 --> 00:31:13,000
+So you two don't talk in Berlin,
+then you fly all the way to Budapest?
+
+315
+00:31:13,080 --> 00:31:15,360
+I know, it…
+
+316
+00:31:15,440 --> 00:31:17,440
+It sounds crazy, doesn't it?
+
+317
+00:31:17,520 --> 00:31:19,880
+Yes. It doesn't just sound crazy. It is.
+
+318
+00:31:21,720 --> 00:31:22,640
+Good luck.
+
+319
+00:31:24,280 --> 00:31:26,880
+-With Juri, I mean.
+-Thank you.
+
+320
+00:31:53,600 --> 00:31:55,680
+-Have you seen Juri?
+-No.
+
+321
+00:32:02,480 --> 00:32:06,640
+I am honored to introduce the artist,
+Carsten Schlüter,
+
+322
+00:32:06,720 --> 00:32:09,040
+and his team from Art+Com.
+
+323
+00:32:17,000 --> 00:32:18,040
+Come on up!
+
+324
+00:32:39,040 --> 00:32:40,880
+-Thank you, I'm pleased.
+-Really good.
+
+325
+00:32:40,960 --> 00:32:43,200
+-Very, very good, really.
+-Yeah?
+
+326
+00:32:43,280 --> 00:32:46,640
+-It's really, really great.
+-Yes. Great work. Truly.
+
+327
+00:32:46,720 --> 00:32:48,600
+Yeah? I'm so pleased.
+
+328
+00:32:48,680 --> 00:32:52,560
+I know we were rather skeptical
+back then. About media art.
+
+329
+00:32:52,640 --> 00:32:56,720
+-Yes. Maybe a bit more than skeptical.
+-Yes.
+
+330
+00:32:58,760 --> 00:33:01,800
+I'm sorry, I have to…
+I'll be right back.
+
+331
+00:33:03,080 --> 00:33:04,960
+-Hey, great!
+-Come.
+
+332
+00:33:05,040 --> 00:33:07,080
+-What is it?
+-I analyzed the network traffic.
+
+333
+00:33:07,160 --> 00:33:09,320
+It's identical. It's totally identical.
+
+334
+00:33:11,720 --> 00:33:14,320
+Even our addressing protocol,
+how we address data.
+
+335
+00:33:14,400 --> 00:33:16,960
+There are millions of options,
+and they happen to use ours?
+
+336
+00:33:17,040 --> 00:33:17,960
+Juri…
+
+337
+00:33:18,040 --> 00:33:19,720
+They lied to us from the start.
+
+338
+00:33:19,800 --> 00:33:23,680
+-They're doing it exactly the same way.
+-Juri, do you realize what this is here?
+
+339
+00:33:23,760 --> 00:33:25,560
+Have you even noticed any of this?
+
+340
+00:33:32,160 --> 00:33:34,880
+We have to hire a lawyer.
+We have to sue them.
+
+341
+00:33:36,360 --> 00:33:38,240
+I told you months ago we needed a lawyer.
+
+342
+00:33:38,320 --> 00:33:42,480
+Months ago. Remember?
+But you still thought Brian was a saint.
+
+343
+00:33:43,400 --> 00:33:45,040
+We'll hire a lawyer. Yes.
+
+344
+00:33:47,040 --> 00:33:48,120
+But not tonight.
+
+345
+00:33:49,200 --> 00:33:51,800
+Because tonight, this is Terra Vision.
+
+346
+00:33:51,880 --> 00:33:53,560
+And they're loving it.
+
+347
+00:33:55,240 --> 00:33:57,240
+Hey, it's just like it was in Kyoto.
+
+348
+00:34:02,480 --> 00:34:03,840
+Take a look, at least.
+
+349
+00:34:04,520 --> 00:34:05,480
+Is everything okay?
+
+350
+00:34:58,680 --> 00:35:00,200
+Now, I have a question.
+
+351
+00:35:01,720 --> 00:35:03,480
+What does a logarithm do?
+
+352
+00:35:03,560 --> 00:35:05,760
+-Algorithm.
+-Right.
+
+353
+00:35:05,840 --> 00:35:06,920
+Algorithm.
+
+354
+00:35:09,680 --> 00:35:13,720
+An algorithm is a set of instructions
+for solving complex problems on computers.
+
+355
+00:35:15,600 --> 00:35:18,040
+If you want to bake a cake,
+you need a recipe.
+
+356
+00:35:18,720 --> 00:35:21,240
+And an algorithm
+is like a recipe for the computer.
+
+357
+00:35:21,880 --> 00:35:25,800
+And you divulged these
+baking instructions to Google.
+
+358
+00:35:25,880 --> 00:35:27,760
+To someone who then joined Google.
+
+359
+00:35:29,120 --> 00:35:31,680
+And he did what with them?
+Make an Internet program?
+
+360
+00:35:33,040 --> 00:35:37,240
+As far as I know, no one has
+ever made money on the Internet.
+
+361
+00:35:37,840 --> 00:35:39,280
+It's just a bubble.
+
+362
+00:35:39,360 --> 00:35:42,240
+Google will soon be
+the most powerful company in the world.
+
+363
+00:35:43,480 --> 00:35:45,560
+Your imagination
+is running away with you.
+
+364
+00:35:46,680 --> 00:35:50,680
+I'll give you an honest appraisal.
+I've been a patent attorney for 25 years.
+
+365
+00:35:50,760 --> 00:35:54,680
+I've led patent infringement cases
+involving toilet flushes, wheels,
+
+366
+00:35:54,760 --> 00:35:56,920
+designer bags and bike valves.
+
+367
+00:35:57,640 --> 00:35:59,920
+But baking instructions
+
+368
+00:36:00,640 --> 00:36:02,720
+for computers?
+
+369
+00:36:03,320 --> 00:36:05,400
+I'd like to,
+but I lack the imagination.
+
+370
+00:36:09,560 --> 00:36:10,720
+Just let it go.
+
+371
+00:36:11,320 --> 00:36:14,000
+Go home and come up with
+another algorithm, okay?
+
+372
+00:36:15,480 --> 00:36:17,800
+-Come up with another algorithm?
+-Exactly.
+
+373
+00:36:17,880 --> 00:36:20,200
+And this time, don't tell anyone about it.
+
+374
+00:37:00,520 --> 00:37:04,040
+Google was willing to pay us
+five million dollars for our algorithm.
+
+375
+00:37:04,120 --> 00:37:06,560
+Google offer you five million
+and you don't accept?
+
+376
+00:37:07,480 --> 00:37:10,640
+We made a written offer,
+but then they rejected it.
+
+377
+00:37:54,560 --> 00:37:57,720
+-You made Google a written offer?
+-Yes, as I said.
+
+378
+00:38:02,720 --> 00:38:04,920
+Oh dear. That's a different story.
+
+379
+00:38:06,760 --> 00:38:10,160
+Okay. Let me tell you something.
+And I'll do it for free.
+
+380
+00:38:11,160 --> 00:38:13,840
+Do you know how much
+a patent lawsuit costs in America?
+
+381
+00:38:16,440 --> 00:38:17,920
+Around ten million dollars.
+
+382
+00:38:19,760 --> 00:38:24,120
+But your written offer caps the
+maximum damages at five million dollars.
+
+383
+00:38:27,640 --> 00:38:28,480
+No one…
+
+384
+00:38:29,840 --> 00:38:32,360
+No one will ever take your case.
+
+385
+00:38:35,320 --> 00:38:36,160
+I'm sorry.
+
+386
+00:39:16,760 --> 00:39:17,760
+They set us up.
+
+387
+00:39:19,280 --> 00:39:21,680
+This is so unbelievable.
+It's completely insane.
+
+388
+00:39:23,160 --> 00:39:25,480
+I don't know why
+Brian visited us in Berlin.
+
+389
+00:39:25,560 --> 00:39:29,000
+Maybe he meant it.
+Maybe he genuinely wanted to work with us.
+
+390
+00:39:29,080 --> 00:39:33,640
+But it doesn't matter, in the end.
+They have our offer, and we're screwed.
+
+391
+00:39:33,720 --> 00:39:36,880
+-If we go to America and talk to Brian...
+-Wake up!
+
+392
+00:39:38,240 --> 00:39:39,400
+It's over.
+
+393
+00:39:41,520 --> 00:39:43,160
+They won't talk to us anymore.
+
+394
+00:39:47,960 --> 00:39:52,480
+The last time they spoke to us was when
+their patent lawyers were in our office.
+
+395
+00:39:52,560 --> 00:39:54,080
+Remember what they told us then?
+
+396
+00:39:58,320 --> 00:40:01,200
+And you know what? They're right.
+There's nothing we can do.
+
+397
+00:40:01,280 --> 00:40:03,840
+It's fucking Google, man.
+They're better than us.
+
+398
+00:40:03,920 --> 00:40:07,840
+-You promised me we wouldn't give up.
+-That's not fair. I tried everything.
+
+399
+00:40:08,360 --> 00:40:11,080
+-Then come to America with me.
+-Do you have the ten million?
+
+400
+00:40:12,720 --> 00:40:14,480
+Do you have the ten million dollars?
+
+401
+00:42:06,560 --> 00:42:07,400
+Juri?
+
+402
+00:42:26,000 --> 00:42:29,920
+The University of the Arts has created
+a professorship for Transmedia Design.
+
+403
+00:42:34,880 --> 00:42:36,600
+At first, I wasn't interested but…
+
+404
+00:42:37,720 --> 00:42:39,000
+I applied anyway.
+
+405
+00:42:41,240 --> 00:42:42,080
+When?
+
+406
+00:42:44,240 --> 00:42:45,360
+A few weeks ago.
+
+407
+00:42:46,720 --> 00:42:47,800
+And they hired me.
+
+408
+00:42:56,560 --> 00:42:58,080
+It's a done deal, then.
+
+409
+00:43:04,920 --> 00:43:05,760
+Well...
+
+410
+00:43:13,320 --> 00:43:16,400
+The captain leaves the sinking ship first
+to save his own skin.
+
+411
+00:43:16,480 --> 00:43:17,800
+The ship has already sunk.
+
+412
+00:43:19,840 --> 00:43:21,320
+The ship sank long ago.
+
+413
+00:43:23,280 --> 00:43:27,000
+And frankly, it wasn't me
+who started the scuttling of the ship.
+
+414
+00:43:29,000 --> 00:43:30,000
+That was you.
+
+415
+00:44:03,680 --> 00:44:04,520
+Juri?
+
+416
+00:44:06,400 --> 00:44:07,320
+Are you there?
+
+417
+00:44:08,960 --> 00:44:10,400
+Juri, are you home?
+
+418
+00:44:20,680 --> 00:44:21,760
+What do you want?
+
+419
+00:44:24,120 --> 00:44:25,720
+You can't just walk away.
+
+420
+00:44:26,400 --> 00:44:28,440
+You want to talk to me
+about walking away.
+
+421
+00:44:28,960 --> 00:44:30,520
+Is that still what it's about?
+
+422
+00:44:35,000 --> 00:44:37,640
+-Is that why you bailed?
+-No, not because of that.
+
+423
+00:44:38,640 --> 00:44:41,200
+But I won't let some lawyer
+call me a criminal.
+
+424
+00:44:41,280 --> 00:44:44,520
+I'm not. And I'm not going
+through that a second time.
+
+425
+00:44:44,600 --> 00:44:48,320
+I'm not going to America just so
+they can call me a mentally ill criminal.
+
+426
+00:44:53,800 --> 00:44:54,640
+What's that?
+
+427
+00:44:56,680 --> 00:44:57,840
+Two kebabs.
+
+428
+00:44:59,800 --> 00:45:01,240
+You didn't bring those from Berlin.
+
+429
+00:45:02,120 --> 00:45:03,000
+I did.
+
+430
+00:45:21,680 --> 00:45:24,160
+They're cold now, of course but
+
+431
+00:45:25,320 --> 00:45:26,360
+I thought…
+
+432
+00:45:28,160 --> 00:45:29,600
+It's the thought that counts.
+
+433
+00:45:48,080 --> 00:45:49,320
+Do you remember Connor?
+
+434
+00:45:53,280 --> 00:45:55,160
+1995. The party in the desert.
+
+435
+00:45:55,240 --> 00:45:57,240
+That short, Irish guy
+who did lots of drugs.
+
+436
+00:45:58,840 --> 00:45:59,680
+No?
+
+437
+00:46:01,880 --> 00:46:05,960
+Connor was an IT student in Dublin
+doing an internship at Silicon Graphics.
+
+438
+00:46:06,640 --> 00:46:09,280
+And he liked it so much
+he just decided to stay.
+
+439
+00:46:10,320 --> 00:46:13,280
+One day, I saw Connor again.
+In a picture in a magazine.
+
+440
+00:46:13,960 --> 00:46:16,760
+He's now on a team attempting
+the first private space mission.
+
+441
+00:46:25,480 --> 00:46:27,280
+I wasn't even jealous.
+
+442
+00:46:28,480 --> 00:46:31,040
+I was just sad and incredibly angry.
+
+443
+00:46:32,600 --> 00:46:34,760
+The fact we didn't succeed, fine.
+
+444
+00:46:35,440 --> 00:46:37,000
+But you just leaving…
+
+445
+00:46:43,600 --> 00:46:44,520
+I'm sorry.
+
+446
+00:46:49,960 --> 00:46:51,400
+After you, Schmölders left.
+
+447
+00:46:52,680 --> 00:46:54,920
+Then Bernd. Then Dos.
+
+448
+00:46:56,760 --> 00:46:58,160
+And finally, Alex too.
+
+449
+00:47:01,080 --> 00:47:02,960
+Are you still in touch with anyone?
+
+450
+00:47:08,600 --> 00:47:11,160
+At some point,
+I decided to fly to California.
+
+451
+00:47:22,680 --> 00:47:26,200
+Sitting in the plane,
+in the back of the seat in front,
+
+452
+00:47:26,280 --> 00:47:29,200
+they had these little screens
+so you could follow the flight path.
+
+453
+00:47:29,280 --> 00:47:31,720
+Oh, fuck. They looked like shit.
+
+454
+00:47:33,280 --> 00:47:36,880
+Really, they looked so bad.
+You could have programmed it better.
+
+455
+00:47:41,640 --> 00:47:46,920
+And that's when I had a panic attack
+and they had to carry me out of the plane.
+
+456
+00:47:48,560 --> 00:47:49,560
+Holy shit.
+
+457
+00:47:51,200 --> 00:47:53,960
+-I didn't know.
+-How could you have known?
+
+458
+00:47:57,760 --> 00:47:58,800
+True.
+
+459
+00:48:01,920 --> 00:48:06,400
+People always say
+they know where they were
+
+460
+00:48:06,480 --> 00:48:10,080
+and what they were doing
+when the World Trade Center collapsed.
+
+461
+00:48:10,160 --> 00:48:12,080
+Or when Lady Di died.
+
+462
+00:48:12,160 --> 00:48:14,160
+I have no clue where I was then.
+
+463
+00:48:14,240 --> 00:48:17,600
+But I remember exactly what I was doing
+when Google Earth came out.
+
+464
+00:48:20,200 --> 00:48:22,600
+Der Spiegel published a multi-page article
+
+465
+00:48:22,680 --> 00:48:25,600
+celebrating Google Earth
+as an absolute sensation.
+
+466
+00:48:27,520 --> 00:48:28,760
+The unbelievable thing was
+
+467
+00:48:30,000 --> 00:48:34,280
+that ten years before, Der Spiegel had
+written the exact same article about us.
+
+468
+00:48:35,560 --> 00:48:38,840
+I was so incensed that I called them.
+
+469
+00:48:38,920 --> 00:48:41,520
+I made the editor go down to the archive
+
+470
+00:48:41,600 --> 00:48:44,320
+and read the old article to me
+over the phone.
+
+471
+00:48:45,240 --> 00:48:46,600
+They just forgot about us.
+
+472
+00:48:54,360 --> 00:48:58,600
+History simply erased us,
+as if Terra Vision had never existed.
+
+473
+00:49:07,360 --> 00:49:08,920
+Why did you take it up again?
+
+474
+00:49:10,080 --> 00:49:12,120
+Why did you contact that firm?
+
+475
+00:49:18,720 --> 00:49:20,720
+We could have fought Google, back then.
+
+476
+00:49:21,600 --> 00:49:24,080
+I know, we had
+virtually no chance at all, but…
+
+477
+00:49:26,080 --> 00:49:27,560
+you'd have done it anyway.
+
+478
+00:49:32,640 --> 00:49:34,680
+For years, I tried to convince myself
+
+479
+00:49:36,160 --> 00:49:41,320
+that I don't owe you anything,
+that I did everything possible, but…
+
+480
+00:49:45,960 --> 00:49:47,000
+But that's not true.
+
+481
+00:49:53,200 --> 00:49:55,440
+I only realized when Julia left me.
+
+482
+00:50:04,520 --> 00:50:08,360
+The night she moved out,
+I googled American law firms.
+
+483
+00:50:18,360 --> 00:50:20,960
+-Are these all yours?
+-My father's.
+
+484
+00:50:22,040 --> 00:50:23,400
+For high diving, right?
+
+485
+00:50:24,480 --> 00:50:25,760
+Yes, pretty much.
+
+486
+00:50:27,320 --> 00:50:29,440
+I wanted to do it too,
+but I was too afraid.
+
+487
+00:50:32,960 --> 00:50:34,120
+Afraid of flying?
+
+488
+00:50:43,000 --> 00:50:44,360
+Is that tower still there?
+
+489
+00:50:45,480 --> 00:50:46,800
+Yeah, I think so.
+
+490
+00:50:55,040 --> 00:50:56,440
+Forget it.
+
+491
+00:51:03,480 --> 00:51:04,320
+Come on.
+
+492
+00:51:05,240 --> 00:51:06,520
+Take your clothes off.
+
+493
+00:51:22,120 --> 00:51:24,400
+Don't you dare push me
+or I'll go back down.
+
+494
+00:51:24,480 --> 00:51:27,920
+-I won't.
+-Don't touch me, okay?
+
+495
+00:52:41,560 --> 00:52:42,400
+Three,
+
+496
+00:52:43,440 --> 00:52:46,080
+two, one.
+
+497
+00:57:31,040 --> 00:57:34,480
+Subtitle translation by
+Michele Jochem Yunus
+
