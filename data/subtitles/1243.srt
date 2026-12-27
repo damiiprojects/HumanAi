@@ -1,0 +1,3620 @@
+﻿1
+00:00:01,084 --> 00:00:02,544
+NARRATOR: Previously on Boston Legal...
+
+2
+00:00:02,627 --> 00:00:04,087
+I slept with Alan Shore. How objective can he--
+
+3
+00:00:04,170 --> 00:00:06,756
+You also slept with me. Do you ever think that might be part of the problem?
+
+4
+00:00:06,840 --> 00:00:10,010
+You're a very good lawyer. But not good enough. We're letting you go.
+
+5
+00:00:10,093 --> 00:00:12,137
+Judge Marcia Hooper was found murdered last night.
+
+6
+00:00:12,220 --> 00:00:14,597
+-We were having an affair. -You're the man giving representation
+
+7
+00:00:14,681 --> 00:00:16,725
+to the person who murdered my wife.
+
+8
+00:00:16,808 --> 00:00:18,560
+LINCOLN: He's a nasty little man.
+
+9
+00:00:18,643 --> 00:00:20,520
+He made her get that restraining order against me.
+
+10
+00:00:20,603 --> 00:00:22,022
+He made her do it.
+
+11
+00:00:22,105 --> 00:00:24,691
+Scott Little's father is on the prosecution's witness list.
+
+12
+00:00:24,774 --> 00:00:27,360
+This is a pathetic attempt to be relevant in your son's life.
+
+13
+00:00:27,444 --> 00:00:29,154
+How could you give testimony against him?
+
+14
+00:00:29,237 --> 00:00:30,155
+I'm not. At least not on the murder.
+
+15
+00:00:37,454 --> 00:00:41,499
+Gracie Jane reporting to you live from Boston with goosebumps.
+
+16
+00:00:41,583 --> 00:00:43,334
+Tomorrow it happens.
+
+17
+00:00:43,418 --> 00:00:47,714
+That low-life, adultering, judge-murdering defendant Scott Little,
+
+18
+00:00:47,797 --> 00:00:50,175
+who of course gets the presumption of innocence,
+
+19
+00:00:50,258 --> 00:00:53,511
+goes on trial, and yours truly is here to cover it.
+
+20
+00:00:53,595 --> 00:00:57,182
+And I will be right here, lapping it up like a Saint Bernard.
+
+21
+00:00:57,265 --> 00:01:00,226
+Am I panting too loudly? (pants)
+
+22
+00:01:01,770 --> 00:01:02,604
+Denny, there's a--
+
+23
+00:01:05,273 --> 00:01:06,608
+Why are you in your bathrobe?
+
+24
+00:01:06,691 --> 00:01:07,734
+I just had a massage.
+
+25
+00:01:08,818 --> 00:01:11,071
+Uh, why are you holding your briefcase?
+
+26
+00:01:11,154 --> 00:01:13,323
+My checkbook's in it. I needed to pay the masseuse.
+
+27
+00:01:15,283 --> 00:01:16,826
+-Who is that under there? -What?
+
+28
+00:01:16,910 --> 00:01:19,329
+-Where? -Whoever's under there, come out.
+
+29
+00:01:19,412 --> 00:01:21,539
+-BETHANY: Go away! -I'm not going away.
+
+30
+00:01:21,623 --> 00:01:22,665
+Come out now.
+
+31
+00:01:27,087 --> 00:01:28,797
+I was doing nothing untoward.
+
+32
+00:01:29,130 --> 00:01:31,633
+I was just hiding because I didn't want to be seen in a room with him
+
+33
+00:01:31,716 --> 00:01:33,051
+while he's dressed in a bathrobe.
+
+34
+00:01:33,134 --> 00:01:36,805
+So better to be seen under the bathrobe.
+
+35
+00:01:37,138 --> 00:01:38,640
+Who are you, Columbo?
+
+36
+00:01:40,558 --> 00:01:41,518
+Gracie Jane.
+
+37
+00:01:42,227 --> 00:01:45,105
+-What about her? -She's contaminating the jury pool.
+
+38
+00:01:45,605 --> 00:01:47,774
+Anything you can do to shut her up?
+
+39
+00:01:49,943 --> 00:01:51,778
+Delighted to see you again.
+
+40
+00:01:51,861 --> 00:01:54,781
+Don't you be sarcastic with me, you snoot.
+
+41
+00:01:56,866 --> 00:01:57,700
+(door closes)
+
+42
+00:01:58,535 --> 00:01:59,994
+My reputation's ruined.
+
+43
+00:02:02,622 --> 00:02:05,375
+(rock music playing)
+
+44
+00:02:09,337 --> 00:02:12,549
+You know, uh, this is the big third date.
+
+45
+00:02:12,632 --> 00:02:13,466
+Mm.
+
+46
+00:02:13,550 --> 00:02:14,676
+The kiss date.
+
+47
+00:02:15,552 --> 00:02:18,721
+In modern times, some might say the consummate date.
+
+48
+00:02:20,598 --> 00:02:22,142
+Yeah, uh, Zach,
+
+49
+00:02:22,851 --> 00:02:25,019
+there's something you need to know about me.
+
+50
+00:02:25,436 --> 00:02:28,815
+What's there to know, you beautiful, funny lawyer?
+
+51
+00:02:28,898 --> 00:02:31,442
+I'm a lawyer at Crane, Poole & Schmidt.
+
+52
+00:02:32,777 --> 00:02:33,987
+Why do I know that name?
+
+53
+00:02:34,070 --> 00:02:36,573
+You know it because we represent Scott Little.
+
+54
+00:02:37,073 --> 00:02:38,116
+You represent Scott?
+
+55
+00:02:38,449 --> 00:02:41,870
+I do, along with Jeffrey Coho, who you've met.
+
+56
+00:02:43,746 --> 00:02:44,789
+So all this time...
+
+57
+00:02:47,041 --> 00:02:49,294
+-How dare you? -Don't lecture me.
+
+58
+00:02:49,377 --> 00:02:51,921
+The only reason Scott Little is going on trial
+
+59
+00:02:52,005 --> 00:02:55,216
+is because his own doctor sold him out to the police.
+
+60
+00:02:56,467 --> 00:02:58,803
+You've also revealed a few choice little nuggets to me that--
+
+61
+00:02:58,887 --> 00:03:00,305
+I've told you nothing.
+
+62
+00:03:00,638 --> 00:03:01,514
+Zach...
+
+63
+00:03:02,515 --> 00:03:03,850
+you're a chatty little guy.
+
+64
+00:03:05,935 --> 00:03:07,604
+I will make a deal with you right now.
+
+65
+00:03:08,062 --> 00:03:10,773
+Tell me the rest of the story, let me look at Scott's medical records,
+
+66
+00:03:11,232 --> 00:03:13,443
+maybe give me a glance at Judge Hooper's as well,
+
+67
+00:03:13,902 --> 00:03:16,738
+and I promise Jeffrey won't shred you on the stand like a piece of linguini.
+
+68
+00:03:17,864 --> 00:03:19,741
+Let me tell you something about me, lady.
+
+69
+00:03:19,824 --> 00:03:22,035
+(laughs) Yeah, you've kissed Gina Gershon.
+
+70
+00:03:22,118 --> 00:03:23,953
+I will not be blackmailed.
+
+71
+00:03:24,495 --> 00:03:27,540
+Even if I were inclined to let you see those medical records,
+
+72
+00:03:27,624 --> 00:03:29,083
+which I most certainly am not,
+
+73
+00:03:29,167 --> 00:03:31,252
+I am bound by doctor-patient privilege.
+
+74
+00:03:31,336 --> 00:03:33,213
+-Oh, now you're bound? -Yes!
+
+75
+00:03:33,296 --> 00:03:36,424
+It was my duty to reveal the other because a human life was in danger,
+
+76
+00:03:36,507 --> 00:03:38,593
+you treacherous vixen!
+
+77
+00:03:39,427 --> 00:03:40,511
+(sighs)
+
+78
+00:03:40,970 --> 00:03:43,389
+You've made a big mistake making an enemy of me.
+
+79
+00:03:44,974 --> 00:03:48,311
+Hey, I am not paying for this. (scoffs)
+
+80
+00:03:50,480 --> 00:03:52,106
+I will bury you.
+
+81
+00:03:54,234 --> 00:03:57,695
+(theme music playing)
+
+82
+00:03:57,779 --> 00:03:59,155
+♪ Uh-huh ♪
+
+83
+00:04:01,950 --> 00:04:03,159
+♪ All right ♪
+
+84
+00:04:04,994 --> 00:04:06,371
+♪ Come on ♪
+
+85
+00:04:09,249 --> 00:04:11,167
+♪ Come on, all right ♪
+
+86
+00:04:11,501 --> 00:04:12,794
+♪ Well, yeah ♪
+
+87
+00:04:15,255 --> 00:04:16,381
+♪ Well, yeah ♪
+
+88
+00:04:16,714 --> 00:04:17,799
+In there.
+
+89
+00:04:22,220 --> 00:04:23,596
+♪ Outlaw ♪
+
+90
+00:04:24,013 --> 00:04:26,224
+ALAN: Jerry, you have got to calm down.
+
+91
+00:04:26,307 --> 00:04:27,934
+I can't help you while you're in this state.
+
+92
+00:04:29,936 --> 00:04:30,979
+-Jerry... -(hoots)
+
+93
+00:04:31,062 --> 00:04:33,231
+Goodness, I've never heard that sound before.
+
+94
+00:04:33,314 --> 00:04:34,482
+I've been sued.
+
+95
+00:04:35,066 --> 00:04:36,526
+Oh, I thought I could handle it.
+
+96
+00:04:37,026 --> 00:04:39,737
+We were in the process of effecting a mutually acceptable settlement,
+
+97
+00:04:39,821 --> 00:04:42,448
+when suddenly he got himself a new, aggressive, awful,
+
+98
+00:04:42,532 --> 00:04:44,575
+androgynous woman lawyer!
+
+99
+00:04:44,659 --> 00:04:47,620
+Now he wants a million dollars! (hoots)
+
+100
+00:04:47,704 --> 00:04:49,330
+Jerry, what have you been sued for?
+
+101
+00:04:50,581 --> 00:04:52,000
+One of my attorneys...
+
+102
+00:04:53,710 --> 00:04:56,254
+As you know, I've been building my own quiet, little firm.
+
+103
+00:04:56,337 --> 00:04:58,840
+(inhales sharply) One of my attorneys, I terminated him,
+
+104
+00:04:58,923 --> 00:05:00,133
+which I'm entitled to do.
+
+105
+00:05:00,216 --> 00:05:02,927
+It's at-will employment, my will being dispositive.
+
+106
+00:05:03,011 --> 00:05:07,265
+And then he filed a claim like a snively, horrible man!
+
+107
+00:05:07,348 --> 00:05:08,391
+What did you fire him for?
+
+108
+00:05:09,267 --> 00:05:12,979
+He turned out to be a Scientologist, full-blown!
+
+109
+00:05:13,062 --> 00:05:16,482
+Jerry, we do have a little thing called freedom of religion.
+
+110
+00:05:16,566 --> 00:05:18,985
+Oh, I know that, but why should I have to work with one?
+
+111
+00:05:19,319 --> 00:05:21,863
+I don't like this Scientology business.
+
+112
+00:05:22,280 --> 00:05:23,448
+Yuck, yuck, yuck!
+
+113
+00:05:23,906 --> 00:05:26,909
+(blues music playing)
+
+114
+00:05:33,166 --> 00:05:34,584
+-Brad. -Sally?
+
+115
+00:05:36,210 --> 00:05:37,128
+You look incredible.
+
+116
+00:05:37,211 --> 00:05:38,713
+-I know. -(Jerry hoots)
+
+117
+00:05:39,756 --> 00:05:42,216
+-Sally. -It's her, androgo-woman.
+
+118
+00:05:42,550 --> 00:05:44,135
+-How you doing, old man? -(Jerry hoots)
+
+119
+00:05:44,218 --> 00:05:46,262
+-This is opposing counsel? -(hoots)
+
+120
+00:05:54,270 --> 00:05:57,273
+(dramatic music playing)
+
+121
+00:06:10,411 --> 00:06:11,245
+You ready?
+
+122
+00:06:12,622 --> 00:06:14,707
+-Yep. (exhales sharply) -Look at me.
+
+123
+00:06:17,794 --> 00:06:18,628
+(sighs)
+
+124
+00:06:18,711 --> 00:06:21,422
+I can probably get us out of this right now with murder two,
+
+125
+00:06:21,839 --> 00:06:22,965
+8 to 12 years.
+
+126
+00:06:25,051 --> 00:06:26,427
+No.
+
+127
+00:06:26,511 --> 00:06:29,222
+Murder one means life.
+
+128
+00:06:31,474 --> 00:06:32,475
+Are we going to lose?
+
+129
+00:06:33,267 --> 00:06:34,143
+We may.
+
+130
+00:06:36,062 --> 00:06:37,063
+(sighs)
+
+131
+00:06:38,439 --> 00:06:40,066
+I didn't kill her, Mr. Coho,
+
+132
+00:06:40,900 --> 00:06:43,403
+and I'm not accepting any plea that says I did.
+
+133
+00:06:46,030 --> 00:06:47,949
+Okay, let's go.
+
+134
+00:06:52,161 --> 00:06:54,247
+(intense music playing)
+
+135
+00:06:54,330 --> 00:06:56,332
+(indistinct chattering)
+
+136
+00:07:01,295 --> 00:07:04,215
+-Oh, my God. -Stay tight. No comment.
+
+137
+00:07:05,049 --> 00:07:05,883
+Okay.
+
+138
+00:07:06,592 --> 00:07:09,554
+-MALE REPORTER: There they are! -(overlapping dialog)
+
+139
+00:07:10,638 --> 00:07:13,516
+(camera shutters clicking)
+
+140
+00:07:14,392 --> 00:07:15,852
+HARVEY LEVIN: Mr. Coho, one quick question.
+
+141
+00:07:15,935 --> 00:07:19,522
+Rikki Klieman. Scott, is your father going to testify for or against you?
+
+142
+00:07:19,605 --> 00:07:21,149
+Jeffrey, Joan Rivers. Who are you wearing?
+
+143
+00:07:31,367 --> 00:07:34,036
+-What are you planning to say? -Get out of my way, Barbara.
+
+144
+00:07:34,120 --> 00:07:36,080
+-This is your own son. -You would never let him be my son.
+
+145
+00:07:36,164 --> 00:07:37,540
+You are gonna give testimony against your own son
+
+146
+00:07:37,623 --> 00:07:39,167
+-just to get back at me! -DENISE: Barbara!
+
+147
+00:07:40,793 --> 00:07:42,170
+(whispers) I will not let you get away with this.
+
+148
+00:07:42,253 --> 00:07:43,087
+Barbara.
+
+149
+00:07:43,880 --> 00:07:46,591
+(overlapping dialog continues)
+
+150
+00:07:49,051 --> 00:07:52,013
+-I really, really apologize. -You apologize?
+
+151
+00:07:52,096 --> 00:07:55,183
+I didn't tell her anything that would compromise your case, I don't think.
+
+152
+00:07:55,266 --> 00:07:58,102
+You compromised yourself, which will compromise our case.
+
+153
+00:07:58,186 --> 00:08:00,521
+I really, really apologize.
+
+154
+00:08:00,605 --> 00:08:03,232
+Look, I promise I will be the best witness you've ever had.
+
+155
+00:08:04,400 --> 00:08:06,068
+The driveway was a crushed gravel.
+
+156
+00:08:06,152 --> 00:08:08,154
+We were able to lift various tire tracks,
+
+157
+00:08:08,237 --> 00:08:10,656
+all of which belonged to the defendant's car,
+
+158
+00:08:10,740 --> 00:08:12,366
+the victim's and the victim's husband. Nobody else.
+
+159
+00:08:12,700 --> 00:08:15,077
+WINANT: And, uh, what evidence did you find in the house?
+
+160
+00:08:15,161 --> 00:08:16,871
+The only prints inside the house were Mr. Hooper's,
+
+161
+00:08:16,954 --> 00:08:19,373
+none of the defendant, which is odd, since he was there.
+
+162
+00:08:20,041 --> 00:08:21,417
+No prints of the victim even.
+
+163
+00:08:21,501 --> 00:08:22,585
+What did that tell you?
+
+164
+00:08:22,668 --> 00:08:24,879
+That someone was meticulous in wiping away the evidence.
+
+165
+00:08:24,962 --> 00:08:27,507
+Even the body had been wiped with what appeared to be a towelette.
+
+166
+00:08:28,257 --> 00:08:30,134
+Any evidence at all on the body?
+
+167
+00:08:30,218 --> 00:08:33,888
+Microscopic traces of his semen and oil secretions.
+
+168
+00:08:34,514 --> 00:08:36,641
+-The defendant's? -And nobody else.
+
+169
+00:08:37,892 --> 00:08:40,937
+How did you first learn that my client was in the house that night?
+
+170
+00:08:41,395 --> 00:08:42,230
+He told us.
+
+171
+00:08:42,313 --> 00:08:43,606
+DENISE: He came to you on his own
+
+172
+00:08:43,689 --> 00:08:45,483
+-to volunteer the information. -Yes.
+
+173
+00:08:45,816 --> 00:08:48,110
+And other than Scott Little being in the house that night,
+
+174
+00:08:48,194 --> 00:08:50,530
+you have no evidence, physical or otherwise,
+
+175
+00:08:50,613 --> 00:08:52,406
+connecting him to the crime, do you?
+
+176
+00:08:52,490 --> 00:08:55,201
+We have a video of him confessing to his therapist
+
+177
+00:08:55,284 --> 00:08:56,369
+that he had dreams of killing her.
+
+178
+00:08:56,452 --> 00:08:57,620
+DENISE: Yes, of course, the video.
+
+179
+00:08:57,703 --> 00:09:00,164
+Once you saw that, Scott Little was your man, wasn't he?
+
+180
+00:09:00,248 --> 00:09:02,124
+-He was the main suspect. -The main suspect?
+
+181
+00:09:02,208 --> 00:09:04,794
+-Who were the other suspects? -He was the only viable one.
+
+182
+00:09:04,877 --> 00:09:07,380
+Who were the others who turned out to be nonviable?
+
+183
+00:09:07,463 --> 00:09:09,382
+He was the only one we considered seriously.
+
+184
+00:09:09,465 --> 00:09:12,677
+He was the only one you considered at all, wasn't he?
+
+185
+00:09:12,760 --> 00:09:15,846
+Because once you saw that video, it was case closed.
+
+186
+00:09:16,305 --> 00:09:18,182
+Because if a person dreams
+
+187
+00:09:18,266 --> 00:09:21,018
+or harbors fantasies of killing somebody,
+
+188
+00:09:21,102 --> 00:09:23,229
+well, that's foolproof evidence. Case closed.
+
+189
+00:09:23,312 --> 00:09:24,730
+-Objection! -Sustained.
+
+190
+00:09:24,814 --> 00:09:26,232
+We have more than the suspect's dreams of killing her.
+
+191
+00:09:26,524 --> 00:09:27,900
+He was in the house the night of the murder.
+
+192
+00:09:27,984 --> 00:09:30,152
+-But he left before the murder. -We don't know that.
+
+193
+00:09:30,236 --> 00:09:32,613
+The coroner stated that after Mrs. Hooper was hit on the head
+
+194
+00:09:32,697 --> 00:09:33,781
+she likely died within minutes.
+
+195
+00:09:34,115 --> 00:09:36,826
+The time of death was between 10:15 and 10:30,
+
+196
+00:09:36,909 --> 00:09:40,288
+but Scott Little was at home in his house by 9:30.
+
+197
+00:09:40,621 --> 00:09:43,082
+-According to his mother. -Can you refute the mother?
+
+198
+00:09:43,457 --> 00:09:46,711
+Can you prove that he was in the house after 9:00?
+
+199
+00:09:46,794 --> 00:09:48,421
+-No, but I don't need-- -Thank you, detective.
+
+200
+00:09:48,504 --> 00:09:51,465
+Now Mrs. Hooper was having other affairs, wasn't she?
+
+201
+00:09:51,549 --> 00:09:54,468
+She wasn't committing adultery only with Scott Little?
+
+202
+00:09:54,552 --> 00:09:56,554
+-She was seeing two other men. -That you knew of.
+
+203
+00:09:56,637 --> 00:09:58,806
+Both of whom had verified alibis.
+
+204
+00:09:58,889 --> 00:10:02,059
+Can you prove that these were the only two other men
+
+205
+00:10:02,143 --> 00:10:03,227
+that Mrs. Hooper was seeing?
+
+206
+00:10:03,561 --> 00:10:05,605
+Can I prove it? No.
+
+207
+00:10:06,522 --> 00:10:08,441
+Thank you, detective. Nothing further.
+
+208
+00:10:09,859 --> 00:10:12,862
+Mr. Winant, I think we'll break here
+
+209
+00:10:12,945 --> 00:10:15,072
+and resume again tomorrow with your next witness.
+
+210
+00:10:15,156 --> 00:10:16,282
+Mr. Winant, who do you call?
+
+211
+00:10:16,699 --> 00:10:18,826
+The prosecution calls Judge Brian Hooper.
+
+212
+00:10:18,909 --> 00:10:20,911
+(dramatic music playing)
+
+213
+00:10:24,582 --> 00:10:25,791
+$1 million?
+
+214
+00:10:25,875 --> 00:10:27,084
+The job paid three and a quarter.
+
+215
+00:10:27,168 --> 00:10:30,046
+When prospective employers ask him why he was fired, he's--
+
+216
+00:10:30,129 --> 00:10:32,757
+(laughs) We're not gonna give you a million dollars, Sally.
+
+217
+00:10:32,840 --> 00:10:34,091
+Then I guess we go to court.
+
+218
+00:10:34,884 --> 00:10:40,014
+Since the day you left, I've longed to go head-to-head.
+
+219
+00:10:40,097 --> 00:10:42,058
+(breathes deeply) You can't win this, Alan.
+
+220
+00:10:42,141 --> 00:10:44,352
+Freedom of religion, it's one of the biggies.
+
+221
+00:10:45,811 --> 00:10:47,855
+I suppose we could wager.
+
+222
+00:10:49,106 --> 00:10:52,360
+Loser has to slather the winner in maple syrup
+
+223
+00:10:52,443 --> 00:10:53,778
+and then lick it off.
+
+224
+00:10:54,236 --> 00:10:57,365
+Winner gets to slather the loser with maple syrup
+
+225
+00:10:57,448 --> 00:10:58,282
+and then...
+
+226
+00:10:59,325 --> 00:11:00,368
+lick it off.
+
+227
+00:11:03,412 --> 00:11:04,789
+I'll see you in court.
+
+228
+00:11:10,378 --> 00:11:11,712
+-Brad. -Sally.
+
+229
+00:11:12,004 --> 00:11:13,214
+It's really nice to see you again.
+
+230
+00:11:13,297 --> 00:11:14,882
+Would you like to grab some dinner sometime,
+
+231
+00:11:15,216 --> 00:11:16,801
+-catch up? -I was never behind.
+
+232
+00:11:17,343 --> 00:11:18,719
+I'm not the same girl you went out with, Brad.
+
+233
+00:11:18,803 --> 00:11:20,680
+I'd love to get to know the new girl.
+
+234
+00:11:20,763 --> 00:11:22,014
+(whispers) I think he's making his move.
+
+235
+00:11:23,432 --> 00:11:24,433
+(sighs)
+
+236
+00:11:30,398 --> 00:11:31,232
+I used to date that woman.
+
+237
+00:11:31,315 --> 00:11:32,900
+That gives me the first right to re-date her.
+
+238
+00:11:33,192 --> 00:11:34,068
+I see.
+
+239
+00:11:34,151 --> 00:11:35,611
+Well, since we're playing by high school rules,
+
+240
+00:11:35,695 --> 00:11:36,862
+I dated her after you did.
+
+241
+00:11:36,946 --> 00:11:40,408
+No, you had a prurient affair with her when she was on the rebound from me,
+
+242
+00:11:40,491 --> 00:11:41,701
+and that doesn't count.
+
+243
+00:11:41,784 --> 00:11:43,661
+What do you want to do, wrestle me for her?
+
+244
+00:11:44,662 --> 00:11:45,830
+Hands off my ex-girl.
+
+245
+00:11:45,913 --> 00:11:49,417
+(blues music playing)
+
+246
+00:11:53,129 --> 00:11:54,255
+(chuckles)
+
+247
+00:11:54,338 --> 00:11:56,340
+(toilet flushes)
+
+248
+00:12:01,679 --> 00:12:03,764
+Hands, how's it going?
+
+249
+00:12:03,848 --> 00:12:04,682
+Fine.
+
+250
+00:12:06,642 --> 00:12:09,270
+-I prefer to be called "Jerry." -Of course you do.
+
+251
+00:12:11,188 --> 00:12:13,190
+-And may I ask you a question? -Mm.
+
+252
+00:12:13,274 --> 00:12:15,317
+Well, this may be the mad cow speaking,
+
+253
+00:12:15,401 --> 00:12:17,528
+but didn't we fire you?
+
+254
+00:12:18,529 --> 00:12:21,907
+I left under unfortunate circumstances.
+
+255
+00:12:21,991 --> 00:12:24,535
+Oh, well, not to worry.
+
+256
+00:12:24,618 --> 00:12:26,537
+Actually, it caused me a lot of worry, Mr. Crane.
+
+257
+00:12:27,246 --> 00:12:30,040
+But now I've managed to reestablish myself.
+
+258
+00:12:30,124 --> 00:12:32,585
+-I've started my own firm. -Oh, there you go.
+
+259
+00:12:32,668 --> 00:12:35,337
+But now I've totally blown it. I've lost it all, so not to worry.
+
+260
+00:12:35,421 --> 00:12:38,549
+Jerry, you're not gonna lose your firm.
+
+261
+00:12:38,632 --> 00:12:39,800
+Of course I am, Alan.
+
+262
+00:12:39,884 --> 00:12:41,677
+I fired a man because of his religion.
+
+263
+00:12:42,011 --> 00:12:43,679
+I went to three lawyers before you,
+
+264
+00:12:43,763 --> 00:12:46,223
+because I so didn't want to bother you again,
+
+265
+00:12:46,307 --> 00:12:48,601
+and they all told me I can't win.
+
+266
+00:12:51,729 --> 00:12:53,355
+You're not gonna lose your firm.
+
+267
+00:12:53,439 --> 00:12:56,609
+(dramatic music playing)
+
+268
+00:13:08,829 --> 00:13:11,165
+He never had a problem with my work. Just the opposite.
+
+269
+00:13:11,248 --> 00:13:12,458
+He told me I could make partner.
+
+270
+00:13:12,917 --> 00:13:15,669
+-Then suddenly, he fired me. -Did he give you a reason?
+
+271
+00:13:15,753 --> 00:13:17,254
+He said my being a Scientologist
+
+272
+00:13:17,338 --> 00:13:20,257
+wasn't commensurate with the image he wanted his law firm to project.
+
+273
+00:13:20,591 --> 00:13:23,093
+He called my religion "yuck." Your exact words.
+
+274
+00:13:23,636 --> 00:13:26,222
+Mr. Karnes, he claims you were outspoken about your religion.
+
+275
+00:13:26,555 --> 00:13:28,474
+That's not true. I talked about it.
+
+276
+00:13:28,557 --> 00:13:30,559
+I did not get on any soapbox.
+
+277
+00:13:30,643 --> 00:13:31,852
+-Talked about it in the office? -Yes,
+
+278
+00:13:31,936 --> 00:13:33,103
+but I wasn't trying to convert anyone.
+
+279
+00:13:33,187 --> 00:13:34,522
+I certainly wasn't a zealot.
+
+280
+00:13:34,855 --> 00:13:36,774
+He just had a problem with my particular faith,
+
+281
+00:13:37,191 --> 00:13:38,943
+-and he said so. -(hoots)
+
+282
+00:13:39,527 --> 00:13:40,361
+SALLY: Thank you.
+
+283
+00:13:45,282 --> 00:13:49,787
+-ALAN: Scientology was invented by... -KARNES: L. Ron Hubbard.
+
+284
+00:13:49,870 --> 00:13:52,081
+Who started out as a science fiction writer.
+
+285
+00:13:52,456 --> 00:13:56,961
+He said, and I quote, "Writing for a penny a word is ridiculous.
+
+286
+00:13:57,294 --> 00:14:00,631
+"If a man really wanted to make a million dollars,
+
+287
+00:14:00,714 --> 00:14:01,590
+he'd start his own religion."
+
+288
+00:14:01,674 --> 00:14:04,593
+You know, people like you take that quote way out of context.
+
+289
+00:14:04,677 --> 00:14:08,180
+Eh, people like me? Does that mean nonbelievers?
+
+290
+00:14:08,264 --> 00:14:09,098
+Or lawyers?
+
+291
+00:14:09,181 --> 00:14:11,016
+-Foot fetishists? -Objection.
+
+292
+00:14:11,100 --> 00:14:13,227
+Mr. Karnes, what's an engram?
+
+293
+00:14:13,310 --> 00:14:15,187
+An engram is basically a psychic scar.
+
+294
+00:14:15,521 --> 00:14:18,315
+It's the, uh, origin of illness.
+
+295
+00:14:18,399 --> 00:14:20,651
+And as I understand it,
+
+296
+00:14:20,734 --> 00:14:24,238
+uh, life, according to Scientology,
+
+297
+00:14:24,321 --> 00:14:27,741
+is all about ridding yourself of these, uh, engrams.
+
+298
+00:14:27,825 --> 00:14:31,704
+You do this by pursuing a path of enlightenment known...
+
+299
+00:14:31,787 --> 00:14:34,206
+-Uh, help me out. -The bridge to total freedom.
+
+300
+00:14:34,290 --> 00:14:37,418
+And at each stage of the bridge,
+
+301
+00:14:37,501 --> 00:14:40,421
+you are audited by a senior church member,
+
+302
+00:14:40,504 --> 00:14:44,425
+who hooks you up to some electronic device.
+
+303
+00:14:44,508 --> 00:14:45,426
+An electro-psychometer.
+
+304
+00:14:46,302 --> 00:14:47,720
+-Is it painful? -No.
+
+305
+00:14:47,803 --> 00:14:51,932
+Ah. And after you go through all the stages,
+
+306
+00:14:52,391 --> 00:14:55,853
+uh, you become an operating thetan-- Theetan?
+
+307
+00:14:55,936 --> 00:14:57,062
+-Thetan? -That's right.
+
+308
+00:14:57,521 --> 00:14:59,773
+And O.T.S, as they're called,
+
+309
+00:14:59,857 --> 00:15:02,943
+are said to be able to communicate with animals,
+
+310
+00:15:03,319 --> 00:15:05,112
+move inanimate objects,
+
+311
+00:15:05,195 --> 00:15:07,990
+leave their bodies at will.
+
+312
+00:15:08,532 --> 00:15:10,868
+-You hope to do that? -One day.
+
+313
+00:15:12,244 --> 00:15:13,329
+Are thetans immortal?
+
+314
+00:15:13,746 --> 00:15:14,872
+It's been said.
+
+315
+00:15:14,955 --> 00:15:19,001
+Well, in fact, uh, most Scientologists believe Brother Hubbard will return.
+
+316
+00:15:19,084 --> 00:15:20,836
+And Christians believe Jesus will come again.
+
+317
+00:15:20,920 --> 00:15:22,379
+-Are they all nuts? -Most.
+
+318
+00:15:23,047 --> 00:15:28,469
+Scientologists also believe that 75 million years ago
+
+319
+00:15:28,552 --> 00:15:30,429
+an evil galactic warlord--
+
+320
+00:15:30,512 --> 00:15:34,099
+And here's where I can almost taste the maple syrup--
+
+321
+00:15:34,433 --> 00:15:37,144
+An evil warlord by the name of Xenu
+
+322
+00:15:37,227 --> 00:15:40,564
+dumped 13 trillion aliens from different planets
+
+323
+00:15:40,648 --> 00:15:44,151
+into the earth's volcanoes and then vaporized them with H-bombs.
+
+324
+00:15:44,818 --> 00:15:46,195
+-You're familiar with this? -Yes.
+
+325
+00:15:46,278 --> 00:15:50,616
+And the radioactive souls of these poor, vaporized alien creatures
+
+326
+00:15:50,908 --> 00:15:53,118
+continue to enter into our bodies,
+
+327
+00:15:53,202 --> 00:15:55,120
+implanting engrams and false ideas
+
+328
+00:15:55,204 --> 00:15:57,831
+about Christ and God and psychiatry,
+
+329
+00:15:57,915 --> 00:15:59,959
+and that's why we have to purge ourselves
+
+330
+00:16:00,042 --> 00:16:03,128
+-of all of these engrams. -Yes.
+
+331
+00:16:03,212 --> 00:16:05,214
+And when one releases an engram,
+
+332
+00:16:05,297 --> 00:16:08,717
+the erasure is often accompanied by yawns or tears,
+
+333
+00:16:08,801 --> 00:16:09,927
+sweat, odor,
+
+334
+00:16:10,302 --> 00:16:13,305
+panting, urine, vomiting, and other excreta.
+
+335
+00:16:13,389 --> 00:16:14,515
+-You've heard this? -Yes.
+
+336
+00:16:14,598 --> 00:16:16,976
+So, basically, every time you piss, puke or crap,
+
+337
+00:16:17,309 --> 00:16:19,144
+uh, you're a step closer to immortality.
+
+338
+00:16:19,228 --> 00:16:20,562
+-Objection. -(farts)
+
+339
+00:16:22,481 --> 00:16:23,732
+Getting closer as I speak.
+
+340
+00:16:25,442 --> 00:16:26,402
+Objection.
+
+341
+00:16:26,485 --> 00:16:29,738
+(blues music playing)
+
+342
+00:16:31,365 --> 00:16:33,909
+Judge Brian Hooper, the husband of the victim,
+
+343
+00:16:33,993 --> 00:16:35,744
+is on the stand as we speak.
+
+344
+00:16:35,828 --> 00:16:38,080
+You'll remember he discovered the body.
+
+345
+00:16:38,163 --> 00:16:40,749
+We played his frantic 9-1-1 call for you
+
+346
+00:16:40,833 --> 00:16:43,085
+on an average of 36 times a night.
+
+347
+00:16:43,168 --> 00:16:45,004
+-It never gets old. -Hey!
+
+348
+00:16:45,421 --> 00:16:48,674
+-I'm standing here. -Well, drop dead, crime slut.
+
+349
+00:16:48,757 --> 00:16:50,718
+Take five. Ladies...
+
+350
+00:16:53,595 --> 00:16:55,681
+Denny Crane, as I live and drool.
+
+351
+00:16:55,764 --> 00:16:57,599
+Got your own TV show? Wow.
+
+352
+00:16:57,683 --> 00:17:00,686
+Yes, I do, and I don't need the likes of you, I'll tell you that.
+
+353
+00:17:00,769 --> 00:17:03,105
+Come on, Gracie. You're on this campaign to convict my client.
+
+354
+00:17:03,439 --> 00:17:04,440
+A little residual anger?
+
+355
+00:17:04,523 --> 00:17:07,818
+(chuckles) Don't flatter yourself, you big goat.
+
+356
+00:17:07,901 --> 00:17:09,695
+Come on, you and me.
+
+357
+00:17:09,778 --> 00:17:11,947
+-Ten minutes of chubby sex. -Oh!
+
+358
+00:17:13,282 --> 00:17:15,909
+Where had you been, sir, prior to coming home that night?
+
+359
+00:17:16,285 --> 00:17:17,286
+I had been out to dinner.
+
+360
+00:17:17,786 --> 00:17:20,831
+I stopped by my chambers to get some materials,
+
+361
+00:17:21,290 --> 00:17:24,334
+and I proceeded home, arriving there around 11:00.
+
+362
+00:17:24,626 --> 00:17:26,295
+Do you know the defendant Scott Little?
+
+363
+00:17:26,378 --> 00:17:28,464
+Yes, I do. He was my wife's law clerk.
+
+364
+00:17:28,756 --> 00:17:30,591
+-You know him personally? -Some.
+
+365
+00:17:31,759 --> 00:17:33,802
+He always struck me as extremely unstable.
+
+366
+00:17:34,511 --> 00:17:35,512
+(whispers) Object.
+
+367
+00:17:35,596 --> 00:17:36,680
+WINANT: You've learned that Mr. Little and your wife
+
+368
+00:17:36,764 --> 00:17:38,891
+had been carrying on an adulterous affair.
+
+369
+00:17:38,974 --> 00:17:39,808
+Yes.
+
+370
+00:17:39,892 --> 00:17:42,227
+-When did you learn this, sir? -The day of her death.
+
+371
+00:17:43,103 --> 00:17:46,774
+My therapist, who is also the defendant's therapist, informed me.
+
+372
+00:17:46,857 --> 00:17:48,400
+What occasioned your therapist to tell you this,
+
+373
+00:17:48,484 --> 00:17:51,028
+betraying Scott Little's patient confidentiality?
+
+374
+00:17:51,111 --> 00:17:53,572
+He suddenly feared Mr. Little might harm Marcia.
+
+375
+00:17:53,655 --> 00:17:55,199
+He gave me a disc.
+
+376
+00:17:55,282 --> 00:17:58,160
+It showed the defendant fantasizing about killing her.
+
+377
+00:17:59,328 --> 00:18:01,955
+He thought it was nothing more than a fantasy, but he couldn't be sure,
+
+378
+00:18:03,415 --> 00:18:04,583
+and he became concerned.
+
+379
+00:18:05,167 --> 00:18:07,294
+After you saw this disc, what did you do?
+
+380
+00:18:07,377 --> 00:18:10,089
+I called Marcia, told her of the threat.
+
+381
+00:18:10,547 --> 00:18:11,882
+We argued over the affair,
+
+382
+00:18:13,050 --> 00:18:15,594
+and we agreed to talk that night
+
+383
+00:18:16,678 --> 00:18:17,971
+when I got home.
+
+384
+00:18:19,056 --> 00:18:20,599
+(breathes deeply) But...
+
+385
+00:18:23,477 --> 00:18:25,604
+That talk obviously never took place.
+
+386
+00:18:29,608 --> 00:18:31,110
+(voice breaks) When I got home...
+
+387
+00:18:31,693 --> 00:18:33,737
+(softly sobs)
+
+388
+00:18:35,906 --> 00:18:37,116
+Um, I'm sorry.
+
+389
+00:18:37,616 --> 00:18:40,202
+-Your Honor, perhaps a short break. -(mouths word)
+
+390
+00:18:41,495 --> 00:18:42,913
+-(overlapping dialog) -JEFFREY: "A short break"?
+
+391
+00:18:42,996 --> 00:18:44,832
+He wants to give the jury time to absorb the testimony.
+
+392
+00:18:45,249 --> 00:18:47,835
+-I don't think we should cross him. -We have to cross him, Denise.
+
+393
+00:18:47,918 --> 00:18:49,378
+This whole thing could just blow up in our faces.
+
+394
+00:18:49,461 --> 00:18:52,422
+He's a viable suspect. We have to take the shot.
+
+395
+00:18:52,506 --> 00:18:53,507
+(Jeffrey sighs)
+
+396
+00:18:57,845 --> 00:18:59,096
+Now comes the difficult part.
+
+397
+00:18:59,179 --> 00:19:02,683
+You can plan on her cross-examining you quite vigorously, Jerry.
+
+398
+00:19:02,766 --> 00:19:03,851
+I'm ready.
+
+399
+00:19:03,934 --> 00:19:06,311
+Last night, I practiced in a mock trial setting.
+
+400
+00:19:06,728 --> 00:19:08,397
+-I'm ready. -You practiced?
+
+401
+00:19:08,480 --> 00:19:10,399
+-Mm. -Who questioned you?
+
+402
+00:19:10,858 --> 00:19:12,985
+Well, Patty.
+
+403
+00:19:14,027 --> 00:19:15,779
+Patty? The doll?
+
+404
+00:19:15,863 --> 00:19:18,657
+(inhales sharply) She didn't really question me.
+
+405
+00:19:18,740 --> 00:19:20,576
+I supplied the questions.
+
+406
+00:19:20,659 --> 00:19:22,619
+But she looks like androgo-woman a little.
+
+407
+00:19:22,703 --> 00:19:25,330
+-It was very helpful. -Okay.
+
+408
+00:19:25,414 --> 00:19:26,874
+(sighs) Alan...
+
+409
+00:19:28,208 --> 00:19:30,335
+don't you think the resemblance is uncanny?
+
+410
+00:19:31,920 --> 00:19:33,547
+Well, it hadn't occurred to me.
+
+411
+00:19:34,131 --> 00:19:36,383
+Joanna the sex therapist told me that one day
+
+412
+00:19:36,466 --> 00:19:38,302
+I'd encounter a real, live Patty.
+
+413
+00:19:39,928 --> 00:19:41,346
+Perhaps it's Sally.
+
+414
+00:19:43,640 --> 00:19:44,600
+Oh, dear.
+
+415
+00:19:44,683 --> 00:19:47,895
+(blues music playing)
+
+416
+00:19:56,737 --> 00:19:58,238
+I liked him personally,
+
+417
+00:19:58,322 --> 00:20:01,825
+but his ramblings were becoming more and more aberrant.
+
+418
+00:20:02,409 --> 00:20:03,952
+Could you give us an example, please?
+
+419
+00:20:04,328 --> 00:20:06,663
+Well, he impugned me for taking medication.
+
+420
+00:20:07,122 --> 00:20:10,167
+Then there was the business about the aliens.
+
+421
+00:20:10,542 --> 00:20:12,252
+He'd request time off
+
+422
+00:20:12,336 --> 00:20:16,840
+to get his body audited by these electro-psychometer machines.
+
+423
+00:20:16,924 --> 00:20:19,635
+They believe man evolved from a clam.
+
+424
+00:20:20,219 --> 00:20:21,053
+A clam?
+
+425
+00:20:21,136 --> 00:20:22,846
+JERRY: The problem was he'd talk about it openly.
+
+426
+00:20:22,930 --> 00:20:24,890
+He was losing credibility as a lawyer,
+
+427
+00:20:24,973 --> 00:20:27,684
+causing my firm to lose credibility.
+
+428
+00:20:27,768 --> 00:20:29,394
+The law business is tough.
+
+429
+00:20:29,937 --> 00:20:31,813
+He was making a mockery of mine.
+
+430
+00:20:32,940 --> 00:20:34,149
+He ever commit any legal malpractice?
+
+431
+00:20:34,608 --> 00:20:36,276
+No, he's an excellent attorney,
+
+432
+00:20:36,360 --> 00:20:37,945
+but when he talked about his religion--
+
+433
+00:20:38,028 --> 00:20:39,529
+it reflected poorly on the firm.
+
+434
+00:20:39,613 --> 00:20:41,490
+I believe in religious freedom.
+
+435
+00:20:41,573 --> 00:20:44,326
+What if one of your associates was Hindu and worshiped a cow,
+
+436
+00:20:44,660 --> 00:20:45,786
+would that be all right?
+
+437
+00:20:47,037 --> 00:20:49,122
+Uh, I think so.
+
+438
+00:20:49,206 --> 00:20:50,457
+SALLY: What about Christianity?
+
+439
+00:20:50,540 --> 00:20:52,584
+What if one of your associates believed
+
+440
+00:20:52,668 --> 00:20:55,128
+that Jesus actually walked on water,
+
+441
+00:20:55,212 --> 00:20:57,047
+or that Moses parted the Red Sea,
+
+442
+00:20:57,547 --> 00:21:01,093
+or that Noah's Ark actually held 60 million animals?
+
+443
+00:21:01,176 --> 00:21:02,427
+I don't take everything in the Bible literally.
+
+444
+00:21:02,511 --> 00:21:04,513
+-What if one of your lawyers did? -(hoots)
+
+445
+00:21:04,596 --> 00:21:06,682
+Your Honor, she's making fun of Christianity.
+
+446
+00:21:06,765 --> 00:21:07,975
+It's unpatriotic.
+
+447
+00:21:08,058 --> 00:21:12,020
+-I'm concerned it'll hurt the troops. -Mr. Shore, sit down.
+
+448
+00:21:12,980 --> 00:21:15,065
+What if one of your employees believed,
+
+449
+00:21:15,357 --> 00:21:19,569
+instead of the soul of an alien entering our bodies, it was the devil?
+
+450
+00:21:19,653 --> 00:21:23,198
+Would you fire somebody from your firm because they spoke openly about that?
+
+451
+00:21:23,282 --> 00:21:26,785
+I am sorry, Your Honor. This woman is clearly a Jew.
+
+452
+00:21:27,577 --> 00:21:29,538
+You object to her being Jewish?
+
+453
+00:21:29,913 --> 00:21:31,707
+(chuckles) I'm sure somebody here must.
+
+454
+00:21:36,378 --> 00:21:37,963
+I don't mean to tell you how to practice law,
+
+455
+00:21:38,046 --> 00:21:41,300
+but at least some of the people in that jury box go to church or temple.
+
+456
+00:21:41,383 --> 00:21:43,677
+You can't be launching a broad attack on religion like that.
+
+457
+00:21:43,760 --> 00:21:47,055
+-It'll alienate us! -Jerry, I have to launch a broad attack.
+
+458
+00:21:47,139 --> 00:21:49,516
+Why? This is my career on the line.
+
+459
+00:21:50,851 --> 00:21:53,854
+If we single out Scientology, that would make us bigots.
+
+460
+00:21:53,937 --> 00:21:55,188
+Are we bigots, Jerry?
+
+461
+00:21:57,774 --> 00:22:00,819
+The widower reportedly will be cross-examined
+
+462
+00:22:00,902 --> 00:22:03,488
+not by Jeffrey Coho but Claire Simms,
+
+463
+00:22:03,572 --> 00:22:05,657
+the little princess who sits next to him.
+
+464
+00:22:05,741 --> 00:22:09,453
+Ask me, I don't know why they're crossing him at all.
+
+465
+00:22:09,536 --> 00:22:10,412
+-It was a... -(turns off TV)
+
+466
+00:22:10,495 --> 00:22:14,166
+-Did you talk to her? -I gave her my best shot.
+
+467
+00:22:15,208 --> 00:22:16,335
+You had sex with her.
+
+468
+00:22:16,626 --> 00:22:18,086
+Cheap sex, the best kind.
+
+469
+00:22:18,170 --> 00:22:19,713
+What about Bethany? Wouldn't she object?
+
+470
+00:22:20,213 --> 00:22:21,465
+A gentleman never tells.
+
+471
+00:22:21,548 --> 00:22:23,133
+A gentleman might want to look down.
+
+472
+00:22:24,760 --> 00:22:26,595
+-No way. -Way.
+
+473
+00:22:28,305 --> 00:22:31,350
+I knew you were there. I was just trying to make you jealous.
+
+474
+00:22:36,188 --> 00:22:37,856
+Denny, if she's going to be the seventh one,
+
+475
+00:22:37,939 --> 00:22:39,441
+you might want to go after her.
+
+476
+00:22:44,112 --> 00:22:44,946
+Pumpkin?
+
+477
+00:22:50,285 --> 00:22:53,705
+I testify next after Judge Hooper's cross-examination.
+
+478
+00:22:53,789 --> 00:22:55,499
+I'm very nervous, of course,
+
+479
+00:22:55,582 --> 00:22:57,667
+being a chief prosecutorial witness.
+
+480
+00:22:57,751 --> 00:22:58,668
+What do you plan to say?
+
+481
+00:22:58,752 --> 00:23:02,506
+Mr. Winant has asked me not to make any anticipatory remarks.
+
+482
+00:23:02,798 --> 00:23:05,717
+He doesn't want me to defuse my thunder, of course.
+
+483
+00:23:06,176 --> 00:23:09,721
+Suffice it to say, I'm a very big cog.
+
+484
+00:23:10,639 --> 00:23:12,849
+Your Honor, my name is Claire Simms,
+
+485
+00:23:12,933 --> 00:23:16,311
+and first let me convey my sympathy for your loss.
+
+486
+00:23:16,645 --> 00:23:19,356
+Why don't you direct that sentiment to the jury,
+
+487
+00:23:19,439 --> 00:23:21,525
+since it's for their benefit that you express it?
+
+488
+00:23:23,110 --> 00:23:24,027
+Okay.
+
+489
+00:23:24,736 --> 00:23:28,448
+(clears throat) You said you regarded my client as unstable.
+
+490
+00:23:28,532 --> 00:23:30,367
+Did your wife share this view?
+
+491
+00:23:30,909 --> 00:23:31,827
+I wouldn't know.
+
+492
+00:23:32,077 --> 00:23:35,288
+Well, would it be like her to have affairs with unstable men?
+
+493
+00:23:35,789 --> 00:23:38,208
+Did your wife have affairs with other men, Your Honor?
+
+494
+00:23:39,626 --> 00:23:40,669
+Not to my knowledge.
+
+495
+00:23:40,752 --> 00:23:42,504
+You never heard rumors that she did?
+
+496
+00:23:42,587 --> 00:23:44,923
+I lend no credence to rumors, counsel.
+
+497
+00:23:45,465 --> 00:23:49,469
+You say you relayed Scott's fantasy to your wife
+
+498
+00:23:49,553 --> 00:23:50,720
+the afternoon of her death?
+
+499
+00:23:50,804 --> 00:23:52,806
+-Yes. -And she understood you clearly?
+
+500
+00:23:55,767 --> 00:23:56,643
+What is that supposed to mean?
+
+501
+00:23:56,977 --> 00:23:59,187
+Well, she made love to him that night.
+
+502
+00:23:59,271 --> 00:24:00,439
+He probably raped her.
+
+503
+00:24:00,772 --> 00:24:03,358
+There was no sign of forced intercourse.
+
+504
+00:24:03,442 --> 00:24:05,026
+Perhaps she didn't take his fantasy seriously.
+
+505
+00:24:05,110 --> 00:24:06,111
+We'd have to ask her.
+
+506
+00:24:07,654 --> 00:24:08,780
+Hmm. (clicks tongue)
+
+507
+00:24:08,864 --> 00:24:12,075
+He's got keys to your house, her chambers,
+
+508
+00:24:12,993 --> 00:24:14,661
+and you felt he was unstable,
+
+509
+00:24:15,036 --> 00:24:17,706
+emotionally troubled, and now you learn of this fantasy.
+
+510
+00:24:18,331 --> 00:24:21,126
+I don't know, if it's someone I love, I tell the police.
+
+511
+00:24:21,209 --> 00:24:23,003
+-You tell the police, sir? -No.
+
+512
+00:24:23,086 --> 00:24:25,839
+And that night you just went out to dinner.
+
+513
+00:24:26,423 --> 00:24:28,758
+Now you said you got home at 11:00 that night.
+
+514
+00:24:28,842 --> 00:24:32,762
+Your neighbor Lincoln Meyer said he saw you drive into your garage
+
+515
+00:24:32,846 --> 00:24:34,806
+-between 10:00 and 11:00. -He's wrong.
+
+516
+00:24:34,890 --> 00:24:37,350
+-Your dinner ended at 9:00. -I had to go to my chambers.
+
+517
+00:24:37,434 --> 00:24:39,227
+-Anybody see you there? -I don't know.
+
+518
+00:24:39,769 --> 00:24:41,521
+Maybe a security guard at the courthouse.
+
+519
+00:24:41,813 --> 00:24:44,483
+I checked. I couldn't find anybody.
+
+520
+00:24:46,193 --> 00:24:48,028
+I've got to ask you this question, judge.
+
+521
+00:24:49,863 --> 00:24:50,947
+Did you kill your wife?
+
+522
+00:24:51,781 --> 00:24:54,367
+(people murmuring)
+
+523
+00:24:54,868 --> 00:24:57,954
+-How dare you? -Well, you learn she's having an affair,
+
+524
+00:24:58,038 --> 00:25:00,749
+and you're told the kid she's having it with
+
+525
+00:25:00,832 --> 00:25:02,459
+fantasizes about killing her.
+
+526
+00:25:02,542 --> 00:25:05,212
+And what do you do? You go out to dinner that night.
+
+527
+00:25:05,670 --> 00:25:08,882
+Nobody can account for your whereabouts between 9:00 and 11:00.
+
+528
+00:25:09,216 --> 00:25:11,510
+Is it possible that you waited
+
+529
+00:25:11,593 --> 00:25:13,136
+for Scott Little to go to your house
+
+530
+00:25:13,220 --> 00:25:15,180
+and leave a little semen at the scene,
+
+531
+00:25:15,263 --> 00:25:16,806
+after which you went in and killed her?
+
+532
+00:25:16,890 --> 00:25:18,266
+-Objection! -You're disgusting.
+
+533
+00:25:18,350 --> 00:25:20,310
+You and your wife were having marital problems, were you not?
+
+534
+00:25:20,685 --> 00:25:23,271
+The reason she left Dr. Simon's practice,
+
+535
+00:25:23,813 --> 00:25:26,691
+he felt he couldn't ethically treat both of you,
+
+536
+00:25:26,775 --> 00:25:29,486
+because it posed a conflict of interest.
+
+537
+00:25:29,569 --> 00:25:31,780
+(intense music playing)
+
+538
+00:25:40,455 --> 00:25:42,791
+It's not like I'm attracted to her.
+
+539
+00:25:43,166 --> 00:25:46,002
+It's just that sometimes I have to take one for the team.
+
+540
+00:25:46,086 --> 00:25:48,463
+I think you have serious mental problems.
+
+541
+00:25:48,547 --> 00:25:50,590
+Bethany, you and I aren't even seeing each other yet.
+
+542
+00:25:50,674 --> 00:25:53,593
+And I'm not going to see somebody that throws his penis around
+
+543
+00:25:53,677 --> 00:25:55,178
+like it's going out of style,
+
+544
+00:25:55,262 --> 00:25:57,097
+which it probably did 50 years ago.
+
+545
+00:25:57,180 --> 00:26:01,560
+I promise you, once I enter into an exclusive relationship,
+
+546
+00:26:01,643 --> 00:26:03,353
+I sleep with very few people.
+
+547
+00:26:03,436 --> 00:26:04,271
+(scoffs)
+
+548
+00:26:05,021 --> 00:26:06,314
+You know what the problem is?
+
+549
+00:26:06,815 --> 00:26:08,149
+You're a dirty old man.
+
+550
+00:26:09,109 --> 00:26:10,151
+Bethany!
+
+551
+00:26:11,570 --> 00:26:12,404
+I like you.
+
+552
+00:26:13,863 --> 00:26:15,240
+Can we give this a try?
+
+553
+00:26:16,116 --> 00:26:18,994
+You would have to seriously clean up your act.
+
+554
+00:26:23,290 --> 00:26:25,292
+We're talking about freedom of religion,
+
+555
+00:26:25,375 --> 00:26:27,961
+the most basic of individual liberties.
+
+556
+00:26:28,044 --> 00:26:32,841
+Scientology may seem a little wacky to Mr. Espenson. So what?
+
+557
+00:26:33,216 --> 00:26:36,845
+We never hold religion up to standards of reasonableness.
+
+558
+00:26:36,928 --> 00:26:39,222
+If we did, what religion could pass?
+
+559
+00:26:39,723 --> 00:26:42,017
+Christian Scientists won't go to the doctor.
+
+560
+00:26:42,100 --> 00:26:45,020
+Jehovah's Witnesses forbid singing the national anthem
+
+561
+00:26:45,353 --> 00:26:46,688
+and buying Girl Scout cookies.
+
+562
+00:26:46,771 --> 00:26:50,942
+Radical Islamists blow themselves up to meet virgins in heaven.
+
+563
+00:26:51,401 --> 00:26:52,777
+The Hindus have their cow.
+
+564
+00:26:52,861 --> 00:26:55,155
+People believe in all kinds of things.
+
+565
+00:26:55,530 --> 00:26:59,326
+It is their right to do so under the First Amendment.
+
+566
+00:26:59,826 --> 00:27:02,495
+But the defendant doesn't want to afford that liberty
+
+567
+00:27:02,579 --> 00:27:03,580
+to Douglas Karnes
+
+568
+00:27:03,663 --> 00:27:06,124
+because he thinks that Scientology
+
+569
+00:27:06,207 --> 00:27:08,501
+is just a little too out there, I guess.
+
+570
+00:27:08,960 --> 00:27:13,673
+Come on. Freedom of religion means just that.
+
+571
+00:27:14,674 --> 00:27:16,801
+Oh, please. It's a dumb freedom.
+
+572
+00:27:16,885 --> 00:27:20,847
+An employee's behavior reflects on their employer, for God's sake.
+
+573
+00:27:20,930 --> 00:27:22,432
+In this case, we're talking about a law firm,
+
+574
+00:27:22,515 --> 00:27:24,851
+a business in which clients look for good judgment,
+
+575
+00:27:24,934 --> 00:27:25,894
+sound and sane counsel.
+
+576
+00:27:25,977 --> 00:27:28,146
+This guy's running around saying man evolved from a big clam
+
+577
+00:27:28,229 --> 00:27:30,231
+after galactic warlords invaded our volcanoes.
+
+578
+00:27:30,315 --> 00:27:33,109
+He's a nut job, and I don't know about you,
+
+579
+00:27:33,193 --> 00:27:35,987
+but I'm getting a little tired of this freedom of religion thing.
+
+580
+00:27:36,071 --> 00:27:37,906
+When did religion get such a good name anyway?
+
+581
+00:27:38,865 --> 00:27:41,951
+Be it the Crusades, the Reformation genocides,
+
+582
+00:27:42,035 --> 00:27:44,079
+the troubles in Northern Ireland, the Middle East,
+
+583
+00:27:44,162 --> 00:27:47,248
+mass slaughters supposedly in the name of Allah,
+
+584
+00:27:47,332 --> 00:27:50,251
+and then, of course, the obligatory reciprocal retributions--
+
+585
+00:27:50,335 --> 00:27:53,630
+hundreds of millions of people have died in religious conflicts.
+
+586
+00:27:53,713 --> 00:27:56,091
+Hitler did his business in the name of his creator.
+
+587
+00:27:56,174 --> 00:27:58,593
+9/11 was an act of religious extremism.
+
+588
+00:27:58,885 --> 00:28:01,805
+It's our greatest threat today-- a holy jihad.
+
+589
+00:28:02,097 --> 00:28:05,975
+If we're not ready to strip religion of its sacred cow status,
+
+590
+00:28:06,059 --> 00:28:08,311
+how about we at least scale back a little
+
+591
+00:28:08,395 --> 00:28:11,564
+on the constitutional dogma exalting it as all get-out?
+
+592
+00:28:11,856 --> 00:28:14,067
+Your Honor, I would love to know what this has to do
+
+593
+00:28:14,150 --> 00:28:15,568
+with my client being fired.
+
+594
+00:28:15,652 --> 00:28:16,695
+Your client was fired
+
+595
+00:28:16,778 --> 00:28:18,822
+because he entered into an at-will employment contract,
+
+596
+00:28:18,905 --> 00:28:20,156
+he acted like a complete loon,
+
+597
+00:28:20,490 --> 00:28:21,783
+and he now tries to cloak himself
+
+598
+00:28:21,866 --> 00:28:23,993
+in a constitutional amendment that is as overplayed
+
+599
+00:28:24,077 --> 00:28:25,161
+as it is misapplied.
+
+600
+00:28:25,620 --> 00:28:27,706
+Everybody should get to believe in God,
+
+601
+00:28:28,081 --> 00:28:30,709
+pray to his god, worship his god, of course.
+
+602
+00:28:30,792 --> 00:28:34,337
+But to impose him on others, to victimize others in his name,
+
+603
+00:28:34,421 --> 00:28:38,508
+the founding fathers of this country set out to prevent persecution,
+
+604
+00:28:38,591 --> 00:28:39,968
+not to license it.
+
+605
+00:28:40,301 --> 00:28:42,345
+And for Jerry Espenson,
+
+606
+00:28:42,429 --> 00:28:45,974
+struggling with his law practice to make ends meet,
+
+607
+00:28:46,057 --> 00:28:47,517
+don't tell me he's not victimized
+
+608
+00:28:47,600 --> 00:28:49,561
+when one of his lawyers bounces around
+
+609
+00:28:49,644 --> 00:28:51,813
+telling clients and other attorneys
+
+610
+00:28:51,896 --> 00:28:54,941
+that according to his most recent electro-psychometer reading,
+
+611
+00:28:55,358 --> 00:28:56,818
+he's getting closer to immortality,
+
+612
+00:28:56,901 --> 00:28:59,154
+at which point he'll be able to leave his body and talk to zebras.
+
+613
+00:28:59,946 --> 00:29:01,823
+At a certain point we have to say,
+
+614
+00:29:01,906 --> 00:29:04,659
+"Enough with this freedom of religion crap. Yuck.
+
+615
+00:29:04,743 --> 00:29:05,660
+"Yuck!
+
+616
+00:29:06,619 --> 00:29:07,579
+Yuck."
+
+617
+00:29:07,662 --> 00:29:10,665
+(rock music playing)
+
+618
+00:29:12,417 --> 00:29:14,169
+Yes, I know. I'll get letters.
+
+619
+00:29:21,092 --> 00:29:22,761
+Not going to steal my thunder.
+
+620
+00:29:22,844 --> 00:29:25,805
+She was a lovely woman. That's all I'll say.
+
+621
+00:29:25,889 --> 00:29:29,184
+I hope I can be a cog in convicting her killer.
+
+622
+00:29:29,559 --> 00:29:31,436
+Not going to steal my thunder.
+
+623
+00:29:32,145 --> 00:29:35,064
+-LINCOLN: He had his very own clicker. -WINANT: "Clicker"?
+
+624
+00:29:35,148 --> 00:29:38,276
+A remote so he could covertly pull into her garage.
+
+625
+00:29:38,651 --> 00:29:41,196
+I'd see him pull in, and I'd watch him pull out.
+
+626
+00:29:41,279 --> 00:29:43,406
+-WINANT: "Him" being? -The boy.
+
+627
+00:29:43,948 --> 00:29:45,700
+The boy was her favorite.
+
+628
+00:29:45,784 --> 00:29:47,577
+And by "boy," you mean the defendant Scott Little?
+
+629
+00:29:47,660 --> 00:29:50,413
+Many times I'd look through the window
+
+630
+00:29:50,497 --> 00:29:53,041
+and see them doing it like apes.
+
+631
+00:29:53,124 --> 00:29:55,794
+You'd see the defendant and Mrs. Hooper make love?
+
+632
+00:29:55,877 --> 00:29:57,212
+It was often angry.
+
+633
+00:29:57,796 --> 00:29:59,547
+-Angry? -Oh, yes.
+
+634
+00:29:59,839 --> 00:30:02,383
+Sometimes it looked like he was trying to hurt her.
+
+635
+00:30:03,009 --> 00:30:05,053
+And she seemed to take pleasure
+
+636
+00:30:05,136 --> 00:30:07,222
+in the physicality of his wrath.
+
+637
+00:30:07,305 --> 00:30:10,391
+In fact, I think she rather got off on feeling punished.
+
+638
+00:30:10,975 --> 00:30:13,061
+He seemed to enjoy hurting her,
+
+639
+00:30:13,144 --> 00:30:16,648
+so it made for some very passionate, apelike sex.
+
+640
+00:30:16,731 --> 00:30:18,024
+(whispers) This isn't good.
+
+641
+00:30:18,107 --> 00:30:19,943
+Now you didn't actually see them make love
+
+642
+00:30:20,026 --> 00:30:21,444
+-the night of the murder? -No.
+
+643
+00:30:21,820 --> 00:30:25,615
+But I definitely saw him arrive at 8:00-ish.
+
+644
+00:30:25,698 --> 00:30:27,575
+-Did you see anybody else? -No.
+
+645
+00:30:27,951 --> 00:30:30,286
+I'd seen others on various occasions.
+
+646
+00:30:30,370 --> 00:30:31,788
+Some had their own clickers.
+
+647
+00:30:32,288 --> 00:30:36,042
+But on the night of the murder, only him and the husband,
+
+648
+00:30:36,626 --> 00:30:39,921
+who arrived about 11:00, I think.
+
+649
+00:30:40,004 --> 00:30:40,839
+Thank you, sir.
+
+650
+00:30:42,674 --> 00:30:43,758
+(low voice) We'd better get this guy.
+
+651
+00:30:46,052 --> 00:30:48,179
+You and I have had several conversations, haven't we, Lincoln?
+
+652
+00:30:48,263 --> 00:30:50,306
+We have. I don't like you.
+
+653
+00:30:50,390 --> 00:30:52,600
+You never told me the lovemaking was angry.
+
+654
+00:30:52,684 --> 00:30:54,602
+Didn't I? Sorry.
+
+655
+00:30:54,686 --> 00:30:56,729
+I have to wonder if you were saving this for trial.
+
+656
+00:30:57,355 --> 00:30:59,774
+You're very excited about being a big cog, aren't you, Lincoln?
+
+657
+00:30:59,858 --> 00:31:01,609
+I'd say anxious,
+
+658
+00:31:01,693 --> 00:31:04,821
+anxious to see her brutal murderer brought to justice.
+
+659
+00:31:04,904 --> 00:31:08,283
+You told Denise Bauer you saw the husband get home between 10:00 and 10:30.
+
+660
+00:31:08,366 --> 00:31:09,576
+I said no such thing.
+
+661
+00:31:10,034 --> 00:31:12,287
+She's obviously twisted my words.
+
+662
+00:31:12,370 --> 00:31:14,414
+-JEFFREY: She twisted your words? -Yes.
+
+663
+00:31:14,497 --> 00:31:16,291
+That's what all lawyers do.
+
+664
+00:31:16,374 --> 00:31:18,084
+Were you obsessed with Marcia Hooper?
+
+665
+00:31:18,167 --> 00:31:19,961
+I was enamored. She was lovely.
+
+666
+00:31:20,044 --> 00:31:21,671
+-Were you in love with her? -I adored her.
+
+667
+00:31:21,754 --> 00:31:23,798
+Why'd she get a restraining order against you?
+
+668
+00:31:24,299 --> 00:31:26,676
+-Her husband. -In her affidavit, she called you "sick."
+
+669
+00:31:26,759 --> 00:31:28,720
+He made her write those things.
+
+670
+00:31:28,803 --> 00:31:32,098
+I'll bet it was kind of hard to watch her make love to all those men.
+
+671
+00:31:32,181 --> 00:31:33,433
+Peepies love watching.
+
+672
+00:31:33,516 --> 00:31:36,811
+-You brought her flowers a lot. -She adored my flowers.
+
+673
+00:31:36,895 --> 00:31:39,564
+Yet she called you, "sick, unbalanced."
+
+674
+00:31:39,647 --> 00:31:40,857
+His words!
+
+675
+00:31:41,566 --> 00:31:43,359
+When's the last time you brought her flowers, Lincoln?
+
+676
+00:31:44,110 --> 00:31:45,528
+I don't really recall.
+
+677
+00:31:46,863 --> 00:31:48,323
+JEFFREY: You grew these flowers?
+
+678
+00:31:48,531 --> 00:31:49,824
+In my garden. They're lovely.
+
+679
+00:31:51,784 --> 00:31:53,077
+Your flowers again, Lincoln?
+
+680
+00:31:53,161 --> 00:31:56,331
+-(intense music playing) -(people murmuring)
+
+681
+00:31:56,414 --> 00:31:57,916
+JEFFREY: Sure look like yours.
+
+682
+00:31:58,708 --> 00:31:59,709
+(clicks)
+
+683
+00:31:59,792 --> 00:32:01,210
+You were in the house, Lincoln.
+
+684
+00:32:02,086 --> 00:32:03,004
+You go in after Scott left?
+
+685
+00:32:03,087 --> 00:32:05,506
+-(scoffs) Don't be ridiculous. -These are your flowers.
+
+686
+00:32:05,798 --> 00:32:08,092
+I gave them to her outside that afternoon.
+
+687
+00:32:08,176 --> 00:32:10,094
+Oh, now you suddenly remember.
+
+688
+00:32:10,178 --> 00:32:11,471
+You kill her, Lincoln?
+
+689
+00:32:11,554 --> 00:32:13,056
+-Mr. Coho-- -Clearly she made you angry.
+
+690
+00:32:13,139 --> 00:32:15,600
+-She did not make me angry. -She called you "sick."
+
+691
+00:32:15,683 --> 00:32:16,851
+-No. -"Unbalanced."
+
+692
+00:32:16,935 --> 00:32:18,353
+-His words. -No, Marcia's.
+
+693
+00:32:18,436 --> 00:32:19,938
+She was drawn to me.
+
+694
+00:32:20,229 --> 00:32:22,565
+Drawn to you, an effeminate loser
+
+695
+00:32:22,649 --> 00:32:24,609
+who plays in his garden all day?
+
+696
+00:32:24,901 --> 00:32:27,654
+You're a peeping tom, for God's sakes!
+
+697
+00:32:27,737 --> 00:32:29,197
+You should be a registered sex offender!
+
+698
+00:32:29,530 --> 00:32:30,782
+You're a weird little pervert!
+
+699
+00:32:30,865 --> 00:32:33,618
+You watch your mouth, you dirty mouth!
+
+700
+00:32:33,701 --> 00:32:34,911
+You watch your mouth!
+
+701
+00:32:34,994 --> 00:32:36,996
+-Or what, you'll kill me? -Objection!
+
+702
+00:32:41,584 --> 00:32:45,421
+Somebody ought to wash your dirty mouth out with soap.
+
+703
+00:33:09,028 --> 00:33:10,238
+Does he always pace like that?
+
+704
+00:33:10,863 --> 00:33:12,782
+If they come back with a number above the policy,
+
+705
+00:33:12,865 --> 00:33:14,409
+-he's out of business. -(hoots)
+
+706
+00:33:14,826 --> 00:33:16,244
+Which is why you should have settled.
+
+707
+00:33:16,619 --> 00:33:18,162
+And waste all that syrup?
+
+708
+00:33:18,579 --> 00:33:20,915
+Madam Foreperson, the jury has reached a verdict?
+
+709
+00:33:20,999 --> 00:33:23,001
+-WOMAN: We have, Your Honor. -JUDGE REESE: What say you?
+
+710
+00:33:23,084 --> 00:33:26,713
+"We the jury, in the matter of Karnes vs. Espenson,
+
+711
+00:33:26,796 --> 00:33:28,798
+find in favor of the defendant."
+
+712
+00:33:28,881 --> 00:33:31,175
+Oh, thank God! Oh, my God.
+
+713
+00:33:32,218 --> 00:33:34,595
+Thank you! Thank you all! Thank you!
+
+714
+00:33:34,679 --> 00:33:36,347
+JUDGE REESE: The court thanks the jury for its service.
+
+715
+00:33:36,431 --> 00:33:38,099
+-You are dismissed. -(gavel pounds)
+
+716
+00:33:43,521 --> 00:33:44,397
+And thank you.
+
+717
+00:33:45,023 --> 00:33:46,399
+Someday I'm going to pay you back
+
+718
+00:33:46,482 --> 00:33:47,567
+for your continued kindness,
+
+719
+00:33:47,650 --> 00:33:49,652
+you kind, kind man.
+
+720
+00:33:55,408 --> 00:33:56,784
+I'm gonna go now. Would that be all right?
+
+721
+00:33:57,410 --> 00:33:59,871
+-It would. -Okay. (breathes deeply)
+
+722
+00:34:05,877 --> 00:34:07,295
+Congratulations.
+
+723
+00:34:09,047 --> 00:34:11,841
+(breathes deeply)
+
+724
+00:34:12,425 --> 00:34:13,968
+I will beat you one day.
+
+725
+00:34:14,761 --> 00:34:16,387
+I'd much rather be flogged.
+
+726
+00:34:19,432 --> 00:34:22,060
+If memory serves me, according to our wager--
+
+727
+00:34:23,019 --> 00:34:23,853
+Ah...
+
+728
+00:34:27,231 --> 00:34:28,441
+You lick.
+
+729
+00:34:29,067 --> 00:34:31,944
+(blues music playing)
+
+730
+00:34:40,870 --> 00:34:44,082
+WINANT: Would you describe your relationship with your son as estranged?
+
+731
+00:34:44,165 --> 00:34:47,376
+I would describe it as almost nonexistent.
+
+732
+00:34:47,919 --> 00:34:48,920
+My wife saw to that.
+
+733
+00:34:49,003 --> 00:34:50,671
+You and your wife were divorced when Scott was 3.
+
+734
+00:34:51,089 --> 00:34:53,132
+Yes, and I was granted very little access.
+
+735
+00:34:53,591 --> 00:34:55,843
+She controlled him. She dominated him, isolated him.
+
+736
+00:34:55,927 --> 00:34:59,263
+Mr. Schiller, you told police you visited your ex-wife two months ago.
+
+737
+00:34:59,347 --> 00:35:01,015
+It wasn't a visit so much as an encounter.
+
+738
+00:35:01,474 --> 00:35:02,725
+She brought a civil action to garnish my wages.
+
+739
+00:35:02,809 --> 00:35:04,352
+I went to confront her,
+
+740
+00:35:04,435 --> 00:35:07,522
+and as I approached the house, I heard them arguing.
+
+741
+00:35:08,064 --> 00:35:09,190
+Who?
+
+742
+00:35:09,565 --> 00:35:11,109
+Scott and his mother.
+
+743
+00:35:11,192 --> 00:35:12,777
+Could you hear what was being said?
+
+744
+00:35:13,736 --> 00:35:15,655
+Yes, she was, uh, screaming at him,
+
+745
+00:35:16,072 --> 00:35:19,283
+saying that adultery was a sin and so forth.
+
+746
+00:35:19,826 --> 00:35:22,787
+She was accusing him of loving whoever the woman was,
+
+747
+00:35:22,870 --> 00:35:23,913
+and he was denying it.
+
+748
+00:35:23,996 --> 00:35:26,082
+So according to his mother,
+
+749
+00:35:26,165 --> 00:35:27,750
+Scott was in love with this woman.
+
+750
+00:35:27,834 --> 00:35:29,252
+Objection. Calls for hearsay.
+
+751
+00:35:29,335 --> 00:35:30,503
+-Excited utterance. -JUDGE COOPER: I'll allow it.
+
+752
+00:35:30,586 --> 00:35:31,796
+-Your Honor... -I'll allow it.
+
+753
+00:35:32,130 --> 00:35:34,924
+Mr. Schiller, prior to the day you heard them arguing,
+
+754
+00:35:35,007 --> 00:35:36,384
+when was the last time you saw your son?
+
+755
+00:35:37,802 --> 00:35:38,636
+Two years ago.
+
+756
+00:35:39,220 --> 00:35:41,180
+It was a futile attempt on my part to reconnect.
+
+757
+00:35:41,264 --> 00:35:42,974
+We went on a trip together to New York.
+
+758
+00:35:43,057 --> 00:35:43,975
+It didn't go well?
+
+759
+00:35:45,017 --> 00:35:46,602
+No, we had to end it abruptly.
+
+760
+00:35:46,894 --> 00:35:48,354
+Could you tell us what happened?
+
+761
+00:35:50,022 --> 00:35:50,857
+Um...
+
+762
+00:35:51,774 --> 00:35:52,608
+I, uh...
+
+763
+00:35:54,777 --> 00:35:55,611
+I was out,
+
+764
+00:35:56,487 --> 00:35:58,906
+and when I returned to the hotel room,
+
+765
+00:36:00,032 --> 00:36:03,286
+-I inadvertently walked in on him. -What was he doing?
+
+766
+00:36:06,289 --> 00:36:08,499
+He was gratifying himself.
+
+767
+00:36:08,583 --> 00:36:10,376
+-He was masturbating? -MR. SCHILLER: Yes.
+
+768
+00:36:11,294 --> 00:36:12,628
+He jumped up.
+
+769
+00:36:13,421 --> 00:36:15,089
+We pretended I didn't see what I saw,
+
+770
+00:36:16,465 --> 00:36:17,466
+and he went to the bathroom.
+
+771
+00:36:17,550 --> 00:36:21,387
+And I noticed on the bed a picture
+
+772
+00:36:22,013 --> 00:36:23,264
+and a woman's sweater.
+
+773
+00:36:23,514 --> 00:36:24,557
+WINANT: A picture of?
+
+774
+00:36:29,478 --> 00:36:30,313
+A naked woman.
+
+775
+00:36:30,813 --> 00:36:32,565
+Did you recognize the woman in the photo?
+
+776
+00:36:35,359 --> 00:36:36,194
+Yes.
+
+777
+00:36:37,486 --> 00:36:38,321
+It was his mother.
+
+778
+00:36:38,404 --> 00:36:40,531
+(people murmuring)
+
+779
+00:36:40,615 --> 00:36:42,450
+MR. SCHILLER: And it was one of her sweaters.
+
+780
+00:36:43,743 --> 00:36:46,621
+And that's when I knew for sure what I'd suspected for a long time.
+
+781
+00:36:46,704 --> 00:36:47,705
+WINANT: Which was?
+
+782
+00:36:49,332 --> 00:36:52,251
+Scott was s-s-sexually attracted to his mother.
+
+783
+00:36:52,335 --> 00:36:54,503
+(people murmuring)
+
+784
+00:36:54,587 --> 00:36:55,963
+MR. SCHILLER: And he was deeply in love with her.
+
+785
+00:36:58,090 --> 00:36:59,342
+-Uh, objection. -Overruled.
+
+786
+00:36:59,425 --> 00:37:02,053
+Scott Little was in love with his own mother?
+
+787
+00:37:02,136 --> 00:37:02,970
+Yes.
+
+788
+00:37:05,306 --> 00:37:07,141
+And when I saw the picture of the victim,
+
+789
+00:37:07,683 --> 00:37:08,893
+how much she looked like Barbara,
+
+790
+00:37:10,019 --> 00:37:12,897
+I realized that Scott was probably carrying on
+
+791
+00:37:12,980 --> 00:37:16,275
+some sick, twisted version of the love affair
+
+792
+00:37:16,359 --> 00:37:18,027
+he'd always wanted to have with his mother,
+
+793
+00:37:18,110 --> 00:37:19,362
+for which I blame her!
+
+794
+00:37:19,445 --> 00:37:20,696
+Objection-- speculation.
+
+795
+00:37:20,780 --> 00:37:22,073
+-Foundation? -JUDGE COOPER: Sustained.
+
+796
+00:37:22,156 --> 00:37:23,908
+The jury will disregard that last statement.
+
+797
+00:37:24,533 --> 00:37:25,576
+My son is very ill.
+
+798
+00:37:25,660 --> 00:37:26,994
+-Objection! -Sustained.
+
+799
+00:37:27,078 --> 00:37:30,248
+Mr. Schiller, you will not offer psychological testimony.
+
+800
+00:37:30,331 --> 00:37:31,374
+I have nothing further.
+
+801
+00:37:37,880 --> 00:37:38,923
+Your Honor, I need more time.
+
+802
+00:37:39,674 --> 00:37:42,593
+We'll adjourn and resume at 9:00 tomorrow morning.
+
+803
+00:37:42,677 --> 00:37:43,511
+(gavel pounds)
+
+804
+00:37:44,637 --> 00:37:46,222
+You can't let the jury sleep on that.
+
+805
+00:37:46,305 --> 00:37:48,641
+Denise, I need more time.
+
+806
+00:37:49,016 --> 00:37:52,436
+-(overlapping dialog) -(camera shutters clicking)
+
+807
+00:38:08,411 --> 00:38:10,079
+I'm not in love with you.
+
+808
+00:38:10,871 --> 00:38:13,124
+Not, uh, not like that.
+
+809
+00:38:14,583 --> 00:38:19,005
+How did you get a naked picture of me, Scott?
+
+810
+00:38:20,006 --> 00:38:21,882
+You were sunbathing once by the pool.
+
+811
+00:38:21,966 --> 00:38:24,010
+You didn't know I was home... (clears throat)
+
+812
+00:38:24,093 --> 00:38:25,136
+and I photographed you.
+
+813
+00:38:25,219 --> 00:38:26,137
+Why?
+
+814
+00:38:26,220 --> 00:38:27,471
+You just, um...
+
+815
+00:38:29,265 --> 00:38:31,267
+The sun, the way the light, uh...
+
+816
+00:38:35,104 --> 00:38:36,939
+I just thought it would make for a good picture.
+
+817
+00:38:42,278 --> 00:38:43,487
+DENISE: Scott...
+
+818
+00:38:44,989 --> 00:38:46,949
+Is this what you were afraid we would discover
+
+819
+00:38:47,033 --> 00:38:48,659
+if we opened Dr. Simon's files,
+
+820
+00:38:48,743 --> 00:38:52,330
+that you, um, have feelings for your mother?
+
+821
+00:38:52,621 --> 00:38:54,915
+Okay, ick and double ick.
+
+822
+00:38:54,999 --> 00:38:57,460
+I think we should move for a mistrial on unfair surprise.
+
+823
+00:38:57,877 --> 00:39:00,421
+We won't get it, but we should at least preserve it on appeal.
+
+824
+00:39:00,796 --> 00:39:02,340
+-What happens now? -What happens now?
+
+825
+00:39:02,423 --> 00:39:03,924
+You fill out your change-of-address forms!
+
+826
+00:39:04,008 --> 00:39:06,469
+-I didn't kill her! -Oh, gee, there's some rage.
+
+827
+00:39:06,552 --> 00:39:07,636
+You shut up!
+
+828
+00:39:09,180 --> 00:39:10,389
+(clears throat)
+
+829
+00:39:18,064 --> 00:39:19,440
+(elevator bell dings)
+
+830
+00:39:23,652 --> 00:39:26,572
+(breathing heavily)
+
+831
+00:39:33,746 --> 00:39:37,166
+You can do this, you can do this. Mm.
+
+832
+00:39:41,045 --> 00:39:41,879
+(hoots)
+
+833
+00:39:44,256 --> 00:39:45,091
+Mr. Espenson?
+
+834
+00:39:46,967 --> 00:39:50,179
+I realize this is extremely, extremely forward of me,
+
+835
+00:39:50,262 --> 00:39:53,849
+and I apologize deeply for any intrusion,
+
+836
+00:39:54,392 --> 00:39:57,019
+but you remind me so very much of...
+
+837
+00:39:58,145 --> 00:39:59,855
+-Alan? -Jerry.
+
+838
+00:40:01,482 --> 00:40:03,484
+I'm terribly sorry. Goodbye.
+
+839
+00:40:03,567 --> 00:40:05,194
+-Jerry, wait. -(squeaks)
+
+840
+00:40:05,694 --> 00:40:07,822
+-Jerry... -(grunts)
+
+841
+00:40:07,905 --> 00:40:08,948
+Je--
+
+842
+00:40:14,453 --> 00:40:16,163
+I feel so badly for him.
+
+843
+00:40:16,247 --> 00:40:18,249
+GRACIE JANE (on TV): ...a prosecutor's wet dream. Trust me, I know...
+
+844
+00:40:18,332 --> 00:40:21,127
+The courage it took for him to actually go to her door.
+
+845
+00:40:21,585 --> 00:40:22,420
+Awful.
+
+846
+00:40:22,837 --> 00:40:25,506
+GRACIE JANE (on TV): Falls in love with his mom look-alike and...
+
+847
+00:40:25,589 --> 00:40:27,466
+He still has the doll as backup, right?
+
+848
+00:40:27,550 --> 00:40:29,218
+Please, let's keep in mind
+
+849
+00:40:29,301 --> 00:40:30,886
+he gets a presumption of innocence,
+
+850
+00:40:31,387 --> 00:40:33,180
+'cause nothing says "not guilty"
+
+851
+00:40:33,264 --> 00:40:34,932
+like a pervert mama's boy
+
+852
+00:40:35,015 --> 00:40:37,351
+who dreams about committing murder.
+
+853
+00:40:37,435 --> 00:40:38,853
+-(turns off TV) -My God.
+
+854
+00:40:38,936 --> 00:40:41,355
+I thought you wielded some influence with this woman.
+
+855
+00:40:41,439 --> 00:40:43,524
+Well, she's-- she's always had that problem.
+
+856
+00:40:44,442 --> 00:40:45,818
+She surrenders,
+
+857
+00:40:45,901 --> 00:40:48,028
+and then she's ready to go back to war again
+
+858
+00:40:48,112 --> 00:40:50,114
+the minute I withdraw my solider.
+
+859
+00:40:50,489 --> 00:40:52,992
+-Maybe you should take her to dinner. -No can do.
+
+860
+00:40:53,742 --> 00:40:54,785
+I'm involved.
+
+861
+00:40:55,953 --> 00:40:56,787
+Sorry?
+
+862
+00:40:56,871 --> 00:40:58,747
+I asked Bethany out. We're a couple.
+
+863
+00:40:59,290 --> 00:41:02,126
+-The little person? -Yeah, she's so brazen
+
+864
+00:41:02,918 --> 00:41:04,837
+and ballsy, and she takes no prisoners.
+
+865
+00:41:05,129 --> 00:41:07,798
+She reminds me of somebody I used to know years and years ago.
+
+866
+00:41:08,132 --> 00:41:09,633
+-Who? -Me.
+
+867
+00:41:09,717 --> 00:41:12,428
+-(chuckles) -Oh, I like her, Alan.
+
+868
+00:41:12,761 --> 00:41:15,514
+Something special's happening here. I feel giddy.
+
+869
+00:41:16,682 --> 00:41:18,893
+The only thing more exciting than meeting a new woman
+
+870
+00:41:18,976 --> 00:41:20,144
+is running into an old one.
+
+871
+00:41:20,519 --> 00:41:21,353
+Sally Heep.
+
+872
+00:41:22,188 --> 00:41:24,273
+-What is it about young girls? -Mm.
+
+873
+00:41:26,775 --> 00:41:28,486
+We look at ourselves through their eyes
+
+874
+00:41:28,569 --> 00:41:31,572
+-and feel relevant instead of... -Old and fat.
+
+875
+00:41:31,655 --> 00:41:32,865
+(Alan chuckles)
+
+876
+00:41:32,948 --> 00:41:33,908
+I must admit, Denny,
+
+877
+00:41:33,991 --> 00:41:37,286
+I don't like it that there's a huge trial going on in this firm,
+
+878
+00:41:37,369 --> 00:41:38,954
+and you and I aren't front and center.
+
+879
+00:41:39,038 --> 00:41:41,499
+-Mm. -It makes it difficult to remember
+
+880
+00:41:41,582 --> 00:41:44,376
+that in life, it's all about me.
+
+881
+00:41:49,507 --> 00:41:52,009
+-We haven't lost it, have we? -Don't be silly.
+
+882
+00:41:53,177 --> 00:41:56,263
+Oh, we may be less relevant,
+
+883
+00:41:56,347 --> 00:41:58,265
+but we're rich and famous.
+
+884
+00:41:59,266 --> 00:42:00,768
+We still got it, Alan.
+
+885
+00:42:02,144 --> 00:42:03,062
+Of course we do.
+
+886
+00:42:07,274 --> 00:42:08,526
+What is it we still got?
+
+887
+00:42:09,818 --> 00:42:11,028
+Young girls.
+
+888
+00:42:11,111 --> 00:42:14,406
+(blues music playing)
+
+889
+00:42:27,836 --> 00:42:28,921
+NARRATOR: Next on Boston Legal...
+
+890
+00:42:29,004 --> 00:42:30,506
+ALAN: When you just jump up and leave,
+
+891
+00:42:30,589 --> 00:42:32,424
+it makes me feel cheap... You're leaving?
+
+892
+00:42:32,508 --> 00:42:33,384
+Devalued...
+
+893
+00:42:33,467 --> 00:42:34,385
+Where are you going now?
+
+894
+00:42:34,468 --> 00:42:36,053
+-I'm in trial, Alan. -Skanky.
+
+895
+00:42:36,136 --> 00:42:38,597
+Scott is sexually obsessed with his own mother.
+
+896
+00:42:38,681 --> 00:42:40,432
+That was mostly what I was treating him for.
+
+897
+00:42:40,516 --> 00:42:42,434
+Mr. Coho, take your seat.
+
+898
+00:42:42,518 --> 00:42:44,061
+That's what you get, Mr. Dirty Mouth,
+
+899
+00:42:44,144 --> 00:42:46,105
+Mr. Lawyer Man Dirty Pants.
+
+900
+00:42:46,188 --> 00:42:49,400
+So in addition to risking disbarment, you may have guaranteed his conviction.
+
+901
+00:42:49,483 --> 00:42:51,360
+You just committed a fraud on the court.
+
+902
+00:42:51,443 --> 00:42:52,945
+Talk about reasonable doubt--
+
+903
+00:42:53,028 --> 00:42:55,614
+it could've been him, could've been him, could've been her.
+
+904
+00:42:55,698 --> 00:42:58,075
+MAN: We the jury find the defendant Scott Little...
+
+905
+00:42:59,493 --> 00:43:02,496
+(theme music playing)
+
