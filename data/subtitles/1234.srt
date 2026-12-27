@@ -1,0 +1,3352 @@
+﻿1
+00:00:01,202 --> 00:00:02,970
+Alan: Previously on "Boston legal"...
+
+2
+00:00:03,003 --> 00:00:04,972
+Ms. Colson, your firm took this case.
+
+3
+00:00:05,005 --> 00:00:07,975
+If Edwin poole lacks capacity to try it, then it falls to you.
+
+4
+00:00:08,008 --> 00:00:10,411
+Me? I don't practice criminal law.
+
+5
+00:00:10,444 --> 00:00:12,980
+You keep talking about a system of rules and regulations.
+
+6
+00:00:13,013 --> 00:00:14,415
+I'm in this for my life here.
+
+7
+00:00:14,448 --> 00:00:16,817
+I will give you the very best defense I know how,
+
+8
+00:00:16,850 --> 00:00:19,253
+but I will not allow myself to be in this for you.
+
+9
+00:00:19,287 --> 00:00:21,522
+It's hard, isn't it? What is?
+
+10
+00:00:21,555 --> 00:00:23,857
+To reconcile what we do and who we are sometimes.
+
+11
+00:00:23,891 --> 00:00:25,559
+I'm just doing a Job.
+
+12
+00:00:25,593 --> 00:00:27,328
+Sally's given me some information which, regrettably,
+
+13
+00:00:27,361 --> 00:00:28,929
+I'm ethically required to attack you with in court.
+
+14
+00:00:28,962 --> 00:00:30,531
+But I never said -- I'm talking, miles.
+
+15
+00:00:30,564 --> 00:00:31,765
+Alan -- I'm talking, Sally.
+
+16
+00:00:31,799 --> 00:00:34,168
+May I speak with you a moment?
+
+17
+00:00:34,202 --> 00:00:35,603
+I don't want to speak with you, Alan. If I told you miles was coming --
+
+18
+00:00:35,636 --> 00:00:37,171
+I do not want to speak with you.
+
+19
+00:00:37,205 --> 00:00:39,173
+Can you please walk away?
+
+20
+00:00:39,207 --> 00:00:41,375
+We either go forward or go in opposite directions,
+
+21
+00:00:41,409 --> 00:00:43,777
+because I don't like where we are now.
+
+22
+00:00:43,811 --> 00:00:46,714
+I think I'll just move forward.
+
+23
+00:01:00,161 --> 00:01:03,297
+Suspects were first observed at approximately 10:30 P.M.
+
+24
+00:01:03,331 --> 00:01:05,633
+Across the street from the station house.
+
+25
+00:01:05,666 --> 00:01:07,101
+Robin and catwoman stood guard
+
+26
+00:01:07,135 --> 00:01:09,370
+as Batman soaped an unoccupied police vehicle.
+
+27
+00:01:09,403 --> 00:01:11,739
+S.u.v., your honor, an egregious gas guzzler.
+
+28
+00:01:11,772 --> 00:01:14,608
+And filthy, by the way. Continue, officer.
+
+29
+00:01:14,642 --> 00:01:17,611
+Officer Brody and I approached. An altercation ensued.
+
+30
+00:01:17,645 --> 00:01:19,613
+We thought they were hooligans dressed in costume.
+
+31
+00:01:19,647 --> 00:01:21,249
+As the village people, perhaps.
+
+32
+00:01:21,282 --> 00:01:23,551
+Suspects then attempted to evade apprehension
+
+33
+00:01:23,584 --> 00:01:25,586
+by discharging one or more eggs in our direction.
+
+34
+00:01:25,619 --> 00:01:27,155
+The charges are vandalism,
+
+35
+00:01:27,188 --> 00:01:28,756
+resisting arrest, and pandering.
+
+36
+00:01:28,789 --> 00:01:30,758
+Pandering? Our only tricks were in conjunction
+
+37
+00:01:30,791 --> 00:01:32,760
+with our treating, and I do not look like a pimp.
+
+38
+00:01:32,793 --> 00:01:34,662
+You look like an idiot.
+
+39
+00:01:34,695 --> 00:01:36,597
+The cat's a known prostitute, your honor.
+
+40
+00:01:36,630 --> 00:01:39,633
+I object to that! All right, masks off now.
+
+41
+00:01:45,339 --> 00:01:47,341
+I know you.
+
+42
+00:01:47,375 --> 00:01:48,576
+Alan shore.
+
+43
+00:01:48,609 --> 00:01:50,444
+Good to see you, judge.
+
+44
+00:01:50,478 --> 00:01:52,413
+My colleague Tara Wilson.
+
+45
+00:01:52,446 --> 00:01:53,614
+Hello.
+
+46
+00:01:53,647 --> 00:01:55,616
+Would you care to explain to me
+
+47
+00:01:55,649 --> 00:01:58,652
+why two attorneys are out cavorting with a prostitute?
+
+48
+00:01:58,686 --> 00:02:01,289
+We needed somebody to be catwoman.
+
+49
+00:02:01,322 --> 00:02:02,756
+Someone with a whip.
+
+50
+00:02:02,790 --> 00:02:05,593
+Mr. Shore, while you are a gifted attorney,
+
+51
+00:02:05,626 --> 00:02:07,161
+you bring embarrassment and shame
+
+52
+00:02:07,195 --> 00:02:08,829
+to the legal community.
+
+53
+00:02:08,862 --> 00:02:10,798
+You're very kind, sir.
+
+54
+00:02:12,866 --> 00:02:14,468
+Case dismissed.
+
+55
+00:02:54,041 --> 00:02:57,010
+What's this with the markham settlement?
+
+56
+00:02:57,044 --> 00:02:59,413
+He refuses to sign. He keeps redlining US on language.
+
+57
+00:02:59,447 --> 00:03:02,015
+We think that he's postponing it until after the new year
+
+58
+00:03:02,049 --> 00:03:04,017
+for tax reasons. I'll keep pushing him as best I can.
+
+59
+00:03:04,051 --> 00:03:06,554
+On a personal aside, I'd like to remind everyone to vote.
+
+60
+00:03:06,587 --> 00:03:09,423
+It's our civic duty. Whatever our politics,
+
+61
+00:03:09,457 --> 00:03:12,192
+at the end of the day, we're Americans.
+
+62
+00:03:12,226 --> 00:03:14,262
+We bleed red, white, and blue.
+
+63
+00:03:14,295 --> 00:03:16,597
+Morgan vs. Rayburn.
+
+64
+00:03:16,630 --> 00:03:19,032
+Still in trial. The client survived his testimony barely.
+
+65
+00:03:19,066 --> 00:03:20,534
+Tara and I are pushing a settlement,
+
+66
+00:03:20,568 --> 00:03:23,437
+and on a personal aside, I'm bored. I beg your pardon?
+
+67
+00:03:23,471 --> 00:03:26,039
+You people keep assigning me these boring cases.
+
+68
+00:03:26,073 --> 00:03:28,075
+At my old firm, I got murderers.
+
+69
+00:03:28,108 --> 00:03:31,579
+I had clients who had touched themselves in public restrooms.
+
+70
+00:03:31,612 --> 00:03:33,180
+These are people you could root for,
+
+71
+00:03:33,213 --> 00:03:34,882
+not to mention relate to.
+
+72
+00:03:34,915 --> 00:03:37,585
+Is there some other place you'd rather be,
+
+73
+00:03:37,618 --> 00:03:39,052
+Mr. Shore?
+
+74
+00:03:39,086 --> 00:03:41,555
+Yes, I want to be on cable.
+
+75
+00:03:41,589 --> 00:03:44,592
+That's where all the best work is being done.
+
+76
+00:03:47,728 --> 00:03:49,397
+Who's doing the holcomb case?
+
+77
+00:03:49,430 --> 00:03:50,698
+Uh, that's Edwin poole.
+
+78
+00:03:50,731 --> 00:03:51,932
+Aren't you --
+
+79
+00:03:51,965 --> 00:03:53,801
+I just handled the decert motion.
+
+80
+00:03:53,834 --> 00:03:55,736
+I didn't prep the trial.
+
+81
+00:03:55,769 --> 00:03:57,571
+Surely, Edwin assigned it to somebody?
+
+82
+00:03:57,605 --> 00:04:00,140
+Well, um...
+
+83
+00:04:00,173 --> 00:04:03,444
+Actually...
+
+84
+00:04:07,581 --> 00:04:08,782
+Denny.
+
+85
+00:04:08,816 --> 00:04:11,985
+Are you handling the holcomb pharmaceuticals trial?
+
+86
+00:04:12,019 --> 00:04:14,087
+I am.
+
+87
+00:04:14,121 --> 00:04:17,257
+Are you prepared to try this case?
+
+88
+00:04:17,291 --> 00:04:19,059
+I will be.
+
+89
+00:04:19,092 --> 00:04:20,394
+You will be.
+
+90
+00:04:20,428 --> 00:04:23,464
+Are you aware the trial begins tomorrow?
+
+91
+00:04:31,505 --> 00:04:33,407
+We have a problem, Lori.
+
+92
+00:04:33,441 --> 00:04:35,409
+You at least need to backstop Denny here.
+
+93
+00:04:35,443 --> 00:04:37,244
+I don't -- I can't.
+
+94
+00:04:37,277 --> 00:04:39,580
+I'm in trial myself today.
+
+95
+00:04:39,613 --> 00:04:41,148
+In trial on what?
+
+96
+00:04:41,181 --> 00:04:44,518
+I, um, was assigned a case a couple of days ago,
+
+97
+00:04:44,552 --> 00:04:48,456
+which I sort of took.
+
+98
+00:04:48,489 --> 00:04:50,458
+What kind of case?
+
+99
+00:04:50,491 --> 00:04:53,293
+Uh, just a...
+
+100
+00:04:53,327 --> 00:04:55,429
+Homicide.
+
+101
+00:04:55,463 --> 00:04:57,465
+What?
+
+102
+00:04:57,498 --> 00:05:01,502
+Why are you suddenly taking court appointments?
+
+103
+00:05:01,535 --> 00:05:04,705
+I just need kind of a change, that's all.
+
+104
+00:05:04,738 --> 00:05:07,475
+Now everyone here is dissatisfied?
+
+105
+00:05:07,508 --> 00:05:09,176
+What is this?
+
+106
+00:05:09,209 --> 00:05:10,844
+The case I did last week --
+
+107
+00:05:10,878 --> 00:05:12,346
+it kind of awakened me a little.
+
+108
+00:05:12,380 --> 00:05:14,882
+I'm feeling the need to connect with people.
+
+109
+00:05:14,915 --> 00:05:16,116
+Criminal people.
+
+110
+00:05:16,149 --> 00:05:17,485
+Please don't trivialize this.
+
+111
+00:05:17,518 --> 00:05:19,487
+Criminal defense is a far cry
+
+112
+00:05:19,520 --> 00:05:21,455
+from criminal prosecution, Lori.
+
+113
+00:05:21,489 --> 00:05:22,823
+You won't like it.
+
+114
+00:05:22,856 --> 00:05:25,459
+How can you possibly know that before I even --
+
+115
+00:05:25,493 --> 00:05:27,495
+I know you.
+
+116
+00:05:32,099 --> 00:05:33,534
+So...
+
+117
+00:05:35,268 --> 00:05:37,337
+Shall we?
+
+118
+00:05:37,371 --> 00:05:39,507
+We shall. Do you have Morgan's address?
+
+119
+00:05:39,540 --> 00:05:41,809
+I do, but what I meant is...
+
+120
+00:05:41,842 --> 00:05:44,144
+Shall we continue where we left off last night?
+
+121
+00:05:44,177 --> 00:05:47,347
+In front of my building with you peeing in the planter.
+
+122
+00:05:47,381 --> 00:05:50,250
+I was about to burst. You should've let me come up.
+
+123
+00:05:50,283 --> 00:05:52,252
+That plant needed watering.
+
+124
+00:05:52,285 --> 00:05:55,155
+You should've let me come up, Tara.
+
+125
+00:05:55,188 --> 00:05:57,157
+It was 4:00 A.M. I let you up,
+
+126
+00:05:57,190 --> 00:05:59,393
+next thing we know, we're in the liquor cabinet.
+
+127
+00:05:59,427 --> 00:06:01,529
+Two minutes after that, passed out.
+
+128
+00:06:01,562 --> 00:06:04,197
+Robin sprawled across Batman.
+
+129
+00:06:04,231 --> 00:06:06,867
+What would they say at the hall of justice?
+
+130
+00:06:06,900 --> 00:06:10,404
+Was that what you were afraid of --
+
+131
+00:06:10,438 --> 00:06:12,205
+the sprawling?
+
+132
+00:06:12,239 --> 00:06:14,942
+I invited you out to get your mind off Sally.
+
+133
+00:06:14,975 --> 00:06:16,944
+You've succeeded.
+
+134
+00:06:16,977 --> 00:06:19,513
+It's back to an old, familiar wanton place.
+
+135
+00:06:19,547 --> 00:06:22,916
+Alan, we agreed that you and I couldn't work.
+
+136
+00:06:22,950 --> 00:06:25,352
+What was the reason again? I've forgotten.
+
+137
+00:06:25,385 --> 00:06:26,554
+It would be trouble.
+
+138
+00:06:26,587 --> 00:06:28,355
+One night out, we lose all control
+
+139
+00:06:28,388 --> 00:06:29,890
+and end up behind bars.
+
+140
+00:06:29,923 --> 00:06:32,259
+Which was utterly intoxicating, was it not,
+
+141
+00:06:32,292 --> 00:06:34,361
+losing control together? What about it, Tara?
+
+142
+00:06:34,394 --> 00:06:37,264
+After all this time, maybe we should undress.
+
+143
+00:06:37,297 --> 00:06:40,067
+We're late.
+
+144
+00:06:57,417 --> 00:06:59,219
+Thick file.
+
+145
+00:06:59,252 --> 00:07:01,288
+Of course it's a thick file.
+
+146
+00:07:01,321 --> 00:07:03,491
+It's a class action involving thousands of plaintiffs,
+
+147
+00:07:03,524 --> 00:07:05,826
+and it's complicated, Denny.
+
+148
+00:07:05,859 --> 00:07:07,160
+Thick file.
+
+149
+00:07:07,194 --> 00:07:09,463
+[ Sighs ] Look, all we can do is throw ourselves
+
+150
+00:07:09,497 --> 00:07:11,465
+at the mercy of the judge.
+
+151
+00:07:11,499 --> 00:07:13,601
+If you and I both go to see him
+
+152
+00:07:13,634 --> 00:07:15,302
+and explain Edwin's situation,
+
+153
+00:07:15,335 --> 00:07:17,170
+maybe he'll give US some time.
+
+154
+00:07:17,204 --> 00:07:21,041
+Thick file.
+
+155
+00:07:25,278 --> 00:07:27,447
+$70,000.
+
+156
+00:07:27,481 --> 00:07:29,517
+It's their opening offer.
+
+157
+00:07:29,550 --> 00:07:31,018
+Mm.
+
+158
+00:07:31,051 --> 00:07:33,353
+You seem like a very nice man, Mr. Morgan.
+
+159
+00:07:33,386 --> 00:07:36,289
+You also seem like a hypochondriac.
+
+160
+00:07:36,323 --> 00:07:37,658
+These headaches are real.
+
+161
+00:07:37,691 --> 00:07:39,126
+I have no doubt.
+
+162
+00:07:39,159 --> 00:07:41,161
+You've also complained on several occasions
+
+163
+00:07:41,194 --> 00:07:45,198
+that you were suffering from tanapox virus.
+
+164
+00:07:45,232 --> 00:07:46,967
+Because I noticed
+
+165
+00:07:47,000 --> 00:07:49,002
+the characteristic papular lesions.
+
+166
+00:07:49,036 --> 00:07:50,704
+They're very tender.
+
+167
+00:07:50,738 --> 00:07:53,106
+Approximately 2 centimeters in diameter.
+
+168
+00:07:53,140 --> 00:07:56,710
+You realize the tanapox virus is endemic to Equatorial Africa.
+
+169
+00:07:56,744 --> 00:07:58,178
+Yes.
+
+170
+00:07:58,211 --> 00:08:00,648
+Have you enjoyed your many visits to Equatorial Africa?
+
+171
+00:08:00,681 --> 00:08:02,282
+I've never been there.
+
+172
+00:08:02,315 --> 00:08:04,484
+Ah. Then perhaps...
+
+173
+00:08:04,518 --> 00:08:07,487
+You can see the outline of our problem, Mr. Morgan.
+
+174
+00:08:07,521 --> 00:08:09,523
+Look, it's not my fault.
+
+175
+00:08:09,557 --> 00:08:13,060
+I go to the library, and I read books.
+
+176
+00:08:13,093 --> 00:08:15,896
+And I try to understand how I might get better,
+
+177
+00:08:15,929 --> 00:08:18,231
+but sometimes, the books -- they scare me even more
+
+178
+00:08:18,265 --> 00:08:22,202
+because they describe diseases I didn't even know I had.
+
+179
+00:08:23,904 --> 00:08:27,174
+Maybe I am a hypochondriac.
+
+180
+00:08:27,207 --> 00:08:30,878
+What do you take for that?
+
+181
+00:08:36,550 --> 00:08:39,086
+Miss Colson, I have never been in a fight before.
+
+182
+00:08:39,119 --> 00:08:41,088
+Okay, we need to be able to call a witness or two
+
+183
+00:08:41,121 --> 00:08:43,090
+who can speak to your nonviolent character.
+
+184
+00:08:43,123 --> 00:08:44,524
+Well, I told you -- my mother.
+
+185
+00:08:44,558 --> 00:08:46,694
+Mothers tend to come off as biased.
+
+186
+00:08:46,727 --> 00:08:49,262
+There's gotta be somebody else.
+
+187
+00:08:49,296 --> 00:08:51,665
+Friends, coworkers. There's gotta be somebody.
+
+188
+00:08:51,699 --> 00:08:53,834
+Well, I live at home, I work at home,
+
+189
+00:08:53,867 --> 00:08:58,271
+I hardly ever go out. My mother's the only one --
+
+190
+00:08:58,305 --> 00:09:00,608
+but I gotta warn you,
+
+191
+00:09:00,641 --> 00:09:03,010
+she doesn't make the best impression.
+
+192
+00:09:03,043 --> 00:09:05,245
+What do you mean?
+
+193
+00:09:05,278 --> 00:09:07,280
+Well, she's got a glass eye.
+
+194
+00:09:07,314 --> 00:09:12,519
+And it doesn't fit so good, and when she gets upset...
+
+195
+00:09:12,552 --> 00:09:15,122
+If you put her on the stand,
+
+196
+00:09:15,155 --> 00:09:17,758
+don't get her upset.
+
+197
+00:09:17,791 --> 00:09:21,561
+I went up to the bar to get a few drinks,
+
+198
+00:09:21,595 --> 00:09:24,197
+and when I turned around, that's when I saw, uh,
+
+199
+00:09:24,231 --> 00:09:26,299
+Jared and him exchanging words.
+
+200
+00:09:26,333 --> 00:09:28,201
+And I could tell it wasn't friendly.
+
+201
+00:09:28,235 --> 00:09:29,703
+By "him"...
+
+202
+00:09:29,737 --> 00:09:30,771
+The defendant.
+
+203
+00:09:30,804 --> 00:09:32,239
+So I started heading back,
+
+204
+00:09:32,272 --> 00:09:34,474
+and the place was really packed.
+
+205
+00:09:34,507 --> 00:09:36,710
+So I was kinda blocked. That's when I saw
+
+206
+00:09:36,744 --> 00:09:38,912
+Jared push him, and then Jared took a swing,
+
+207
+00:09:38,946 --> 00:09:41,081
+and that was it.
+
+208
+00:09:41,114 --> 00:09:42,549
+What was "it"?
+
+209
+00:09:42,582 --> 00:09:44,584
+Tell US what you saw.
+
+210
+00:09:44,618 --> 00:09:47,087
+The defendant just fired a shot right at Jared's throat,
+
+211
+00:09:47,120 --> 00:09:49,990
+and Jared collapsed to the ground.
+
+212
+00:09:50,023 --> 00:09:51,625
+When I got there,
+
+213
+00:09:51,659 --> 00:09:53,794
+he was hardly breathing, and...
+
+214
+00:09:53,827 --> 00:09:55,796
+He was making, like, a sucking noise.
+
+215
+00:09:55,829 --> 00:09:57,998
+And then he just stopped breathing.
+
+216
+00:09:58,031 --> 00:09:59,499
+And I tried to do mouth-to-mouth,
+
+217
+00:09:59,532 --> 00:10:02,135
+and so did another guy who said he knew cpr,
+
+218
+00:10:02,169 --> 00:10:03,904
+but he...
+
+219
+00:10:03,937 --> 00:10:06,740
+He just died
+
+220
+00:10:06,774 --> 00:10:08,742
+right there on the floor.
+
+221
+00:10:08,776 --> 00:10:10,510
+Okay.
+
+222
+00:10:10,543 --> 00:10:12,512
+Now, Mr. Quinlan, this is important.
+
+223
+00:10:12,545 --> 00:10:15,816
+Describe the punch as best you can.
+
+224
+00:10:15,849 --> 00:10:17,985
+It was a short, direct punch,
+
+225
+00:10:18,018 --> 00:10:21,121
+and I could tell by the way he was holding his hand
+
+226
+00:10:21,154 --> 00:10:23,924
+and how he threw the punch
+
+227
+00:10:23,957 --> 00:10:26,694
+that he knew martial arts.
+
+228
+00:10:26,727 --> 00:10:28,495
+It was a kill punch.
+
+229
+00:10:28,528 --> 00:10:30,263
+Objection! Sustained.
+
+230
+00:10:30,297 --> 00:10:32,099
+Why, in your lay opinion, sir,
+
+231
+00:10:32,132 --> 00:10:33,934
+did you regard it as a kill punch?
+
+232
+00:10:33,967 --> 00:10:35,703
+Objection. Overruled.
+
+233
+00:10:35,736 --> 00:10:37,838
+He can answer.
+
+234
+00:10:37,871 --> 00:10:40,640
+By hitting the throat, you can make it collapse,
+
+235
+00:10:40,674 --> 00:10:43,643
+and then the person suffocates.
+
+236
+00:10:43,677 --> 00:10:45,979
+Which is exactly what happened.
+
+237
+00:10:46,013 --> 00:10:48,882
+Okay.
+
+238
+00:10:48,916 --> 00:10:51,885
+You didn't actually see the altercation begin.
+
+239
+00:10:51,919 --> 00:10:54,454
+You turned around, and they were having words.
+
+240
+00:10:54,487 --> 00:10:56,289
+That's right.
+
+241
+00:10:56,323 --> 00:10:58,859
+You couldn't hear what was said? No.
+
+242
+00:10:58,892 --> 00:11:00,961
+Mr. Quinlan, when the police arrived and questioned you,
+
+243
+00:11:00,994 --> 00:11:03,330
+did you tell them that you recognized my client's punch
+
+244
+00:11:03,363 --> 00:11:05,966
+as a form of martial arts? No, I was prob--
+
+245
+00:11:05,999 --> 00:11:08,869
+did you demonstrate to them the fist you just made
+
+246
+00:11:08,902 --> 00:11:11,071
+for the jury? I was too shook up.
+
+247
+00:11:11,104 --> 00:11:13,741
+In fact, you made no mention of martial arts
+
+248
+00:11:13,774 --> 00:11:16,309
+until after it was published in the newspapers.
+
+249
+00:11:16,343 --> 00:11:18,078
+And when I read it, it clicked.
+
+250
+00:11:18,111 --> 00:11:20,180
+It all made perfect sense, because that's what I saw.
+
+251
+00:11:20,213 --> 00:11:22,182
+You just forgot to mention it
+
+252
+00:11:22,215 --> 00:11:25,853
+when the police specifically asked you what you saw.
+
+253
+00:11:25,886 --> 00:11:28,856
+How many beers had you had that night, sir?
+
+254
+00:11:28,889 --> 00:11:30,023
+Three.
+
+255
+00:11:30,057 --> 00:11:32,592
+How many beers had Jared Grant had?
+
+256
+00:11:32,625 --> 00:11:33,927
+Three.
+
+257
+00:11:33,961 --> 00:11:35,863
+So you admittedly couldn't hear the exchange,
+
+258
+00:11:35,896 --> 00:11:39,099
+you admittedly didn't see the altercation begin,
+
+259
+00:11:39,132 --> 00:11:43,336
+and you'd been drinking.
+
+260
+00:11:43,370 --> 00:11:46,073
+Certainly no one could anticipate
+
+261
+00:11:46,106 --> 00:11:47,540
+Edwin poole's illness.
+
+262
+00:11:47,574 --> 00:11:49,542
+This unanticipated illness occurred weeks ago.
+
+263
+00:11:49,576 --> 00:11:51,544
+You come to me the day before the trial?
+
+264
+00:11:51,578 --> 00:11:52,913
+The simple truth is,
+
+265
+00:11:52,946 --> 00:11:54,915
+this one fell through the cracks.
+
+266
+00:11:54,948 --> 00:11:56,850
+The plaintiff has witnesses from out of town.
+
+267
+00:11:56,884 --> 00:11:58,285
+We'd be willing to assume those costs.
+
+268
+00:11:58,318 --> 00:12:00,087
+Gee, what a swell bunch of guys.
+
+269
+00:12:00,120 --> 00:12:02,756
+Your honor -- oh, no, no, no, I'm sick of this.
+
+270
+00:12:02,790 --> 00:12:04,557
+Your firm has employed a strategy
+
+271
+00:12:04,591 --> 00:12:06,226
+of systemic heel-dragging. It is immoral.
+
+272
+00:12:06,259 --> 00:12:07,895
+Edwin poole is the only one who kno--
+
+273
+00:12:07,928 --> 00:12:10,097
+whose fault is that? You people should be sued for malpractice.
+
+274
+00:12:10,130 --> 00:12:12,565
+Brian, you and I have a relationship.
+
+275
+00:12:12,599 --> 00:12:14,534
+I think of you as a friend.
+
+276
+00:12:14,567 --> 00:12:16,904
+Well, that friendship has gotta take a back seat to principle,
+
+277
+00:12:16,937 --> 00:12:18,205
+I'm sorry.
+
+278
+00:12:18,238 --> 00:12:20,540
+Well, you know, Brian, given our relationship,
+
+279
+00:12:20,573 --> 00:12:22,976
+I feel entitled to be honest the way friends are
+
+280
+00:12:23,010 --> 00:12:24,477
+during difficult times.
+
+281
+00:12:24,511 --> 00:12:27,547
+Can I be honest with you, Brian?
+
+282
+00:12:27,580 --> 00:12:29,749
+Please. Denny...
+
+283
+00:12:29,783 --> 00:12:31,785
+You're a bastard, and a greedy one at that.
+
+284
+00:12:31,819 --> 00:12:33,921
+This is a class action. You get credit
+
+285
+00:12:33,954 --> 00:12:36,756
+for all the consolidated cases in one fell swoop.
+
+286
+00:12:36,790 --> 00:12:38,758
+You're looking to make presiding judge.
+
+287
+00:12:38,792 --> 00:12:40,160
+You need that credit by calendar year's end.
+
+288
+00:12:40,193 --> 00:12:42,462
+That's why you're desperate to move this thing forward --
+
+289
+00:12:42,495 --> 00:12:43,831
+to pad your docket.
+
+290
+00:12:43,864 --> 00:12:46,299
+This is about ambition, not morality,
+
+291
+00:12:46,333 --> 00:12:48,501
+you greedy, sniveling little wop.
+
+292
+00:12:52,139 --> 00:12:54,107
+Motion for continuance denied.
+
+293
+00:12:54,141 --> 00:12:56,409
+You know what I'm gonna do, Brian,
+
+294
+00:12:56,443 --> 00:12:59,346
+just to show you there are no hard feelings?
+
+295
+00:13:01,849 --> 00:13:03,851
+I'm gonna sleep with your wife.
+
+296
+00:13:22,235 --> 00:13:26,039
+It is our recommendation that you discharge US
+
+297
+00:13:26,073 --> 00:13:27,674
+as counsel.
+
+298
+00:13:27,707 --> 00:13:30,043
+Ask the judge for time to find new attorneys.
+
+299
+00:13:30,077 --> 00:13:33,346
+The only alternative is proceeding tomorrow,
+
+300
+00:13:33,380 --> 00:13:36,549
+which I don't think we want to do.
+
+301
+00:13:36,583 --> 00:13:39,119
+Edwin poole never even gave US this trial date.
+
+302
+00:13:39,152 --> 00:13:42,722
+He told US it was continued indefinitely.
+
+303
+00:13:42,755 --> 00:13:45,358
+Which is why we're suggesting that you discharge US.
+
+304
+00:13:45,392 --> 00:13:48,061
+He has got to give you time to find new counsel.
+
+305
+00:13:48,095 --> 00:13:50,230
+You have to handle this, Sally.
+
+306
+00:13:50,263 --> 00:13:51,531
+Me?
+
+307
+00:13:51,564 --> 00:13:53,533
+Look, I have this thing about glass eyes.
+
+308
+00:13:53,566 --> 00:13:55,535
+I once had a teacher with a glass eye,
+
+309
+00:13:55,568 --> 00:13:57,537
+and sometimes when he'd get mad,
+
+310
+00:13:57,570 --> 00:13:59,639
+he'd take it out and whack it on his desk.
+
+311
+00:13:59,672 --> 00:14:00,908
+It gave me nightmares.
+
+312
+00:14:00,941 --> 00:14:02,042
+Hi there.
+
+313
+00:14:02,075 --> 00:14:03,911
+Hey.
+
+314
+00:14:03,944 --> 00:14:05,545
+What was that?
+
+315
+00:14:05,578 --> 00:14:08,115
+Nothing.
+
+316
+00:14:11,784 --> 00:14:13,686
+Someone just seems a little overeager
+
+317
+00:14:13,720 --> 00:14:16,789
+to rekindle the flame with Alan shore.
+
+318
+00:14:22,029 --> 00:14:23,863
+The offer was firm at $70,000.
+
+319
+00:14:23,897 --> 00:14:27,500
+Yes, we thought if you'd UN-firm it to $125,000,
+
+320
+00:14:27,534 --> 00:14:28,936
+we could be done.
+
+321
+00:14:28,969 --> 00:14:31,104
+Your client wouldn't have to testify tomorrow,
+
+322
+00:14:31,138 --> 00:14:33,106
+which, of course, would free him up
+
+323
+00:14:33,140 --> 00:14:35,075
+to misdiagnose others.
+
+324
+00:14:35,108 --> 00:14:37,077
+You don't seem to get it, Mr. Shore.
+
+325
+00:14:37,110 --> 00:14:38,745
+We offered $70,000 as nuisance change.
+
+326
+00:14:38,778 --> 00:14:40,413
+Yes. We just feel Mr. Morgan
+
+327
+00:14:40,447 --> 00:14:43,750
+is a much bigger nuisance than you give him credit for.
+
+328
+00:14:43,783 --> 00:14:45,285
+And I'm an enormous nuisance.
+
+329
+00:14:45,318 --> 00:14:47,921
+We should get something for that.
+
+330
+00:14:58,999 --> 00:15:00,633
+I feel nauseous.
+
+331
+00:15:00,667 --> 00:15:02,402
+You'll be fine.
+
+332
+00:15:07,440 --> 00:15:09,142
+Knock on it.
+
+333
+00:15:09,176 --> 00:15:10,910
+You knock on it. Sally --
+
+334
+00:15:10,944 --> 00:15:13,113
+if I'm doing the talking, the least you could do is --
+
+335
+00:15:13,146 --> 00:15:14,747
+aah! Aah!
+
+336
+00:15:14,781 --> 00:15:16,950
+You his lawyers? Hi.
+
+337
+00:15:16,984 --> 00:15:18,618
+Hi.
+
+338
+00:15:18,651 --> 00:15:20,220
+I'm Sally heep. This is...
+
+339
+00:15:20,253 --> 00:15:21,888
+Lori Colson. Hello.
+
+340
+00:15:21,921 --> 00:15:24,324
+Uh, we just wanted to ask you a few questions, Mrs. Binder,
+
+341
+00:15:24,357 --> 00:15:25,725
+if we could.
+
+342
+00:15:25,758 --> 00:15:27,794
+Come on in.
+
+343
+00:15:27,827 --> 00:15:31,431
+He's a wonderful boy with a gentle heart.
+
+344
+00:15:31,464 --> 00:15:33,967
+Yes, our problem is
+
+345
+00:15:34,001 --> 00:15:37,770
+you seem to be the only person to truly know him.
+
+346
+00:15:37,804 --> 00:15:39,472
+[ Sighs ]
+
+347
+00:15:39,506 --> 00:15:41,941
+He think I'll make a bad witness on account of the eye.
+
+348
+00:15:41,975 --> 00:15:44,277
+It's glass, you see. Look close.
+
+349
+00:15:47,780 --> 00:15:50,350
+Yes.
+
+350
+00:15:50,383 --> 00:15:52,085
+Yeah.
+
+351
+00:15:52,119 --> 00:15:54,087
+The thing is,
+
+352
+00:15:54,121 --> 00:15:57,290
+the prosecution is obviously claiming
+
+353
+00:15:57,324 --> 00:16:00,293
+that Jason's heart is not gentle.
+
+354
+00:16:00,327 --> 00:16:02,996
+Has he ever been in trouble? Has he ever been arrested?
+
+355
+00:16:03,030 --> 00:16:05,965
+Has he ever caused any problems for anybody?
+
+356
+00:16:05,999 --> 00:16:09,702
+No, he is a nice young man, and it's the way I raised him.
+
+357
+00:16:09,736 --> 00:16:12,872
+That's exactly what we'll need you to say.
+
+358
+00:16:12,905 --> 00:16:15,808
+I'm also maybe gonna take you shopping, get your hair done.
+
+359
+00:16:15,842 --> 00:16:17,377
+The more presentable --
+
+360
+00:16:17,410 --> 00:16:19,712
+he deserved to die -- Jared Grant.
+
+361
+00:16:19,746 --> 00:16:22,315
+Why do you say that?
+
+362
+00:16:22,349 --> 00:16:24,951
+He beat up my Jason. Well, he didn't exactly beat him up.
+
+363
+00:16:24,984 --> 00:16:27,554
+There was an altercation. He beat him up. The man is evil,
+
+364
+00:16:27,587 --> 00:16:30,557
+and he deserved to die! Let's calm down --
+
+365
+00:16:30,590 --> 00:16:32,092
+he deserved it, I tell you!
+
+366
+00:16:44,037 --> 00:16:45,638
+Dr. Rayburn,
+
+367
+00:16:45,672 --> 00:16:48,675
+over the six months that Mr. Morgan was in your care,
+
+368
+00:16:48,708 --> 00:16:51,744
+how many visits did he make to your practice?
+
+369
+00:16:51,778 --> 00:16:52,879
+38.
+
+370
+00:16:52,912 --> 00:16:54,347
+Is that a lot?
+
+371
+00:16:54,381 --> 00:16:56,683
+Four times as many as any other patient.
+
+372
+00:16:56,716 --> 00:16:58,885
+We joked he was the office mascot.
+
+373
+00:16:58,918 --> 00:17:00,820
+You name the condition...
+
+374
+00:17:00,853 --> 00:17:02,822
+Mr. Morgan was convinced he had it.
+
+375
+00:17:02,855 --> 00:17:04,424
+Cold, flu, bronchitis,
+
+376
+00:17:04,457 --> 00:17:08,228
+shingles, adult onset diabetes.
+
+377
+00:17:08,261 --> 00:17:10,697
+I never complained of adult onset diabetes.
+
+378
+00:17:10,730 --> 00:17:13,200
+That's characterized by excessive thirst.
+
+379
+00:17:13,233 --> 00:17:16,369
+Does it seem to you like I've been drinking a lot today?
+
+380
+00:17:16,403 --> 00:17:18,371
+I'm sure you're fine, Bill.
+
+381
+00:17:18,405 --> 00:17:20,373
+Mr. Morgan contends your neglect
+
+382
+00:17:20,407 --> 00:17:23,176
+drove him to this state.
+
+383
+00:17:23,210 --> 00:17:26,045
+The truth is, I bent over backwards to accommodate him.
+
+384
+00:17:26,079 --> 00:17:28,047
+He always needed to be seen immediately,
+
+385
+00:17:28,081 --> 00:17:31,751
+and busy as my practice is, I always made the time.
+
+386
+00:17:31,784 --> 00:17:33,386
+I applaud you, sir,
+
+387
+00:17:33,420 --> 00:17:34,954
+for your tireless commitment to my client.
+
+388
+00:17:34,987 --> 00:17:36,289
+What a guy.
+
+389
+00:17:36,323 --> 00:17:39,292
+Objection. Sustained.
+
+390
+00:17:39,326 --> 00:17:42,562
+So these 38 visits -- on the house?
+
+391
+00:17:42,595 --> 00:17:43,896
+I'm sorry?
+
+392
+00:17:43,930 --> 00:17:45,398
+They were free visits?
+
+393
+00:17:45,432 --> 00:17:47,134
+No.
+
+394
+00:17:47,167 --> 00:17:49,636
+Oh.
+
+395
+00:17:49,669 --> 00:17:52,905
+So you charged him. That makes sense.
+
+396
+00:17:52,939 --> 00:17:56,476
+So with all his complaining, his incapacitation,
+
+397
+00:17:56,509 --> 00:17:58,911
+that pinched look on his face,
+
+398
+00:17:58,945 --> 00:18:01,114
+there's nothing wrong with him.
+
+399
+00:18:01,148 --> 00:18:03,483
+Nothing clinically, no. It's in his head.
+
+400
+00:18:03,516 --> 00:18:05,885
+Traditional home for the migraine, is it not?
+
+401
+00:18:05,918 --> 00:18:07,720
+It's psychosomatic.
+
+402
+00:18:07,754 --> 00:18:10,257
+He's a classic hypochondriac.
+
+403
+00:18:10,290 --> 00:18:11,491
+I see.
+
+404
+00:18:11,524 --> 00:18:13,092
+Well, there's a diagnosis.
+
+405
+00:18:13,126 --> 00:18:16,463
+Tell me, what treatment did you prescribe
+
+406
+00:18:16,496 --> 00:18:18,565
+for my client's classic hypochondria?
+
+407
+00:18:18,598 --> 00:18:20,833
+I'm a general practitioner, not a psychiatrist.
+
+408
+00:18:20,867 --> 00:18:24,003
+So you referred him out to...Whom?
+
+409
+00:18:24,036 --> 00:18:25,438
+No one in particular.
+
+410
+00:18:25,472 --> 00:18:27,440
+I did tell him he needed help.
+
+411
+00:18:27,474 --> 00:18:30,610
+I believe I even gave him a list of practitioners.
+
+412
+00:18:30,643 --> 00:18:33,846
+Ah. So he kept coming to you, you kept taking his money,
+
+413
+00:18:33,880 --> 00:18:37,617
+you did not treat him, and you referred him to...
+
+414
+00:18:37,650 --> 00:18:40,453
+No one in particular.
+
+415
+00:18:40,487 --> 00:18:42,489
+I'm a g.P.
+
+416
+00:18:42,522 --> 00:18:44,757
+I told him to seek mental treatment.
+
+417
+00:18:44,791 --> 00:18:48,361
+I advised it. I can't force it.
+
+418
+00:18:48,395 --> 00:18:50,297
+Once again, he kept coming,
+
+419
+00:18:50,330 --> 00:18:53,666
+you kept taking the money, and you referred him to...
+
+420
+00:18:53,700 --> 00:18:56,669
+No one in particular.
+
+421
+00:19:09,416 --> 00:19:11,384
+So you now want to fire your lawyers?
+
+422
+00:19:11,418 --> 00:19:13,052
+Yes, your honor.
+
+423
+00:19:13,085 --> 00:19:15,054
+We had no idea trial was about to start.
+
+424
+00:19:15,087 --> 00:19:16,989
+That's how incompetent these people are.
+
+425
+00:19:17,023 --> 00:19:18,625
+And I suppose you had no idea
+
+426
+00:19:18,658 --> 00:19:20,293
+your company was bilking senior citizens?
+
+427
+00:19:20,327 --> 00:19:22,862
+Certainly your honor intends to keep an open mind
+
+428
+00:19:22,895 --> 00:19:25,064
+with regard to the -- okay, here's the deal.
+
+429
+00:19:25,097 --> 00:19:27,500
+I give you one day to find new counsel -- 24 hours.
+
+430
+00:19:27,534 --> 00:19:30,470
+After that, I'm fining you $250,000 a day
+
+431
+00:19:30,503 --> 00:19:32,672
+for any further delay.
+
+432
+00:19:36,509 --> 00:19:38,245
+It almost seemed personal.
+
+433
+00:19:38,278 --> 00:19:40,480
+Have you done anything to upset this guy?
+
+434
+00:19:40,513 --> 00:19:42,249
+Not that I can think of.
+
+435
+00:19:42,282 --> 00:19:44,351
+Well, look, aside from preparation concerns,
+
+436
+00:19:44,384 --> 00:19:46,586
+we got a bigger problem. This judge -- he's biased.
+
+437
+00:19:46,619 --> 00:19:48,688
+This is what I propose we do --
+
+438
+00:19:48,721 --> 00:19:51,057
+file an interlocutory appeal and ask --
+
+439
+00:19:51,090 --> 00:19:52,425
+at $250,000 a day.
+
+440
+00:19:52,459 --> 00:19:54,994
+While we're filing that appeal, we'll go forward.
+
+441
+00:19:55,027 --> 00:19:56,996
+Should we win, we can suspend the trial.
+
+442
+00:19:57,029 --> 00:19:58,665
+Should we lose, we won't incur the fine.
+
+443
+00:19:58,698 --> 00:20:01,368
+But are you people ready to try this case?
+
+444
+00:20:01,401 --> 00:20:03,570
+I can try it.
+
+445
+00:20:03,603 --> 00:20:06,506
+Denny crane.
+
+446
+00:20:06,539 --> 00:20:09,576
+There were some settlement discussions
+
+447
+00:20:09,609 --> 00:20:12,379
+that broke down. If Denny can open big,
+
+448
+00:20:12,412 --> 00:20:15,014
+that might bring them back to the table,
+
+449
+00:20:15,047 --> 00:20:17,684
+which may be the best way to go at this point.
+
+450
+00:20:17,717 --> 00:20:20,787
+It was four years ago at a Park in Brighton.
+
+451
+00:20:20,820 --> 00:20:23,690
+You met the defendant. Well, I didn't exactly meet him.
+
+452
+00:20:23,723 --> 00:20:25,425
+Well, what then?
+
+453
+00:20:25,458 --> 00:20:27,894
+I beat the crap out of him.
+
+454
+00:20:27,927 --> 00:20:29,028
+Excuse me.
+
+455
+00:20:29,061 --> 00:20:30,963
+I was a different person then.
+
+456
+00:20:30,997 --> 00:20:33,766
+Okay, Mr. Stone, we need to be very specific
+
+457
+00:20:33,800 --> 00:20:35,402
+about what happened back then.
+
+458
+00:20:35,435 --> 00:20:37,737
+Well, he tried to get into a game of pickup hoops.
+
+459
+00:20:37,770 --> 00:20:40,139
+Me and another guy in the game -- we started
+
+460
+00:20:40,172 --> 00:20:43,410
+dissing him a little. He said something back,
+
+461
+00:20:43,443 --> 00:20:45,412
+and we beat him up pretty good. I'm not proud of it.
+
+462
+00:20:45,445 --> 00:20:47,213
+And you're sure it was Jason binder.
+
+463
+00:20:47,246 --> 00:20:49,215
+Yeah, when I saw his picture on the news,
+
+464
+00:20:49,248 --> 00:20:51,484
+I remembered his face. It was definitely him.
+
+465
+00:20:51,518 --> 00:20:54,321
+And what about the other guy who beat him up?
+
+466
+00:20:54,354 --> 00:20:57,189
+Jared Grant, the guy he killed.
+
+467
+00:21:01,461 --> 00:21:03,596
+You lied to me.
+
+468
+00:21:03,630 --> 00:21:05,565
+Not only were you in a fight before --
+
+469
+00:21:05,598 --> 00:21:06,933
+it doesn't prove anything.
+
+470
+00:21:06,966 --> 00:21:08,335
+Now they have a motive, Jason.
+
+471
+00:21:08,368 --> 00:21:10,437
+The victim beats you up four years ago,
+
+472
+00:21:10,470 --> 00:21:12,972
+you take up tae Kwon do, you just so happen
+
+473
+00:21:13,005 --> 00:21:15,442
+to encounter him, at which point you kill him?
+
+474
+00:21:15,475 --> 00:21:16,776
+It wasn't like that.
+
+475
+00:21:16,809 --> 00:21:19,979
+That's why your mom said he deserved to die, because --
+
+476
+00:21:20,012 --> 00:21:23,082
+it wasn't like that.
+
+477
+00:21:23,115 --> 00:21:25,985
+What am I supposed to argue now?
+
+478
+00:21:26,018 --> 00:21:27,487
+Let's have it, Jason.
+
+479
+00:21:27,520 --> 00:21:29,356
+Did you go to that bar to get revenge?
+
+480
+00:21:29,389 --> 00:21:31,358
+I went there to stand up to him.
+
+481
+00:21:31,391 --> 00:21:35,995
+You have no idea how haunted I was by...
+
+482
+00:21:36,028 --> 00:21:39,332
+I didn't even put up my hands four years ago.
+
+483
+00:21:39,366 --> 00:21:42,435
+It wasn't getting beat up that stuck with me.
+
+484
+00:21:42,469 --> 00:21:46,506
+It was that I didn't even...
+
+485
+00:21:46,539 --> 00:21:50,810
+I just let myself get beat up.
+
+486
+00:21:50,843 --> 00:21:53,346
+So you took up martial arts.
+
+487
+00:21:53,380 --> 00:21:55,448
+And I went there to stand up to him.
+
+488
+00:21:55,482 --> 00:21:57,384
+I didn't plan to fight.
+
+489
+00:21:57,417 --> 00:22:00,853
+I certainly didn't go there to kill him.
+
+490
+00:22:00,887 --> 00:22:03,289
+Then when he swung at me,
+
+491
+00:22:03,322 --> 00:22:05,558
+I just...
+
+492
+00:22:05,592 --> 00:22:08,428
+I swung back.
+
+493
+00:22:10,830 --> 00:22:12,832
+I never meant to kill him.
+
+494
+00:22:34,721 --> 00:22:37,089
+Who are we overbilling --
+
+495
+00:22:37,123 --> 00:22:39,158
+medicare or senior citizens?
+
+496
+00:22:39,191 --> 00:22:41,861
+Both, but medicare isn't suing US.
+
+497
+00:22:41,894 --> 00:22:43,830
+"US." meaning the drug company.
+
+498
+00:22:43,863 --> 00:22:45,331
+Correct.
+
+499
+00:22:45,364 --> 00:22:47,734
+But if the hospitals are doing the overcharging,
+
+500
+00:22:47,767 --> 00:22:49,736
+why are the seniors suing the drug company?
+
+501
+00:22:49,769 --> 00:22:51,738
+Denny, we've been over this before.
+
+502
+00:22:51,771 --> 00:22:53,339
+The drug company, our client,
+
+503
+00:22:53,372 --> 00:22:55,542
+has the sweetheart deals with the hospitals.
+
+504
+00:22:55,575 --> 00:22:57,577
+We give them rebates so they disguise the real cost
+
+505
+00:22:57,610 --> 00:22:59,679
+of the drugs. They then Bill medicare
+
+506
+00:22:59,712 --> 00:23:02,181
+for the higher -- allegedly inflated -- costs.
+
+507
+00:23:02,214 --> 00:23:04,250
+Really. What's our defense to that?
+
+508
+00:23:08,888 --> 00:23:10,523
+$75,000.
+
+509
+00:23:10,557 --> 00:23:12,625
+You've upped your offer by $5,000.
+
+510
+00:23:12,659 --> 00:23:14,727
+We feel it's generous,
+
+511
+00:23:14,761 --> 00:23:17,530
+particularly when your client's injuries aren't real.
+
+512
+00:23:17,564 --> 00:23:19,131
+They're real.
+
+513
+00:23:19,165 --> 00:23:20,600
+All right, Bill.
+
+514
+00:23:20,633 --> 00:23:22,234
+You know, Mr. Morgan,
+
+515
+00:23:22,268 --> 00:23:24,236
+I don't typically counsel opposing parties,
+
+516
+00:23:24,270 --> 00:23:26,639
+but I might advise a legal malpractice claim
+
+517
+00:23:26,673 --> 00:23:28,708
+against the attorney who filled your head
+
+518
+00:23:28,741 --> 00:23:30,409
+with million-dollar windfalls.
+
+519
+00:23:30,443 --> 00:23:33,245
+You seem to have a little something wedged
+
+520
+00:23:33,279 --> 00:23:36,816
+between numbers four and five.
+
+521
+00:23:40,119 --> 00:23:41,888
+Hmm...
+
+522
+00:23:41,921 --> 00:23:44,390
+I guess it's just part of your mouth.
+
+523
+00:23:44,423 --> 00:23:47,494
+One last proposal that's entirely possible --
+
+524
+00:23:47,527 --> 00:23:50,129
+I'm kidding, by the way, depending upon your reaction --
+
+525
+00:23:50,162 --> 00:23:52,899
+$300,000, sealed.
+
+526
+00:23:52,932 --> 00:23:55,635
+We kick back $50,000 to you under the table.
+
+527
+00:23:55,668 --> 00:23:58,170
+Mr. Shore, I guarantee you,
+
+528
+00:23:58,204 --> 00:24:01,007
+I am not that kind of attorney.
+
+529
+00:24:01,040 --> 00:24:03,109
+Really. Gosh, I am.
+
+530
+00:24:03,142 --> 00:24:04,811
+I should report you directly to the bar,
+
+531
+00:24:04,844 --> 00:24:06,746
+if not the district attorney.
+
+532
+00:24:06,779 --> 00:24:09,215
+Well, if that's how you feel, then I was kidding.
+
+533
+00:24:12,985 --> 00:24:15,287
+I'm going to the judge now.
+
+534
+00:24:15,321 --> 00:24:16,523
+Excellent. New trial.
+
+535
+00:24:16,556 --> 00:24:19,258
+That'll certainly cost your client
+
+536
+00:24:19,291 --> 00:24:22,461
+much more than $75,000.
+
+537
+00:24:22,495 --> 00:24:25,397
+Your offer is rejected.
+
+538
+00:24:30,369 --> 00:24:32,705
+Suppose he does... Go to the judge.
+
+539
+00:24:32,739 --> 00:24:35,174
+Oh, please, he doesn't want a mistrial.
+
+540
+00:24:35,207 --> 00:24:36,709
+He thinks he's won.
+
+541
+00:24:36,743 --> 00:24:38,711
+Plus, he can't prove I wasn't kidding.
+
+542
+00:24:38,745 --> 00:24:40,747
+I'm known to be funny.
+
+543
+00:24:42,314 --> 00:24:44,651
+This is a child who wouldn't slap a mosquito.
+
+544
+00:24:44,684 --> 00:24:46,485
+He would shoo it away.
+
+545
+00:24:46,519 --> 00:24:48,688
+He couldn't bring himself to harm a fly
+
+546
+00:24:48,721 --> 00:24:51,624
+or any animal, certainly not a human being.
+
+547
+00:24:51,658 --> 00:24:53,392
+Four years harboring a grudge
+
+548
+00:24:53,425 --> 00:24:55,194
+doesn't suggest a rage to you?
+
+549
+00:24:55,227 --> 00:24:57,196
+He was bullied by many people, Mr. Martin,
+
+550
+00:24:57,229 --> 00:24:59,131
+not just Jared Grant.
+
+551
+00:24:59,165 --> 00:25:00,867
+But he killed Jared Grant.
+
+552
+00:25:00,900 --> 00:25:03,670
+He got into a fight, which had a tragic ending.
+
+553
+00:25:03,703 --> 00:25:05,538
+He never intended to kill, nor could he.
+
+554
+00:25:05,572 --> 00:25:07,540
+Well, he learns a lethal martial arts maneuver that --
+
+555
+00:25:07,574 --> 00:25:09,241
+he learned to defend himself.
+
+556
+00:25:09,275 --> 00:25:12,211
+Look at the size of him, for god's sake.
+
+557
+00:25:12,244 --> 00:25:15,514
+What was he to do, fend people off with a sharp wit?
+
+558
+00:25:15,548 --> 00:25:19,586
+Mrs. Binder, you love your son very much, don't you?
+
+559
+00:25:19,619 --> 00:25:21,087
+Of course I do.
+
+560
+00:25:21,120 --> 00:25:23,089
+In fact, he's your only child.
+
+561
+00:25:23,122 --> 00:25:25,692
+He's all you have, isn't he?
+
+562
+00:25:25,725 --> 00:25:27,326
+Yes.
+
+563
+00:25:27,359 --> 00:25:29,696
+He lives with you, or did before his arrest.
+
+564
+00:25:29,729 --> 00:25:31,497
+There's something wrong with that?
+
+565
+00:25:31,530 --> 00:25:33,700
+I bet you would do or say anything
+
+566
+00:25:33,733 --> 00:25:35,702
+to keep him from going to prison.
+
+567
+00:25:35,735 --> 00:25:38,671
+I'm up here telling the truth.
+
+568
+00:25:38,705 --> 00:25:41,708
+No, you're telling lies to spare a loved one a life sentence.
+
+569
+00:25:41,741 --> 00:25:43,109
+No, you're the one that's telling lies.
+
+570
+00:25:43,142 --> 00:25:45,244
+You're the liar here. Your son's a killer!
+
+571
+00:25:45,277 --> 00:25:47,246
+No, he is not! Your son is a killer.
+
+572
+00:25:47,279 --> 00:25:48,681
+No, he is not!
+
+573
+00:25:48,715 --> 00:25:54,053
+[ Glass eye pops out, rolls along floor ]
+
+574
+00:26:04,163 --> 00:26:06,866
+What does a rubber glove have to do with this?
+
+575
+00:26:06,899 --> 00:26:08,234
+Denny, the alleged fraud
+
+576
+00:26:08,267 --> 00:26:10,236
+goes beyond just prescription drugs.
+
+577
+00:26:10,269 --> 00:26:12,238
+It goes to medical supplies as well.
+
+578
+00:26:12,271 --> 00:26:14,106
+I see a rubber glove, I'm heading
+
+579
+00:26:14,140 --> 00:26:16,108
+in the other direction, I'll tell you that.
+
+580
+00:26:16,142 --> 00:26:18,077
+Denny, do you understand what this case is about?
+
+581
+00:26:18,110 --> 00:26:19,278
+I do, Paul.
+
+582
+00:26:19,311 --> 00:26:21,948
+Can you succinctly tell US?
+
+583
+00:26:26,953 --> 00:26:28,921
+The plaintiff thinks he's getting bilked
+
+584
+00:26:28,955 --> 00:26:30,289
+for drugs and supplies.
+
+585
+00:26:30,322 --> 00:26:32,291
+His evidence is we charged hospitals and clinics less
+
+586
+00:26:32,324 --> 00:26:34,126
+for those very drugs and supplies.
+
+587
+00:26:34,160 --> 00:26:36,595
+Our argument is, the mere offering of a discount
+
+588
+00:26:36,629 --> 00:26:39,131
+to a consumer does not constitute the overbilling
+
+589
+00:26:39,165 --> 00:26:40,667
+to another.
+
+590
+00:26:40,700 --> 00:26:43,602
+In fact, since hospitals and clinics with e.R.S
+
+591
+00:26:43,636 --> 00:26:46,438
+regularly treat those who cannot pay,
+
+592
+00:26:46,472 --> 00:26:49,075
+an argument could be made that we are extending
+
+593
+00:26:49,108 --> 00:26:51,811
+these discounts to those most in need.
+
+594
+00:26:51,844 --> 00:26:53,612
+We're saving lives, damn it,
+
+595
+00:26:53,646 --> 00:26:57,784
+and I will not apologize for my client's billing practices.
+
+596
+00:26:57,817 --> 00:26:59,285
+I salute them.
+
+597
+00:26:59,318 --> 00:27:01,788
+I invite you to salute them.
+
+598
+00:27:04,991 --> 00:27:06,325
+Okay.
+
+599
+00:27:06,358 --> 00:27:08,327
+Let's turn to the vertical integration
+
+600
+00:27:08,360 --> 00:27:10,329
+between our clients and the hospitals.
+
+601
+00:27:10,362 --> 00:27:12,131
+What the hell is that?
+
+602
+00:27:27,079 --> 00:27:29,315
+Earl grey, huh?
+
+603
+00:27:29,348 --> 00:27:31,017
+That would keep me up till Thursday.
+
+604
+00:27:31,050 --> 00:27:33,452
+Hopefully a few hours, at least.
+
+605
+00:27:33,485 --> 00:27:35,121
+You and Alan pulling a late one?
+
+606
+00:27:35,154 --> 00:27:37,523
+Might be. We're closing tomorrow.
+
+607
+00:27:37,556 --> 00:27:39,525
+What are you doing tonight?
+
+608
+00:27:39,558 --> 00:27:42,461
+Preparing.
+
+609
+00:27:42,494 --> 00:27:44,363
+Right.
+
+610
+00:27:44,396 --> 00:27:47,066
+You know, the whole Sally and Alan thing --
+
+611
+00:27:47,099 --> 00:27:48,901
+she's still pretty raw.
+
+612
+00:27:48,935 --> 00:27:50,737
+Meaning...
+
+613
+00:27:50,770 --> 00:27:53,039
+Oh, just that if you had any intentions of...
+
+614
+00:27:53,072 --> 00:27:56,142
+Eating her? "Raw" would certainly be problematic.
+
+615
+00:27:56,175 --> 00:27:57,910
+All that kicking and screaming.
+
+616
+00:27:57,944 --> 00:28:00,012
+Rare often works for me.
+
+617
+00:28:00,046 --> 00:28:02,614
+Seared.
+
+618
+00:28:03,916 --> 00:28:06,052
+I'm sorry, did you mean something else?
+
+619
+00:28:06,085 --> 00:28:07,887
+I'm just looking out for a friend.
+
+620
+00:28:07,920 --> 00:28:10,022
+I see.
+
+621
+00:28:10,056 --> 00:28:11,891
+Well, given that it was Sally's decision
+
+622
+00:28:11,924 --> 00:28:14,093
+to end our relationship,
+
+623
+00:28:14,126 --> 00:28:17,563
+perhaps you'd consider looking out for me.
+
+624
+00:28:17,596 --> 00:28:20,399
+You seem all right.
+
+625
+00:28:20,432 --> 00:28:22,068
+Just to clarify...
+
+626
+00:28:22,101 --> 00:28:24,937
+If Tara did have any intention of whatever...
+
+627
+00:28:24,971 --> 00:28:26,739
+Euphemism you were in search of,
+
+628
+00:28:26,773 --> 00:28:29,041
+it would, in fact, be none of your business.
+
+629
+00:28:29,075 --> 00:28:30,743
+To put your mind at rest,
+
+630
+00:28:30,777 --> 00:28:33,846
+Tara appears not to have intentions.
+
+631
+00:28:33,880 --> 00:28:35,114
+I do.
+
+632
+00:28:35,147 --> 00:28:38,417
+In fact, just yesterday, I was suggesting to her
+
+633
+00:28:38,450 --> 00:28:40,619
+that we engage in a sexual act in her office,
+
+634
+00:28:40,652 --> 00:28:43,122
+but her impenetrable sense of decorum
+
+635
+00:28:43,155 --> 00:28:45,357
+unfortunately prevented US from...
+
+636
+00:28:45,391 --> 00:28:47,426
+Engaging.
+
+637
+00:28:57,336 --> 00:28:59,605
+That was unnecessary.
+
+638
+00:29:07,179 --> 00:29:08,948
+It's a scam.
+
+639
+00:29:08,981 --> 00:29:10,950
+They charge the hospital
+
+640
+00:29:10,983 --> 00:29:12,751
+"x" amount of dollars for the drug.
+
+641
+00:29:12,785 --> 00:29:14,586
+The hospital then bills medicare,
+
+642
+00:29:14,620 --> 00:29:16,588
+a portion of which the senior citizens are paying.
+
+643
+00:29:16,622 --> 00:29:18,825
+The evidence will show
+
+644
+00:29:18,858 --> 00:29:20,793
+that the defendant holcomb pharmaceuticals
+
+645
+00:29:20,827 --> 00:29:23,796
+systematically defrauded and bilked senior citizens
+
+646
+00:29:23,830 --> 00:29:27,599
+out of billions and billions of dollars.
+
+647
+00:29:27,633 --> 00:29:29,568
+The elderly are discriminated against
+
+648
+00:29:29,601 --> 00:29:31,137
+every single day in this country.
+
+649
+00:29:31,170 --> 00:29:33,940
+They get their driver's licenses yanked,
+
+650
+00:29:33,973 --> 00:29:35,975
+they are targeted by abusive telemarketers.
+
+651
+00:29:36,008 --> 00:29:38,477
+The prejudice is pervasive.
+
+652
+00:29:38,510 --> 00:29:40,679
+But you know what?
+
+653
+00:29:40,712 --> 00:29:43,315
+They still do get one thing --
+
+654
+00:29:43,349 --> 00:29:45,451
+their day in court.
+
+655
+00:30:00,833 --> 00:30:05,204
+Need I point out that it's your turn to talk?
+
+656
+00:30:19,751 --> 00:30:23,155
+I hate old people. I always have. They're babies.
+
+657
+00:30:23,189 --> 00:30:25,925
+Hell, there's a reason half of them are in diapers.
+
+658
+00:30:35,734 --> 00:30:39,171
+The elderly...
+
+659
+00:30:39,205 --> 00:30:41,740
+Make up a large percentage
+
+660
+00:30:41,773 --> 00:30:44,043
+of the wealth in this country.
+
+661
+00:30:44,076 --> 00:30:46,879
+They run most of the fortune 500 companies.
+
+662
+00:30:46,913 --> 00:30:48,881
+They're running the war, for god's sakes.
+
+663
+00:30:48,915 --> 00:30:52,584
+And most of them are viable, healthy people.
+
+664
+00:30:52,618 --> 00:30:54,586
+What do they do?
+
+665
+00:30:54,620 --> 00:30:57,023
+Retire at age 65 and start draining our resources.
+
+666
+00:30:57,056 --> 00:30:58,891
+We got enormous poverty in this country.
+
+667
+00:30:58,925 --> 00:31:01,193
+We can't educate our kids partly because these
+
+668
+00:31:01,227 --> 00:31:05,431
+strong-bodied, strong-minded senior citizen farts
+
+669
+00:31:05,464 --> 00:31:08,500
+are living off of social security.
+
+670
+00:31:08,534 --> 00:31:10,002
+Why shouldn't we overcharge 'em?
+
+671
+00:31:10,036 --> 00:31:12,338
+Mr. Crane, I'm not following your argument here.
+
+672
+00:31:12,371 --> 00:31:14,506
+That's 'cause you're a moron.
+
+673
+00:31:14,540 --> 00:31:16,775
+Judges, old people, they all gotta go.
+
+674
+00:31:16,808 --> 00:31:18,277
+Mr. Crane! Tell you what...
+
+675
+00:31:18,310 --> 00:31:20,446
+Slap my client with a million-dollar verdict.
+
+676
+00:31:20,479 --> 00:31:22,548
+We'll pass on the costs to the consumer,
+
+677
+00:31:22,581 --> 00:31:24,783
+the plaintiffs will think they've won,
+
+678
+00:31:24,816 --> 00:31:26,919
+and we won't be out a dime.
+
+679
+00:31:26,953 --> 00:31:28,120
+Members of the jury, regretfully,
+
+680
+00:31:28,154 --> 00:31:30,756
+I must declare this proceeding a mistrial.
+
+681
+00:31:30,789 --> 00:31:33,225
+Aw, gee, I'm sorry to hear that.
+
+682
+00:31:33,259 --> 00:31:34,626
+That'll cause a big delay, won't it?
+
+683
+00:31:34,660 --> 00:31:36,695
+Next thing you know, he'll recuse himself
+
+684
+00:31:36,728 --> 00:31:38,030
+because I called him a bad word.
+
+685
+00:31:38,064 --> 00:31:40,933
+You are in contempt.
+
+686
+00:31:40,967 --> 00:31:43,569
+Bailiff, take Mr. Crane into custody.
+
+687
+00:31:43,602 --> 00:31:46,905
+Put me in a cell with Martha, will ya?
+
+688
+00:31:46,939 --> 00:31:48,941
+I gotta have sex with that woman.
+
+689
+00:32:03,189 --> 00:32:05,824
+Four years of premeditation --
+
+690
+00:32:05,857 --> 00:32:08,060
+he trained in deadly force,
+
+691
+00:32:08,094 --> 00:32:10,262
+then he sought out Jared Grant, provoked a fight,
+
+692
+00:32:10,296 --> 00:32:13,132
+and inflicted a deadly blow to his trachea.
+
+693
+00:32:13,165 --> 00:32:15,134
+Maybe he even did start the fight.
+
+694
+00:32:15,167 --> 00:32:17,136
+We can't know that.
+
+695
+00:32:17,169 --> 00:32:19,138
+There's no proof of that.
+
+696
+00:32:19,171 --> 00:32:21,140
+But even if we're to assume it,
+
+697
+00:32:21,173 --> 00:32:23,409
+we simply cannot make the leap to intent to kill.
+
+698
+00:32:23,442 --> 00:32:25,277
+Why else would he go there?
+
+699
+00:32:25,311 --> 00:32:27,279
+Why else would he punch him in the throat?
+
+700
+00:32:27,313 --> 00:32:30,582
+Why would he do it in front of a room full of people?
+
+701
+00:32:30,616 --> 00:32:32,284
+Why not just run him down with a car
+
+702
+00:32:32,318 --> 00:32:34,686
+if his intent was to kill?
+
+703
+00:32:34,720 --> 00:32:36,422
+Jason binder went there, as he told you,
+
+704
+00:32:36,455 --> 00:32:38,824
+to stand up for himself.
+
+705
+00:32:38,857 --> 00:32:41,427
+Nothing more.
+
+706
+00:32:41,460 --> 00:32:43,429
+It's bad enough
+
+707
+00:32:43,462 --> 00:32:46,765
+that patients are running to the courts
+
+708
+00:32:46,798 --> 00:32:50,369
+suing their doctors for all their ills,
+
+709
+00:32:50,402 --> 00:32:53,639
+now we have one suing
+
+710
+00:32:53,672 --> 00:32:55,607
+for his imagined ills.
+
+711
+00:32:55,641 --> 00:32:57,876
+This case represents the height
+
+712
+00:32:57,909 --> 00:33:00,779
+in frivolous litigation.
+
+713
+00:33:00,812 --> 00:33:04,550
+What's next -- seeking damages for a bad dream?
+
+714
+00:33:04,583 --> 00:33:06,918
+I hope not.
+
+715
+00:33:22,768 --> 00:33:25,671
+"Frivolous" -- is that what he said?
+
+716
+00:33:25,704 --> 00:33:26,972
+"Frivolous"?
+
+717
+00:33:27,005 --> 00:33:29,007
+Astonishing.
+
+718
+00:33:29,041 --> 00:33:32,678
+This man, who suffers day in and day out --
+
+719
+00:33:32,711 --> 00:33:35,814
+migraines so excruciating he cannot work,
+
+720
+00:33:35,847 --> 00:33:38,650
+can't endure 10 minutes at his computer --
+
+721
+00:33:38,684 --> 00:33:40,686
+a trained software engineer.
+
+722
+00:33:40,719 --> 00:33:42,688
+And here he is subjecting himself
+
+723
+00:33:42,721 --> 00:33:45,324
+to depositions, to examinations,
+
+724
+00:33:45,357 --> 00:33:48,727
+to the laborious mind-numbing blather of attorneys,
+
+725
+00:33:48,760 --> 00:33:52,098
+all for what -- frivolity?
+
+726
+00:33:52,131 --> 00:33:54,600
+For six months, Bill Morgan
+
+727
+00:33:54,633 --> 00:33:57,569
+reached out to his doctor week after week,
+
+728
+00:33:57,603 --> 00:33:59,605
+each time invoiced
+
+729
+00:33:59,638 --> 00:34:02,408
+for thousands and thousands of dollars in sum.
+
+730
+00:34:02,441 --> 00:34:06,011
+And then each time dismissed,
+
+731
+00:34:06,044 --> 00:34:08,547
+patted on the head, and sent on his way.
+
+732
+00:34:08,580 --> 00:34:13,552
+Had Mr. Morgan actually received the right medical care
+
+733
+00:34:13,585 --> 00:34:15,687
+or even been directed to a doctor
+
+734
+00:34:15,721 --> 00:34:18,590
+who could specifically give him that care,
+
+735
+00:34:18,624 --> 00:34:20,692
+psychiatric or otherwise, his current state
+
+736
+00:34:20,726 --> 00:34:23,929
+would most likely have been alleviated.
+
+737
+00:34:23,962 --> 00:34:26,532
+But the defendant couldn't be bothered to care.
+
+738
+00:34:26,565 --> 00:34:29,201
+As Dr. Rayburn told you himself,
+
+739
+00:34:29,235 --> 00:34:32,070
+he treated Bill Morgan like a mascot.
+
+740
+00:34:32,104 --> 00:34:34,373
+Opposing counsel regards him as a nuisance.
+
+741
+00:34:34,406 --> 00:34:39,478
+He's a human being.
+
+742
+00:34:39,511 --> 00:34:42,614
+He's a human being.
+
+743
+00:34:42,648 --> 00:34:45,717
+We teach our children
+
+744
+00:34:45,751 --> 00:34:47,953
+that everyone is entitled
+
+745
+00:34:47,986 --> 00:34:51,423
+to respect and dignity.
+
+746
+00:34:51,457 --> 00:34:56,928
+How pathetic it is when adults can't abide
+
+747
+00:34:56,962 --> 00:35:00,299
+such a basic lesson in humanity.
+
+748
+00:35:05,537 --> 00:35:08,106
+How unconscionable.
+
+749
+00:35:23,155 --> 00:35:25,391
+The defendant will please rise.
+
+750
+00:35:28,126 --> 00:35:29,961
+Madam foreperson,
+
+751
+00:35:29,995 --> 00:35:33,432
+the jury has reached a unanimous verdict?
+
+752
+00:35:33,465 --> 00:35:36,202
+We have, your honor. What say you?
+
+753
+00:35:36,235 --> 00:35:38,870
+In the case of the commonwealth vs. Jason binder,
+
+754
+00:35:38,904 --> 00:35:41,273
+on the charge of murder in the first degree,
+
+755
+00:35:41,307 --> 00:35:43,442
+we find the defendant Jason binder
+
+756
+00:35:43,475 --> 00:35:44,543
+not guilty.
+
+757
+00:35:44,576 --> 00:35:47,145
+On the charge of murder in the second degree,
+
+758
+00:35:47,179 --> 00:35:49,815
+we find the defendant Jason binder
+
+759
+00:35:49,848 --> 00:35:51,116
+not guilty.
+
+760
+00:35:51,149 --> 00:35:53,785
+The jury is dismissed with our thanks.
+
+761
+00:35:53,819 --> 00:35:56,522
+The defendant is free to go. We're adjourned.
+
+762
+00:35:56,555 --> 00:35:58,490
+Thank you so much.
+
+763
+00:35:58,524 --> 00:36:00,659
+Thank you.
+
+764
+00:36:52,778 --> 00:36:57,883
+I'm told congratulations are in order.
+
+765
+00:36:57,916 --> 00:37:00,586
+You too.
+
+766
+00:37:00,619 --> 00:37:02,721
+Denny bought you some time, I hear.
+
+767
+00:37:19,738 --> 00:37:24,576
+My father was a criminal defense attorney.
+
+768
+00:37:24,610 --> 00:37:27,913
+He went into it to champion civil rights,
+
+769
+00:37:27,946 --> 00:37:32,784
+to defend the oppressed,
+
+770
+00:37:32,818 --> 00:37:37,789
+to connect with people.
+
+771
+00:37:37,823 --> 00:37:39,958
+But all I ever saw at the supper table
+
+772
+00:37:39,991 --> 00:37:43,228
+was a man struggling to deal with the idea
+
+773
+00:37:43,261 --> 00:37:46,865
+that he helped put murderers back on the street.
+
+774
+00:38:03,281 --> 00:38:04,516
+Heading home?
+
+775
+00:38:04,550 --> 00:38:06,418
+Jail.
+
+776
+00:38:06,452 --> 00:38:08,153
+Incarcerated friend.
+
+777
+00:38:08,186 --> 00:38:09,855
+You run with a dangerous crowd.
+
+778
+00:38:09,888 --> 00:38:11,457
+I try.
+
+779
+00:38:11,490 --> 00:38:13,359
+As do I.
+
+780
+00:38:13,392 --> 00:38:15,026
+I don't think that's quite true.
+
+781
+00:38:15,060 --> 00:38:16,928
+You don't know me, Alan shore,
+
+782
+00:38:16,962 --> 00:38:19,164
+not as well as you think. No?
+
+783
+00:38:19,197 --> 00:38:21,667
+No, certainly not as well as I know you.
+
+784
+00:38:21,700 --> 00:38:23,301
+How well is that?
+
+785
+00:38:23,335 --> 00:38:26,304
+I know that there are three Alan shores --
+
+786
+00:38:26,338 --> 00:38:30,208
+the good, the bad, and the naughty.
+
+787
+00:38:30,241 --> 00:38:33,679
+The good Alan, the man that I saw today in court,
+
+788
+00:38:33,712 --> 00:38:36,214
+is honorable and decent.
+
+789
+00:38:36,247 --> 00:38:39,451
+But you can't bear the burden of being that man.
+
+790
+00:38:39,485 --> 00:38:42,388
+Thus, the bad Alan -- who lays to waste
+
+791
+00:38:42,421 --> 00:38:46,291
+everything in his life that seems right.
+
+792
+00:38:46,324 --> 00:38:48,727
+I do have intentions.
+
+793
+00:38:48,760 --> 00:38:51,663
+My intentions are to get beyond the bad,
+
+794
+00:38:51,697 --> 00:38:53,999
+which I've tried to do again and again
+
+795
+00:38:54,032 --> 00:38:56,001
+by appealing to the good.
+
+796
+00:38:56,034 --> 00:38:58,570
+But it appears to me that perhaps
+
+797
+00:38:58,604 --> 00:39:01,640
+I should be appealing
+
+798
+00:39:01,673 --> 00:39:03,709
+to the naughty.
+
+799
+00:39:03,742 --> 00:39:06,745
+I'm not certain the Tara Wilson I know
+
+800
+00:39:06,778 --> 00:39:08,814
+is up to the task.
+
+801
+00:39:08,847 --> 00:39:13,051
+Again, you don't know me, Alan.
+
+802
+00:39:13,084 --> 00:39:15,887
+File for you.
+
+803
+00:39:53,959 --> 00:39:56,394
+Your bail was set at $6 million.
+
+804
+00:39:56,428 --> 00:39:58,396
+Fine.
+
+805
+00:39:58,430 --> 00:40:00,866
+I brought you a hamburger.
+
+806
+00:40:00,899 --> 00:40:04,903
+The guards here are extremely hospitable.
+
+807
+00:40:04,936 --> 00:40:08,940
+I just got a jury verdict for $320,000.
+
+808
+00:40:08,974 --> 00:40:12,310
+Lori got a not guilty in her murder case.
+
+809
+00:40:12,343 --> 00:40:18,049
+You cleverly orchestrated a mistrial,
+
+810
+00:40:18,083 --> 00:40:20,318
+and a woman I'm infatuated with
+
+811
+00:40:20,351 --> 00:40:22,320
+delivered to me
+
+812
+00:40:22,353 --> 00:40:25,223
+her panties in a Manila folder.
+
+813
+00:40:25,256 --> 00:40:28,259
+I think we're obliged
+
+814
+00:40:28,293 --> 00:40:30,361
+to have a drink.
+
+815
+00:40:32,163 --> 00:40:35,233
+Cheers.
+
+816
+00:40:35,266 --> 00:40:37,836
+I wasn't clever.
+
+817
+00:40:37,869 --> 00:40:40,972
+I forgot.
+
+818
+00:40:41,006 --> 00:40:43,274
+I beg your pardon?
+
+819
+00:40:45,644 --> 00:40:47,513
+I stood up,
+
+820
+00:40:47,546 --> 00:40:49,848
+armed with all the facts
+
+821
+00:40:49,881 --> 00:40:53,351
+of our client's billing practices,
+
+822
+00:40:53,384 --> 00:40:56,087
+and...
+
+823
+00:40:56,121 --> 00:40:59,090
+I went blank in front of the jury.
+
+824
+00:40:59,124 --> 00:41:03,428
+I couldn't remember a damn thing.
+
+825
+00:41:03,461 --> 00:41:07,533
+Well, that can happen sometimes.
+
+826
+00:41:13,304 --> 00:41:18,276
+You once said you suspected I had...
+
+827
+00:41:18,309 --> 00:41:22,213
+Alzheimer's.
+
+828
+00:41:22,247 --> 00:41:25,984
+How does a person know?
+
+829
+00:41:26,017 --> 00:41:29,387
+Well...
+
+830
+00:41:29,420 --> 00:41:36,027
+There's no exact diagnostic.
+
+831
+00:41:37,729 --> 00:41:41,366
+They can do certain tests.
+
+832
+00:41:44,202 --> 00:41:47,873
+Denny,
+
+833
+00:41:47,906 --> 00:41:51,242
+you may have gone up on an opening,
+
+834
+00:41:51,276 --> 00:41:54,079
+but to recover like that
+
+835
+00:41:54,112 --> 00:41:56,314
+and go for the mistrial,
+
+836
+00:41:56,347 --> 00:41:59,384
+that's evidence of a man
+
+837
+00:41:59,417 --> 00:42:02,688
+thinking quickly on his feet.
+
+838
+00:42:08,059 --> 00:42:12,263
+I wanna take the test.
+
