@@ -1,0 +1,1996 @@
+﻿1
+00:00:06,340 --> 00:00:08,425
+IZZY: I'm not like a spy, or anything.
+
+2
+00:00:08,467 --> 00:00:10,928
+I'm not asking you to be a spy.
+
+3
+00:00:10,970 --> 00:00:16,475
+I'm asking you to be you. Kindest, prettiest, most charming version of you.
+
+4
+00:00:16,517 --> 00:00:19,436
+What are you doing here? Ronnie invited me. Where is he?
+
+5
+00:00:19,478 --> 00:00:20,521
+I don't know.
+
+6
+00:00:25,275 --> 00:00:28,821
+Good Lord, look how great you look!
+
+7
+00:00:28,863 --> 00:00:32,073
+DOCTOR: I never expected you to be dealing with this sort of thing.
+
+8
+00:00:32,115 --> 00:00:33,450
+What sort of thing, Doc?
+
+9
+00:00:33,492 --> 00:00:34,785
+Panic attack.
+
+10
+00:00:34,827 --> 00:00:36,286
+Who is the biggest data miner?
+
+11
+00:00:36,328 --> 00:00:37,621
+Broken Egg.
+
+12
+00:00:37,663 --> 00:00:39,707
+And then, if I'm Broken Egg, companies hire me, and then I what?
+
+13
+00:00:39,748 --> 00:00:41,834
+Everything that you say, everything you type, they gather it all.
+
+14
+00:00:43,168 --> 00:00:45,212
+NICK: So, is Daewon here?
+
+15
+00:00:45,253 --> 00:00:47,046
+I need $100,000 cash by tomorrow night.
+
+16
+00:01:00,519 --> 00:01:02,062
+(PHONE CHIMES)
+
+17
+00:01:14,157 --> 00:01:15,701
+(MAN AND WOMAN SPEAKING IN SPANISH)
+
+18
+00:01:33,886 --> 00:01:35,094
+(PHONE CHIMES)
+
+19
+00:01:49,401 --> 00:01:50,861
+(SPEAKING IN SPANISH)
+
+20
+00:01:50,903 --> 00:01:52,821
+Broken Egg.
+
+21
+00:01:52,863 --> 00:01:55,908
+WOMAN: Officials are just now grasping the massive scope of this thing.
+
+22
+00:01:55,950 --> 00:01:59,578
+It's easily the largest data breach ever perpetrated.
+
+23
+00:01:59,620 --> 00:02:01,413
+Not because of the number of accounts,
+
+24
+00:02:01,455 --> 00:02:04,792
+but more so, the nature of what was taken from those accounts.
+
+25
+00:02:04,833 --> 00:02:07,502
+And also, the way in which it was disseminated.
+
+26
+00:02:09,088 --> 00:02:11,757
+Intimate moments inside people's homes and businesses...
+
+27
+00:02:11,799 --> 00:02:14,635
+...have been texted, emailed, posted to social media.
+
+28
+00:02:16,344 --> 00:02:18,639
+Over a million private conversations.
+
+29
+00:02:18,680 --> 00:02:20,766
+How did this happen?
+
+30
+00:02:20,808 --> 00:02:23,393
+At the center of it all, is a company called "Broken Egg".
+
+31
+00:02:26,521 --> 00:02:28,065
+...Broken Egg.
+
+32
+00:02:34,279 --> 00:02:36,657
+MAN: Broken Egg. You've probably never heard of them.
+
+33
+00:02:36,698 --> 00:02:38,492
+They like it just fine that way.
+
+34
+00:02:38,533 --> 00:02:41,620
+But they're one of the most valuable tech outfits on the stock exchange.
+
+35
+00:02:41,662 --> 00:02:46,708
+Responsible for aggregating audio and text data through our phones and computers.
+
+36
+00:02:46,750 --> 00:02:50,211
+The big tech companies pay them a premium for this data,
+
+37
+00:02:50,253 --> 00:02:53,423
+but now, they themselves have been hacked.
+
+38
+00:02:53,465 --> 00:02:55,801
+No one has come forward to claim responsibility. (PHONE CHIMES)
+
+39
+00:02:55,843 --> 00:02:59,763
+We're reached out to analysts at the NSA and other government agencies,
+
+40
+00:02:59,805 --> 00:03:01,682
+but they all declined to comment.
+
+41
+00:03:01,723 --> 00:03:04,601
+This event clearly has them all rattled.
+
+42
+00:03:04,643 --> 00:03:07,813
+The possibility of a state act these days,
+
+43
+00:03:07,855 --> 00:03:10,983
+is always a distinctive, palpable fear.
+
+44
+00:03:11,025 --> 00:03:14,862
+As we mentioned before, there is something more personal.
+
+45
+00:03:14,903 --> 00:03:18,615
+I'm not talking about tax ID numbers or bank routing numbers,
+
+46
+00:03:18,657 --> 00:03:21,660
+This is personal stuff, folks.
+
+47
+00:03:21,702 --> 00:03:24,038
+It's not just celebrities' emails, it's everyone's.
+
+48
+00:03:24,079 --> 00:03:27,248
+It's everywhere. Some of it is innocuous.
+
+49
+00:03:27,290 --> 00:03:29,501
+Some of it is quite daring.
+
+50
+00:03:29,543 --> 00:03:32,171
+But whatever your own individual fallout may be for this,
+
+51
+00:03:32,211 --> 00:03:34,422
+the simple fact remains.
+
+52
+00:03:34,464 --> 00:03:37,718
+We are entering a new era of zero privacy.
+
+53
+00:03:37,759 --> 00:03:39,720
+As long as we're...
+
+54
+00:04:30,896 --> 00:04:32,773
+(THEME MUSIC PLAYING)
+
+55
+00:04:56,838 --> 00:04:58,715
+Isn't this the sort of thing we've come to expect, though,
+
+56
+00:04:58,757 --> 00:05:00,300
+from big tech,
+
+57
+00:05:00,341 --> 00:05:03,220
+up to a certain degree? Sure, sure.
+
+58
+00:05:03,262 --> 00:05:06,765
+I think any sane person has a healthy amount of suspicion over whether...
+
+59
+00:05:06,807 --> 00:05:08,809
+Hey, you're up. Mmm-hmm.
+
+60
+00:05:11,061 --> 00:05:14,231
+Were you grilling out there? Uh.
+
+61
+00:05:14,273 --> 00:05:16,650
+I was cleaning it. Did you see this? Yeah.
+
+62
+00:05:16,691 --> 00:05:19,194
+...clearly confirmed that for everybody in a massive way.
+
+63
+00:05:19,236 --> 00:05:21,822
+But this situation with Broken Egg here,
+
+64
+00:05:21,863 --> 00:05:24,407
+we're not just talking about people's private information,
+
+65
+00:05:24,449 --> 00:05:27,119
+or what type of bath soap they might purchase,
+
+66
+00:05:27,161 --> 00:05:28,162
+we're talking about people's...
+
+67
+00:05:28,203 --> 00:05:29,537
+You know...
+
+68
+00:05:29,579 --> 00:05:31,206
+...intimate moments here, recorded on our phones.
+
+69
+00:05:31,248 --> 00:05:33,041
+We could use this.
+
+70
+00:05:33,083 --> 00:05:34,584
+Anything with a microphone, or a camera...
+
+71
+00:05:34,626 --> 00:05:35,418
+Broken Egg.
+
+72
+00:05:37,171 --> 00:05:38,630
+Biggest aggregate data firm in the country.
+
+73
+00:05:38,672 --> 00:05:40,507
+Yeah, and they just got hacked.
+
+74
+00:05:40,548 --> 00:05:43,218
+They just got busted. Mmm-hmm.
+
+75
+00:05:43,260 --> 00:05:45,512
+Recording a lot more than keywords for marketing. Mmm-hmm.
+
+76
+00:05:45,553 --> 00:05:48,307
+Yeah, that wouldn't happen on ArakNet. Mmm-mmm.
+
+77
+00:05:48,347 --> 00:05:50,100
+Broken Egg couldn't exist on ArakNet.
+
+78
+00:05:50,142 --> 00:05:52,393
+Yeah.
+
+79
+00:05:52,435 --> 00:05:54,104
+I got calls to make.
+
+80
+00:05:54,146 --> 00:05:56,355
+All right. Hey.
+
+81
+00:05:56,397 --> 00:05:59,400
+Make them in five minutes. Okay.
+
+82
+00:06:05,199 --> 00:06:07,659
+Wes is gonna be the trickiest.
+
+83
+00:06:07,701 --> 00:06:09,328
+He still doesn't trust me.
+
+84
+00:06:09,368 --> 00:06:11,621
+What about the others?
+
+85
+00:06:11,663 --> 00:06:16,001
+It was chill. Ronnie's puttin' in a good word, so...
+
+86
+00:06:16,043 --> 00:06:17,669
+Nick, does he trust you?
+
+87
+00:06:20,630 --> 00:06:23,175
+Was he at the party? You see him?
+
+88
+00:06:23,217 --> 00:06:25,468
+Caught up.
+
+89
+00:06:25,510 --> 00:06:29,014
+It was... I don't know. It was just weird.
+
+90
+00:06:30,098 --> 00:06:31,390
+It felt weird.
+
+91
+00:06:31,432 --> 00:06:32,976
+You care about him.
+
+92
+00:06:33,018 --> 00:06:35,729
+Yeah, he was like my brother for some time, so...
+
+93
+00:06:35,770 --> 00:06:37,022
+Mmm-hmm.
+
+94
+00:06:38,065 --> 00:06:39,066
+So, did you ever...
+
+95
+00:06:44,321 --> 00:06:45,322
+What?
+
+96
+00:06:46,781 --> 00:06:47,615
+You know.
+
+97
+00:06:50,535 --> 00:06:51,828
+What is this?
+
+98
+00:06:51,870 --> 00:06:54,915
+I didn't come here to gossip.
+
+99
+00:06:54,956 --> 00:06:58,335
+I have his picture in my file. He is a handsome man.
+
+100
+00:06:58,377 --> 00:07:00,461
+I need to know everything I can about my assets.
+
+101
+00:07:00,503 --> 00:07:04,465
+Yeah, well, I'm not one of your assets, okay?
+
+102
+00:07:04,507 --> 00:07:08,636
+This is not like in the movies, or nothing.
+
+103
+00:07:08,678 --> 00:07:09,846
+No, it's not.
+
+104
+00:07:12,349 --> 00:07:14,893
+So, Wired is gonna run the cover, which is amazing,
+
+105
+00:07:14,935 --> 00:07:18,355
+but we need to start reaching people outside of the tech world.
+
+106
+00:07:18,397 --> 00:07:19,940
+This is the time, guys. (PHONE BEEPS)
+
+107
+00:07:19,981 --> 00:07:21,733
+Broken Egg scandal has everyone scared,
+
+108
+00:07:21,775 --> 00:07:23,860
+and we are the answer. We just gotta get it out there.
+
+109
+00:07:23,902 --> 00:07:25,820
+Wait, hold up.
+
+110
+00:07:25,862 --> 00:07:28,031
+The guy from World News Headline just said yes.
+
+111
+00:07:28,073 --> 00:07:29,741
+He did?
+
+112
+00:07:29,783 --> 00:07:32,244
+Yeah, they wanna do it tonight. The 8:00 Eastern slot.
+
+113
+00:07:32,286 --> 00:07:33,453
+Barry, that's amazing.
+
+114
+00:07:34,246 --> 00:07:35,580
+Check with their people
+
+115
+00:07:35,622 --> 00:07:36,831
+and see if they can have someone sent to the office.
+
+116
+00:07:36,873 --> 00:07:40,835
+I'd like to do it here. Yeah, I'll check.
+
+117
+00:07:42,879 --> 00:07:44,965
+WES: Christ on a cracker!
+
+118
+00:07:45,006 --> 00:07:46,549
+CHARLIE: You're still rolling your hands over.
+
+119
+00:07:46,591 --> 00:07:48,760
+Is that what I'm doing? Yup.
+
+120
+00:07:48,802 --> 00:07:53,265
+Remember, you had fixed that when we played Shadow Creek.
+
+121
+00:07:53,307 --> 00:07:57,394
+I know, man. That was like such a long time ago, man.
+
+122
+00:07:57,436 --> 00:07:59,479
+These old habits, they creep back in.
+
+123
+00:08:00,939 --> 00:08:04,692
+That was the last time that you and I played together.
+
+124
+00:08:04,734 --> 00:08:06,194
+You're kidding me, right?
+
+125
+00:08:06,236 --> 00:08:07,779
+Saginaw brothers backing off?
+
+126
+00:08:07,821 --> 00:08:11,241
+Is that why you finally called me to come out here?
+
+127
+00:08:11,283 --> 00:08:14,786
+Yeah, actually, it is.
+
+128
+00:08:14,828 --> 00:08:17,747
+What, am I sloppy seconds these days? Is that how this works?
+
+129
+00:08:17,789 --> 00:08:20,667
+Come on, man.
+
+130
+00:08:20,708 --> 00:08:22,502
+We talked about this the other night last week.
+
+131
+00:08:22,543 --> 00:08:23,878
+I know. I'm just giving you shit.
+
+132
+00:08:25,422 --> 00:08:27,715
+You gotta know where I'm coming from.
+
+133
+00:08:27,757 --> 00:08:29,717
+I mean, what kind of a sucker do I look like
+
+134
+00:08:29,759 --> 00:08:33,096
+if I'm shelling out after the Saginaws pass?
+
+135
+00:08:33,138 --> 00:08:34,931
+Saginaws didn't pass.
+
+136
+00:08:36,183 --> 00:08:38,226
+They're just waiting for the next milestone.
+
+137
+00:08:38,268 --> 00:08:40,603
+What, 100 mil? Mmm. Correct.
+
+138
+00:08:42,022 --> 00:08:44,316
+Fuckin' whore!
+
+139
+00:08:44,358 --> 00:08:46,151
+What am I doing here, man? What am I doing?
+
+140
+00:08:46,193 --> 00:08:49,529
+I have no idea.
+
+141
+00:08:49,570 --> 00:08:52,991
+(SIGHS) Anyway, it's probably a good time for you to pounce.
+
+142
+00:08:53,033 --> 00:08:56,870
+'Cause what people don't realize, we're about to explode.
+
+143
+00:08:56,911 --> 00:08:59,122
+Is that so? Yeah.
+
+144
+00:08:59,164 --> 00:09:02,792
+You heard about this, what is it, Cracked Egg thing?
+
+145
+00:09:02,834 --> 00:09:04,585
+Broken Egg? That's the one.
+
+146
+00:09:04,627 --> 00:09:07,214
+Yeah, I did. Changed the whole conversation, man.
+
+147
+00:09:07,255 --> 00:09:10,550
+I mean, it hasn't even been a day, we've already seen a huge bump.
+
+148
+00:09:10,925 --> 00:09:13,136
+Anyway...
+
+149
+00:09:13,178 --> 00:09:14,721
+Train's about to leave the station, man.
+
+150
+00:09:14,762 --> 00:09:17,557
+I just wanna make sure you're on.
+
+151
+00:09:22,896 --> 00:09:25,315
+Well, that's what we've been saying...
+
+152
+00:09:25,357 --> 00:09:27,567
+No, I'm sorry. Go ahead.
+
+153
+00:09:28,860 --> 00:09:30,278
+Uh-huh.
+
+154
+00:09:32,030 --> 00:09:35,200
+Exactly. I mean, that's sort of the irony, isn't it?
+
+155
+00:09:35,242 --> 00:09:39,287
+There's this kind of "devil you know" quality to the traditional Internet.
+
+156
+00:09:39,329 --> 00:09:41,998
+But if you had to blow it all up
+
+157
+00:09:42,040 --> 00:09:45,335
+and you started completely from scratch, who would you trust more?
+
+158
+00:09:45,377 --> 00:09:47,754
+What ArakNet's about, what we've always been about, (PHONE VIBRATING)
+
+159
+00:09:47,795 --> 00:09:51,007
+is community. We're a digital village, owned by the people...
+
+160
+00:10:14,114 --> 00:10:17,409
+WES: Morning. Good morning.
+
+161
+00:10:17,451 --> 00:10:19,536
+How you doing, man?
+
+162
+00:10:21,538 --> 00:10:25,125
+Hey, morning. Hi.
+
+163
+00:10:26,251 --> 00:10:27,461
+(CLEARS THROAT)
+
+164
+00:10:29,003 --> 00:10:32,006
+Nice job last night. We got a lot of calls about it.
+
+165
+00:10:32,048 --> 00:10:33,633
+Good. Thanks.
+
+166
+00:10:34,468 --> 00:10:36,428
+You... I got your email.
+
+167
+00:10:36,470 --> 00:10:38,679
+Charlie, huh?
+
+168
+00:10:38,721 --> 00:10:43,602
+Seemed interested. Wants to hear... Whatever you wanna call it.
+
+169
+00:10:43,643 --> 00:10:46,396
+Sounds promising, huh?
+
+170
+00:10:46,438 --> 00:10:47,439
+Yeah.
+
+171
+00:10:50,066 --> 00:10:53,069
+You actually think he's right or us?
+
+172
+00:10:53,111 --> 00:10:55,071
+Right for us?
+
+173
+00:10:55,113 --> 00:10:57,657
+Right for us.
+
+174
+00:10:57,698 --> 00:11:00,577
+He's got money again, you know.
+
+175
+00:11:00,619 --> 00:11:03,538
+He killed it in cryptocurrencies.
+
+176
+00:11:03,580 --> 00:11:06,707
+Probably stayed away from GenCoin, that lucky bastard.
+
+177
+00:11:10,420 --> 00:11:14,882
+Right, but we could probably bring in a lot more with Saginaw, right?
+
+178
+00:11:14,924 --> 00:11:17,385
+Who says we can't have both?
+
+179
+00:11:19,095 --> 00:11:22,974
+Mara, those funds I just pulled from your mother...
+
+180
+00:11:23,016 --> 00:11:25,185
+(SIGHS) That's it.
+
+181
+00:11:25,226 --> 00:11:27,728
+That's all we got.
+
+182
+00:11:27,770 --> 00:11:30,649
+It's do or die time right now, ya know?
+
+183
+00:11:30,689 --> 00:11:33,276
+So, you talked numbers?
+
+184
+00:11:33,318 --> 00:11:35,862
+Of course, we talked numbers. They're good. It's good numbers.
+
+185
+00:11:36,988 --> 00:11:37,780
+Okay.
+
+186
+00:11:39,907 --> 00:11:43,702
+I mean, we got a bird in the hand here. You should be excited.
+
+187
+00:11:45,788 --> 00:11:48,166
+(SIGHS) Yeah.
+
+188
+00:11:48,208 --> 00:11:50,709
+Yeah, I was just checking.
+
+189
+00:11:52,420 --> 00:11:53,712
+We have a meeting in five.
+
+190
+00:11:57,133 --> 00:11:58,926
+Yeah.
+
+191
+00:11:58,968 --> 00:12:00,719
+STELLA: I've moved mountains to make this thing work.
+
+192
+00:12:01,929 --> 00:12:04,140
+The Broken Egg thing gave us a huge spike,
+
+193
+00:12:04,182 --> 00:12:06,976
+and we're getting close to a hundred million users,
+
+194
+00:12:07,018 --> 00:12:09,937
+which is great, but the network's lagging now,
+
+195
+00:12:09,979 --> 00:12:13,024
+and when I ask for more manpower,
+
+196
+00:12:13,066 --> 00:12:16,069
+you say that we have no money.
+
+197
+00:12:16,110 --> 00:12:19,738
+I mean, the fact of the matter is that I need people.
+
+198
+00:12:19,780 --> 00:12:22,200
+I don't want them, I need them.
+
+199
+00:12:22,242 --> 00:12:25,203
+Unless you want this thing running at dial-up speed,
+
+200
+00:12:25,245 --> 00:12:29,999
+or crashing every two minutes, I need more people.
+
+201
+00:12:31,501 --> 00:12:33,670
+So... (SIGHS)
+
+202
+00:12:37,340 --> 00:12:38,466
+(SIGHS)
+
+203
+00:12:39,092 --> 00:12:40,301
+No?
+
+204
+00:12:40,343 --> 00:12:41,760
+What about Izzy?
+
+205
+00:12:42,554 --> 00:12:43,971
+Izzy?
+
+206
+00:12:44,013 --> 00:12:45,973
+RON: Stella don't need man power.
+
+207
+00:12:46,015 --> 00:12:49,810
+She need the girl that coded this whole damn thing from the beginning.
+
+208
+00:12:55,191 --> 00:12:56,359
+It wouldn't hurt.
+
+209
+00:13:02,781 --> 00:13:05,910
+Well, (CLEARS THROAT) I would...
+
+210
+00:13:05,952 --> 00:13:09,623
+I would be down. We would just have to be very, very careful
+
+211
+00:13:09,664 --> 00:13:12,083
+about how we fold her back in.
+
+212
+00:13:12,125 --> 00:13:14,835
+There is a good PR opportunity there.
+
+213
+00:13:14,877 --> 00:13:18,005
+"Mother of Dragons return home to her little baby-ass dragons,"
+
+214
+00:13:18,047 --> 00:13:19,882
+or some shit like that?
+
+215
+00:13:19,924 --> 00:13:22,969
+Guys, we're talking about Izzy Morales, right?
+
+216
+00:13:23,010 --> 00:13:25,179
+The biggest liability on the planet.
+
+217
+00:13:25,221 --> 00:13:27,932
+Look, we all know that she is a huge liability.
+
+218
+00:13:27,974 --> 00:13:30,310
+Like, almost too much.
+
+219
+00:13:30,351 --> 00:13:31,810
+But I'll keep her ass in check.
+
+220
+00:13:35,856 --> 00:13:38,985
+GILLES: Dude, man, if you don't ever fix that AC in there, we out.
+
+221
+00:13:39,026 --> 00:13:41,321
+It's too early in the year to be this motherfuckin' hot, though.
+
+222
+00:13:41,362 --> 00:13:43,490
+I think it was hotter last night, though, dawg.
+
+223
+00:13:43,531 --> 00:13:46,660
+But what I did, I got up and I turned the fan,
+
+224
+00:13:46,701 --> 00:13:47,702
+to blow inside.
+
+225
+00:13:50,163 --> 00:13:52,457
+Nigga, you supposed to be blowing the air out. What you talkin' about?
+
+226
+00:13:52,499 --> 00:13:55,418
+No, dawg, when you turn... Simple physics, bro.
+
+227
+00:13:55,460 --> 00:13:57,545
+You turn the fan around, you let it blow,
+
+228
+00:13:57,587 --> 00:14:00,006
+and then it keeps it blowing in the cool air.
+
+229
+00:14:00,047 --> 00:14:01,924
+FRANTZ: No, bruh,
+
+230
+00:14:01,966 --> 00:14:04,636
+if you blowin' in, you let the hot air in.
+
+231
+00:14:04,678 --> 00:14:06,971
+Oh, man. Gilles, tell them what's up, man.
+
+232
+00:14:07,013 --> 00:14:11,142
+E, you gotta let that shit blow out. Told ya.
+
+233
+00:14:13,144 --> 00:14:16,564
+Get your boy, man. He rode the short bus, man.
+
+234
+00:14:16,606 --> 00:14:18,857
+Right. (ALL LAUGHING)
+
+235
+00:14:18,899 --> 00:14:21,820
+He's out... Running around this way like goddamn...
+
+236
+00:14:21,861 --> 00:14:23,488
+Hell, no! Same shit!
+
+237
+00:14:23,530 --> 00:14:25,657
+You know what I'm sayin'?
+
+238
+00:14:25,699 --> 00:14:27,241
+Oh, shit! Oh, shit! Damn!
+
+239
+00:14:38,419 --> 00:14:40,755
+(GILLES YELLS) SCRATCH: Damn!
+
+240
+00:14:40,797 --> 00:14:42,674
+Put the pressure on there. G, you all right, bruh?
+
+241
+00:14:42,716 --> 00:14:43,883
+Shit!
+
+242
+00:15:09,576 --> 00:15:11,619
+Hey. Hey.
+
+243
+00:15:12,370 --> 00:15:14,581
+I brought fruit.
+
+244
+00:15:14,622 --> 00:15:16,374
+I don't know. It's perfect.
+
+245
+00:15:16,416 --> 00:15:18,918
+We'll have it after dinner.
+
+246
+00:15:23,882 --> 00:15:27,009
+So, even Wes was down with it too?
+
+247
+00:15:27,051 --> 00:15:29,763
+I mean, it took some nudging, but...
+
+248
+00:15:29,804 --> 00:15:32,265
+Hey, look, all he cared about is the bottom line.
+
+249
+00:15:32,306 --> 00:15:35,226
+And he knows that what you bringin' to the table,
+
+250
+00:15:35,268 --> 00:15:36,936
+that's worth its weight in gold.
+
+251
+00:15:38,813 --> 00:15:39,980
+(PHONE VIBRATING)
+
+252
+00:15:43,984 --> 00:15:45,737
+Eat your vegetables.
+
+253
+00:15:45,779 --> 00:15:48,448
+It's the third time E called me.
+
+254
+00:15:48,489 --> 00:15:50,950
+I gotta take this.
+
+255
+00:15:55,371 --> 00:15:56,330
+Yo. Hey, bro.
+
+256
+00:16:01,502 --> 00:16:03,880
+So, would you like some more... How's the...
+
+257
+00:16:03,922 --> 00:16:05,673
+I apologize. What was you gonna say?
+
+258
+00:16:05,715 --> 00:16:08,342
+I was just gonna say, how are you guys liking it around here?
+
+259
+00:16:09,176 --> 00:16:10,470
+Oh.
+
+260
+00:16:11,638 --> 00:16:14,682
+This has been a blessing, you know?
+
+261
+00:16:16,016 --> 00:16:19,813
+Yeah, all that ArakNet has done for us.
+
+262
+00:16:19,854 --> 00:16:21,773
+And Elsie likes it too. Don't you, baby?
+
+263
+00:16:21,815 --> 00:16:24,191
+I guess. What do you mean, "I guess"?
+
+264
+00:16:24,233 --> 00:16:27,194
+She's on the soccer team. She's the number one scorer on her team.
+
+265
+00:16:27,236 --> 00:16:29,029
+Ooh...
+
+266
+00:16:29,071 --> 00:16:32,909
+Baby, Gilles laid up in County Hospital. I gotta go see him.
+
+267
+00:16:32,951 --> 00:16:35,453
+Is he all right? He gonna live.
+
+268
+00:16:37,246 --> 00:16:40,458
+TAMARA: Okay, we got company. We're having dinner.
+
+269
+00:16:40,500 --> 00:16:42,585
+I'll roll with you if you want.
+
+270
+00:16:42,627 --> 00:16:44,462
+Gilles was my boy, too.
+
+271
+00:16:44,504 --> 00:16:46,005
+All right, just give me a minute.
+
+272
+00:16:51,135 --> 00:16:54,013
+WES: (ON PHONE) Kayla's gonna send out an email with everyone on it to confirm.
+
+273
+00:16:54,054 --> 00:16:55,515
+She'll get some snacks and shit too.
+
+274
+00:16:55,556 --> 00:16:57,725
+He's a friend, but we still need to rub his dick a little.
+
+275
+00:16:58,935 --> 00:17:01,646
+NICK: Of course. Rub that dick.
+
+276
+00:17:01,688 --> 00:17:04,816
+This could be the most important meeting ArakNet's ever had, yeah?
+
+277
+00:17:04,858 --> 00:17:07,360
+NICK: Yeah, I mean, we need that money to bridge us
+
+278
+00:17:07,401 --> 00:17:08,569
+until someone bigger comes in.
+
+279
+00:17:08,611 --> 00:17:10,112
+Otherwise, ya know,
+
+280
+00:17:10,154 --> 00:17:12,615
+we're dead before we even get to 100 million.
+
+281
+00:17:12,657 --> 00:17:14,241
+WES: What I'm sayin'.
+
+282
+00:17:14,283 --> 00:17:18,412
+All right, well, get your game face ready. Wednesday at 6:00.
+
+283
+00:17:18,454 --> 00:17:20,915
+NICK: Yep. (LINE DISCONNECTS)
+
+284
+00:17:34,470 --> 00:17:36,055
+(PHONE ALARM RINGING)
+
+285
+00:17:56,325 --> 00:17:57,577
+(EXHALES)
+
+286
+00:19:04,560 --> 00:19:08,064
+MAN: Can I help you, ma'am?
+
+287
+00:19:08,106 --> 00:19:12,652
+Yeah. I'm Izzy Morales. I have an appointment with Stella.
+
+288
+00:19:12,693 --> 00:19:17,239
+Okay, I just need you to sign in, and also, I need to see your ID.
+
+289
+00:19:17,281 --> 00:19:18,157
+Okay.
+
+290
+00:19:36,175 --> 00:19:38,218
+All right, here's your ID. Cool.
+
+291
+00:19:38,260 --> 00:19:42,473
+And this is your security badge. All right.
+
+292
+00:19:42,515 --> 00:19:44,017
+You're gonna go through these doors and make a left.
+
+293
+00:19:44,058 --> 00:19:46,686
+Kayla will help you out. Okay.
+
+294
+00:19:46,727 --> 00:19:48,646
+Welcome to ArakNet.
+
+295
+00:19:56,070 --> 00:19:58,572
+Thank you. You're welcome.
+
+296
+00:20:14,088 --> 00:20:15,506
+Hi.
+
+297
+00:20:15,548 --> 00:20:17,591
+I'm Izzy Morales, I'm here for Stella.
+
+298
+00:20:17,633 --> 00:20:19,259
+Okay.
+
+299
+00:20:19,301 --> 00:20:22,262
+You can just have a seat. She'll be right out.
+
+300
+00:20:24,264 --> 00:20:27,643
+Hey, Stella, Izzy is here to see you.
+
+301
+00:20:42,533 --> 00:20:43,492
+(INAUDIBLE)
+
+302
+00:20:55,295 --> 00:20:56,422
+Hi.
+
+303
+00:20:59,092 --> 00:21:02,095
+Welcome back. Thank you.
+
+304
+00:21:05,598 --> 00:21:07,850
+Shall we? Sure.
+
+305
+00:21:18,360 --> 00:21:20,071
+This is it.
+
+306
+00:21:24,117 --> 00:21:25,534
+Have a seat.
+
+307
+00:21:31,749 --> 00:21:33,333
+In there, is your access card.
+
+308
+00:21:33,375 --> 00:21:36,295
+It works for the elevator, for parking. So, just don't lose it.
+
+309
+00:21:36,754 --> 00:21:38,505
+Okay.
+
+310
+00:21:38,547 --> 00:21:42,301
+That's start-paperwork. You could just get it back to me whenever.
+
+311
+00:21:45,805 --> 00:21:47,014
+Okay.
+
+312
+00:21:49,183 --> 00:21:51,978
+Um, your desk, it'll be ready soon.
+
+313
+00:21:52,019 --> 00:21:54,230
+Just been kind of crazy lately.
+
+314
+00:21:54,272 --> 00:21:57,775
+I bet, with the whole Broken Egg thing, right?
+
+315
+00:21:57,817 --> 00:22:00,236
+Yes, it's wild.
+
+316
+00:22:00,278 --> 00:22:02,404
+I saw Nick on the news, that was cool.
+
+317
+00:22:02,446 --> 00:22:06,242
+Yeah, that is all Mara. She's great.
+
+318
+00:22:10,288 --> 00:22:12,539
+I bet the encryption is lagging, right?
+
+319
+00:22:14,959 --> 00:22:17,837
+Yes. Yeah.
+
+320
+00:22:21,132 --> 00:22:23,301
+We're glad you're back.
+
+321
+00:22:23,342 --> 00:22:28,639
+I'm glad I'm back. The place looks legit.
+
+322
+00:22:30,057 --> 00:22:33,351
+It's been quite the year.
+
+323
+00:22:38,858 --> 00:22:42,444
+Stells, you think maybe we should grab some food, or a beer?
+
+324
+00:22:42,486 --> 00:22:44,071
+No.
+
+325
+00:23:19,190 --> 00:23:20,233
+Box of chocolates, bro?
+
+326
+00:23:23,319 --> 00:23:26,113
+Yeah, here's the thing, I know you like your chocolate,
+
+327
+00:23:26,155 --> 00:23:28,991
+but all the vending machine had was Snickers,
+
+328
+00:23:29,033 --> 00:23:32,578
+and some other shit with almonds. So...
+
+329
+00:23:36,874 --> 00:23:37,708
+Fuck almonds.
+
+330
+00:23:38,834 --> 00:23:40,836
+(SNICKERING)
+
+331
+00:23:56,143 --> 00:23:58,520
+Hear you ran it back already on Dacey's crew.
+
+332
+00:23:58,562 --> 00:24:00,689
+(CLEARS THROAT)
+
+333
+00:24:00,731 --> 00:24:04,735
+Yeah... We thought you wanted us to, you know, so...
+
+334
+00:24:04,777 --> 00:24:07,113
+Look, we were pissed, D, and you were out of it, man.
+
+335
+00:24:07,154 --> 00:24:10,824
+And we couldn't let that shit slide, man. You wouldn't either, you know.
+
+336
+00:24:10,866 --> 00:24:15,288
+Yeah, look, sorry, man. Don't be.
+
+337
+00:24:15,329 --> 00:24:17,831
+I just wish I'd been there.
+
+338
+00:24:17,873 --> 00:24:19,750
+Wish I'd heard their screams, that's all.
+
+339
+00:24:22,628 --> 00:24:27,341
+You all did good, but it ain't nearly enough, right?
+
+340
+00:24:27,383 --> 00:24:31,053
+No. Never enough, D. Never enough.
+
+341
+00:24:33,471 --> 00:24:35,473
+What they did to me...
+
+342
+00:24:37,475 --> 00:24:41,479
+Those Haitians... Shit...
+
+343
+00:24:44,108 --> 00:24:47,987
+They're gonna pay.
+
+344
+00:24:59,790 --> 00:25:01,499
+WOMAN: Hey, Izzy.
+
+345
+00:26:10,110 --> 00:26:11,987
+IZZY: I've got a way in.
+
+346
+00:26:12,029 --> 00:26:16,283
+They're issuing an involuntary software update next Wednesday.
+
+347
+00:26:16,325 --> 00:26:19,577
+Stella's already developed a software that can send data back to us,
+
+348
+00:26:19,619 --> 00:26:22,706
+like, at the office, in case we ever needed it.
+
+349
+00:26:22,748 --> 00:26:26,377
+I can take that and create a filter that dumps intel into a folder for you,
+
+350
+00:26:26,419 --> 00:26:28,586
+or whoever.
+
+351
+00:26:30,464 --> 00:26:31,465
+That's good, right?
+
+352
+00:26:32,299 --> 00:26:34,760
+Yeah, if it's real, sure.
+
+353
+00:26:34,801 --> 00:26:37,012
+I can make it real.
+
+354
+00:26:37,888 --> 00:26:40,807
+Okay, then make it real.
+
+355
+00:26:45,396 --> 00:26:49,691
+WES: So, you know, I'll start off with all the usual crap,
+
+356
+00:26:49,733 --> 00:26:50,776
+and then I'll throw it off to you, Ronald.
+
+357
+00:26:52,278 --> 00:26:54,821
+And, look, Charlie, he's a pretty smart guy,
+
+358
+00:26:54,863 --> 00:26:56,490
+so, there's no bullshitting him.
+
+359
+00:26:57,324 --> 00:26:58,784
+Let's try to keep it candid.
+
+360
+00:26:58,825 --> 00:27:01,328
+Better dispense with that "American dream" crap
+
+361
+00:27:01,370 --> 00:27:03,205
+that I've seen you do before.
+
+362
+00:27:05,082 --> 00:27:08,377
+Oh, Jesus. He's early.
+
+363
+00:27:08,419 --> 00:27:10,628
+All right, look alive, everybody.
+
+364
+00:27:19,096 --> 00:27:20,556
+Charlie.
+
+365
+00:27:20,598 --> 00:27:22,057
+It's good to see you again, buddy.
+
+366
+00:27:22,099 --> 00:27:23,476
+Good to see you.
+
+367
+00:27:23,517 --> 00:27:26,103
+Nick. We met at the party. Good to see you again.
+
+368
+00:27:26,145 --> 00:27:29,064
+Ronald Dacey, co-founder, co-CEO. Nice to meet you, man.
+
+369
+00:27:29,106 --> 00:27:31,358
+Likewise. I hear great things about you.
+
+370
+00:27:31,400 --> 00:27:34,778
+Well, they all lies, so... Yeah, they are.
+
+371
+00:27:34,820 --> 00:27:37,114
+You remember Mara. Of course. Nice to see you.
+
+372
+00:27:37,156 --> 00:27:38,740
+WES: Have a seat, pal.
+
+373
+00:27:38,782 --> 00:27:42,369
+So, anyway, as you know, we need money,
+
+374
+00:27:42,411 --> 00:27:43,996
+and Charlie's got a lot of it,
+
+375
+00:27:44,037 --> 00:27:46,624
+so let's see if we can separate him from some of it.
+
+376
+00:27:46,664 --> 00:27:48,917
+Look, there's really not much to discuss.
+
+377
+00:27:48,959 --> 00:27:50,294
+Wes has already sent me the metrics.
+
+378
+00:27:50,336 --> 00:27:52,505
+It's an impressive upswing you guys are riding right now.
+
+379
+00:27:52,546 --> 00:27:54,089
+That's very much thanks to Mara.
+
+380
+00:27:54,131 --> 00:27:56,049
+She jumped all over the Broken Egg scandal.
+
+381
+00:27:56,091 --> 00:27:57,176
+RON: True that.
+
+382
+00:27:57,217 --> 00:27:59,386
+Good work there. Thanks.
+
+383
+00:27:59,428 --> 00:28:02,181
+But we can't do this, right?
+
+384
+00:28:03,765 --> 00:28:04,682
+I'm sorry?
+
+385
+00:28:06,310 --> 00:28:08,312
+Take your money.
+
+386
+00:28:10,439 --> 00:28:12,690
+Make you a part of this thing.
+
+387
+00:28:15,611 --> 00:28:18,572
+CHARLIE: I'm not sure what... MARA: Look at me, Charlie.
+
+388
+00:28:18,614 --> 00:28:19,990
+What... Look here.
+
+389
+00:28:20,907 --> 00:28:22,951
+At me.
+
+390
+00:28:25,538 --> 00:28:26,622
+Mara...
+
+391
+00:28:29,166 --> 00:28:31,918
+Christ. What is this?
+
+392
+00:28:31,960 --> 00:28:34,754
+This is when you tell everyone what happened.
+
+393
+00:28:34,796 --> 00:28:36,714
+CHARLIE: I honestly don't remember.
+
+394
+00:28:38,592 --> 00:28:39,718
+MARA: Then I will.
+
+395
+00:28:41,261 --> 00:28:42,929
+I'm ready to do that now.
+
+396
+00:28:43,972 --> 00:28:45,599
+That was 10 years ago. Eleven.
+
+397
+00:28:45,641 --> 00:28:46,642
+WES: Mara...
+
+398
+00:28:49,061 --> 00:28:52,189
+What are you talking about here?
+
+399
+00:28:52,231 --> 00:28:55,150
+You already know.
+
+400
+00:28:55,192 --> 00:28:57,653
+No, actually, I don't.
+
+401
+00:29:05,202 --> 00:29:07,246
+Charlie came over the house a lot, didn't he?
+
+402
+00:29:14,127 --> 00:29:16,129
+I was 15.
+
+403
+00:29:19,258 --> 00:29:20,842
+I was 15 years old.
+
+404
+00:29:20,884 --> 00:29:23,220
+WES: Christ. MARA: And it's not easy
+
+405
+00:29:23,262 --> 00:29:26,139
+when you're 15 years old, but you were so nice to me.
+
+406
+00:29:28,183 --> 00:29:29,184
+Right?
+
+407
+00:29:30,852 --> 00:29:33,647
+You treated me like an adult. Look...
+
+408
+00:29:36,024 --> 00:29:37,610
+It was...
+
+409
+00:29:39,278 --> 00:29:42,573
+That was so long ago, and, Mara,
+
+410
+00:29:42,615 --> 00:29:45,659
+you were... NICK: Keep talking, Charlie.
+
+411
+00:29:47,494 --> 00:29:49,162
+Keep talking. It's going really well.
+
+412
+00:29:49,204 --> 00:29:51,831
+Nick. RON: I can show him out if you want me to.
+
+413
+00:29:51,873 --> 00:29:52,958
+MARA: Ronald, no.
+
+414
+00:29:52,999 --> 00:29:55,753
+Mara, listen to me.
+
+415
+00:29:55,794 --> 00:29:57,630
+Maybe you're not remembering just...
+
+416
+00:29:57,671 --> 00:29:59,465
+Why are you still here?
+
+417
+00:30:49,431 --> 00:30:51,891
+Are you hungry?
+
+418
+00:30:51,933 --> 00:30:55,646
+Do you want me to... I could stop for Thai.
+
+419
+00:31:00,942 --> 00:31:03,862
+Okay, sure.
+
+420
+00:31:07,574 --> 00:31:10,869
+Pork's not as spicy this time.
+
+421
+00:31:25,384 --> 00:31:26,510
+If I had known...
+
+422
+00:31:27,511 --> 00:31:28,595
+You didn't.
+
+423
+00:31:29,596 --> 00:31:32,516
+Right. Right, so...
+
+424
+00:31:37,688 --> 00:31:38,897
+(KNOCKING AT DOOR)
+
+425
+00:32:00,168 --> 00:32:03,380
+I'm actually going to go upstairs for a little bit.
+
+426
+00:32:26,445 --> 00:32:27,571
+I'm sorry.
+
+427
+00:32:30,198 --> 00:32:31,199
+Okay.
+
+428
+00:32:35,829 --> 00:32:38,998
+You hear what I'm trying to say, Mara?
+
+429
+00:32:39,040 --> 00:32:42,586
+I'm trying to say I'm sorry.
+
+430
+00:32:42,628 --> 00:32:45,464
+I heard you.
+
+431
+00:32:55,682 --> 00:32:59,519
+I did the best I could, raising you.
+
+432
+00:32:59,561 --> 00:33:01,688
+Your mom split. She leaves me with a four-year-old,
+
+433
+00:33:01,730 --> 00:33:03,857
+while I'm trying to build a business.
+
+434
+00:33:03,899 --> 00:33:08,236
+I didn't know how to be a father under good conditions.
+
+435
+00:33:08,278 --> 00:33:09,195
+So...
+
+436
+00:33:12,282 --> 00:33:13,992
+I'm sorry
+
+437
+00:33:15,744 --> 00:33:20,165
+that I brought guys like Charlie around.
+
+438
+00:33:23,877 --> 00:33:27,840
+I'm sorry, all right? For what happened, you know.
+
+439
+00:33:32,344 --> 00:33:35,180
+But it kept happening.
+
+440
+00:33:37,056 --> 00:33:39,685
+And you did nothing.
+
+441
+00:33:42,395 --> 00:33:45,649
+Do you...
+
+442
+00:33:45,691 --> 00:33:51,279
+Are you trying to say you think I knew what was going on?
+
+443
+00:33:51,321 --> 00:33:54,032
+Mara, you got to understand...
+
+444
+00:33:56,576 --> 00:34:01,540
+I mean, I only knew what a father knows, you know.
+
+445
+00:34:01,581 --> 00:34:05,043
+Maybe you're going through something.
+
+446
+00:34:09,673 --> 00:34:12,050
+Maybe... I don't know.
+
+447
+00:34:12,091 --> 00:34:17,347
+Maybe I sensed that there was something happening,
+
+448
+00:34:17,389 --> 00:34:20,266
+but I didn't...
+
+449
+00:34:20,308 --> 00:34:24,062
+Mara, I swear I didn't know what was happening.
+
+450
+00:34:29,693 --> 00:34:31,945
+You could have asked.
+
+451
+00:34:35,741 --> 00:34:37,075
+You're right.
+
+452
+00:34:39,870 --> 00:34:41,454
+I could have.
+
+453
+00:34:50,630 --> 00:34:54,509
+But you didn't because you were too scared.
+
+454
+00:34:57,178 --> 00:34:58,555
+You were too scared of what it might do
+
+455
+00:34:58,597 --> 00:35:01,516
+to your relationship with Charlie.
+
+456
+00:35:03,518 --> 00:35:07,355
+You were too scared of what you might have to lose.
+
+457
+00:35:10,984 --> 00:35:11,985
+Okay.
+
+458
+00:35:13,570 --> 00:35:14,738
+You think that.
+
+459
+00:35:16,907 --> 00:35:21,703
+That's what you got to think. But all I can say is I'm sorry.
+
+460
+00:35:21,745 --> 00:35:24,372
+And I don't know what else to say.
+
+461
+00:35:24,414 --> 00:35:26,374
+You know, I don't know what you want from me.
+
+462
+00:35:31,630 --> 00:35:33,632
+I'm gonna go.
+
+463
+00:35:47,854 --> 00:35:49,147
+(DOOR CLOSES)
+
+464
+00:36:02,243 --> 00:36:05,789
+You know you can tell me things like that.
+
+465
+00:36:05,831 --> 00:36:08,083
+I mean, I want you to. I know it's not easy,
+
+466
+00:36:08,125 --> 00:36:11,795
+but I want you to feel like you can be honest with me.
+
+467
+00:36:17,926 --> 00:36:21,013
+I want the same, too.
+
+468
+00:36:24,182 --> 00:36:25,224
+Okay.
+
+469
+00:36:32,357 --> 00:36:35,819
+Except you didn't tell me about Broken Egg.
+
+470
+00:36:38,864 --> 00:36:40,032
+What?
+
+471
+00:36:42,117 --> 00:36:43,952
+That it was you.
+
+472
+00:37:09,561 --> 00:37:11,146
+(PHONE RINGING)
+
+473
+00:37:14,733 --> 00:37:15,734
+Yes.
+
+474
+00:37:17,944 --> 00:37:21,239
+What? I see.
+
+475
+00:37:24,492 --> 00:37:26,244
+Do we think it's going to be stateside?
+
+476
+00:37:28,830 --> 00:37:31,332
+Okay.
+
+477
+00:37:31,374 --> 00:37:34,419
+Well, my asset has been deployed. She's working on a virus,
+
+478
+00:37:34,460 --> 00:37:38,381
+it will give us access to all of that.
+
+479
+00:37:38,423 --> 00:37:41,551
+Yes, once we find it, it'll be wiped clean.
+
+480
+00:37:42,552 --> 00:37:44,888
+Yes, but that can't happen.
+
+481
+00:37:44,930 --> 00:37:48,266
+All right. All right, I'll take care of it.
+
+482
+00:39:50,513 --> 00:39:51,890
+Hello.
+
+483
+00:39:51,931 --> 00:39:52,974
+This is Agent Drummond.
+
+484
+00:39:53,016 --> 00:39:54,351
+Hey. How are you?
+
+485
+00:39:54,392 --> 00:39:56,811
+WES: And this is Agent... Bradley.
+
+486
+00:39:56,853 --> 00:39:58,021
+Agent Bradley.
+
+487
+00:39:58,063 --> 00:40:00,857
+And they say they are with the NSA.
+
+488
+00:40:00,899 --> 00:40:03,484
+The NSA? Again.
+
+489
+00:40:03,526 --> 00:40:05,028
+Apparently, they just love us over there.
+
+490
+00:40:05,070 --> 00:40:06,905
+I'm sorry?
+
+491
+00:40:06,946 --> 00:40:10,491
+Yeah, we already done dealt with y'all a few months back. What's up?
+
+492
+00:40:10,533 --> 00:40:13,452
+What... NICK: Agent Rebecca Stroud?
+
+493
+00:40:13,494 --> 00:40:15,247
+She came in here looking for some sort of partnership.
+
+494
+00:40:15,288 --> 00:40:18,457
+We told her we don't do that.
+
+495
+00:40:18,499 --> 00:40:21,044
+I'm sorry... Rebecca... Stroud.
+
+496
+00:40:21,086 --> 00:40:23,880
+Rebecca Stroud?
+
+497
+00:40:23,922 --> 00:40:26,925
+I'm sorry, you're sure about this... NICK: Yes.
+
+498
+00:40:26,966 --> 00:40:29,510
+We don't have an Agent Rebecca Stroud at the NSA.
+
+499
+00:40:38,144 --> 00:40:39,145
+I'm sorry, what?
+
