@@ -1,0 +1,3016 @@
+﻿1
+00:00:01,084 --> 00:00:02,335
+NARRATOR: Previously on Boston Legal...
+
+2
+00:00:02,419 --> 00:00:03,962
+-You're a lawyer? -I went to law school.
+
+3
+00:00:04,045 --> 00:00:07,298
+Did the judge know you've never practiced before when he assigned you this?
+
+4
+00:00:07,382 --> 00:00:09,467
+Clarence, I think you did an excellent job.
+
+5
+00:00:09,718 --> 00:00:12,512
+Why do you think it's so ridiculous that I'm gonna marry Brad?
+
+6
+00:00:12,595 --> 00:00:13,471
+You don't love him enough.
+
+7
+00:00:13,555 --> 00:00:17,142
+When I look at you through my eyes, I realize I do love you,
+
+8
+00:00:17,225 --> 00:00:18,727
+and I can't wait to be your wife.
+
+9
+00:00:18,810 --> 00:00:21,604
+Before we get started, I would ask that Your Honor recuse herself.
+
+10
+00:00:21,688 --> 00:00:23,023
+Yes, Alan.
+
+11
+00:00:23,106 --> 00:00:25,150
+And the wheels of justice would grind to a halt
+
+12
+00:00:25,233 --> 00:00:27,485
+if we recuse every jurist you've slept with.
+
+13
+00:00:27,569 --> 00:00:28,945
+ALAN: I'm ready to be disciplined now.
+
+14
+00:00:29,029 --> 00:00:30,989
+-I'm gonna hate myself in the morning. -(sighs)
+
+15
+00:00:38,163 --> 00:00:39,581
+(elevator bell dings)
+
+16
+00:00:39,664 --> 00:00:41,041
+(people chattering)
+
+17
+00:00:46,129 --> 00:00:47,130
+(clears throat)
+
+18
+00:00:47,547 --> 00:00:49,883
+I want to see a name partner, like...
+
+19
+00:00:50,467 --> 00:00:52,427
+Crane's probably dead.
+
+20
+00:00:53,261 --> 00:00:55,263
+Schmidt's some kind of minority, so, uh, Poole.
+
+21
+00:00:55,346 --> 00:00:58,058
+-I'll take Poole. -Denny Crane, still alive.
+
+22
+00:00:58,141 --> 00:01:00,351
+I was told your firm is the best. I need the best.
+
+23
+00:01:00,435 --> 00:01:01,811
+That would be me. Who are you?
+
+24
+00:01:01,895 --> 00:01:03,271
+Simon Griffin. Don't worry,
+
+25
+00:01:03,354 --> 00:01:05,982
+that name will soon be embedded in your head forever,
+
+26
+00:01:06,066 --> 00:01:08,485
+-like Jonas Salk or Paris Hilton. -Can't wait.
+
+27
+00:01:08,902 --> 00:01:09,944
+I had HIV.
+
+28
+00:01:10,195 --> 00:01:13,073
+I beat it. I'm a walking AIDS cure.
+
+29
+00:01:13,698 --> 00:01:15,992
+Now I want to cash in, hmm?
+
+30
+00:01:16,826 --> 00:01:18,161
+Is this for real?
+
+31
+00:01:18,244 --> 00:01:21,372
+I tested HIV positive for the first time in 2005
+
+32
+00:01:21,456 --> 00:01:23,458
+and then once a month the year after.
+
+33
+00:01:23,541 --> 00:01:26,044
+I just didn't want to accept a death sentence.
+
+34
+00:01:26,127 --> 00:01:27,879
+I kept thinking a miracle would happen.
+
+35
+00:01:27,962 --> 00:01:30,048
+And then, three months ago, it did.
+
+36
+00:01:30,131 --> 00:01:31,132
+I went negative.
+
+37
+00:01:32,926 --> 00:01:34,886
+-You've had that rechecked? -Every other week since.
+
+38
+00:01:34,969 --> 00:01:38,807
+Dr. Freemont, my internist, just confirmed I'm spontaneously cured.
+
+39
+00:01:39,307 --> 00:01:42,060
+Actually, I've heard of spontaneous cures for cancer,
+
+40
+00:01:42,143 --> 00:01:44,020
+-but never for HIV. -Well, you need to keep up.
+
+41
+00:01:44,104 --> 00:01:46,731
+I'm the first American whose blood seroconverts without treatment,
+
+42
+00:01:47,107 --> 00:01:48,733
+no medications, nothing.
+
+43
+00:01:48,817 --> 00:01:50,360
+There's one other guy in England.
+
+44
+00:01:50,443 --> 00:01:54,531
+In the states, my body is the first to fight off HIV.
+
+45
+00:01:54,614 --> 00:01:58,243
+Assuming you check out, how exactly can our firm help you?
+
+46
+00:01:58,326 --> 00:02:01,913
+I need a team to negotiate book deals, TV appearances,
+
+47
+00:02:01,996 --> 00:02:03,248
+not to sound materialistic.
+
+48
+00:02:03,331 --> 00:02:04,165
+Not to.
+
+49
+00:02:05,500 --> 00:02:09,504
+Shouldn't you be letting doctors examine you on the chance that,
+
+50
+00:02:09,587 --> 00:02:11,631
+you know, you could help others? Just a thought.
+
+51
+00:02:11,714 --> 00:02:12,757
+I'll get to that.
+
+52
+00:02:12,841 --> 00:02:16,803
+But how I see myself in the big picture is as an ambassador,
+
+53
+00:02:16,886 --> 00:02:19,639
+someone everybody knows about and probably desires to be like,
+
+54
+00:02:19,722 --> 00:02:21,891
+somebody who inspires others.
+
+55
+00:02:24,811 --> 00:02:26,563
+Mainly, I see myself rich.
+
+56
+00:02:28,773 --> 00:02:31,734
+(theme music playing)
+
+57
+00:02:33,736 --> 00:02:35,113
+♪ Uh-huh ♪
+
+58
+00:02:37,866 --> 00:02:39,117
+♪ All right ♪
+
+59
+00:02:41,035 --> 00:02:42,328
+♪ Come on ♪
+
+60
+00:02:45,707 --> 00:02:47,041
+♪ Come on, all right ♪
+
+61
+00:02:47,584 --> 00:02:48,585
+♪ Well, yeah ♪
+
+62
+00:02:50,712 --> 00:02:51,880
+♪ Well, yeah ♪
+
+63
+00:02:58,178 --> 00:02:59,888
+♪ Outlaw ♪
+
+64
+00:02:59,971 --> 00:03:02,557
+("Wikked Lil' Grrrls" playing)
+
+65
+00:03:04,267 --> 00:03:06,394
+-(elevator bell dings) -♪ Wikked lil' grrrls ♪
+
+66
+00:03:06,477 --> 00:03:08,688
+♪ With curves and kisses and pearly whites ♪
+
+67
+00:03:08,771 --> 00:03:10,315
+♪ You better keep an eye on your boys ♪
+
+68
+00:03:10,398 --> 00:03:13,151
+♪ And lock 'em up tight tight, tight, tight, tight ♪
+
+69
+00:03:13,234 --> 00:03:14,736
+♪ You better keep an eye on your boys ♪
+
+70
+00:03:14,819 --> 00:03:17,155
+-♪ And lock 'em up tight ♪ -I'm here to see Alan Shore.
+
+71
+00:03:17,530 --> 00:03:18,907
+Okay, is he expecting you?
+
+72
+00:03:18,990 --> 00:03:21,284
+They never expect me. They always see me.
+
+73
+00:03:21,367 --> 00:03:22,827
+I'm Judge Gloria Weldon.
+
+74
+00:03:22,911 --> 00:03:26,247
+Mr. Shore should be in any moment. Would you like to wait?
+
+75
+00:03:26,331 --> 00:03:27,457
+-(elevator bell dings) -Thank you.
+
+76
+00:03:30,919 --> 00:03:31,920
+Your Honor!
+
+77
+00:03:32,962 --> 00:03:34,505
+It was a pleasure to see you.
+
+78
+00:03:36,132 --> 00:03:37,133
+Please...
+
+79
+00:03:39,510 --> 00:03:42,263
+Are you familiar with the Amazonian plants
+
+80
+00:03:42,347 --> 00:03:45,850
+psychotria viridis and banisteriopsis caapi?
+
+81
+00:03:46,226 --> 00:03:47,060
+No.
+
+82
+00:03:47,143 --> 00:03:50,939
+You brew the two together, and you arrive at a tea called hoasca.
+
+83
+00:03:51,022 --> 00:03:53,066
+They call it "the vine of the soul."
+
+84
+00:03:53,149 --> 00:03:56,778
+You get a two-minute peak followed by a 30-minute brain cruise.
+
+85
+00:03:57,612 --> 00:03:59,280
+Also illegal. (sighs)
+
+86
+00:03:59,364 --> 00:04:02,659
+After work, I imbibe in my chambers, privately.
+
+87
+00:04:02,742 --> 00:04:05,703
+Last Wednesday evening, without my knowledge,
+
+88
+00:04:05,787 --> 00:04:08,665
+one of my clerks managed to help himself.
+
+89
+00:04:08,748 --> 00:04:13,169
+He got high as a kite, did a naked dance on the courthouse steps.
+
+90
+00:04:13,586 --> 00:04:16,381
+Caught, scared, he led the police back to me.
+
+91
+00:04:17,048 --> 00:04:21,469
+I have been arrested for importation and possession of a schedule I narcotic.
+
+92
+00:04:21,552 --> 00:04:22,595
+That's a buzz kill.
+
+93
+00:04:23,930 --> 00:04:27,267
+I love my job, Alan. I'm good at my job.
+
+94
+00:04:27,350 --> 00:04:30,186
+-You have to be creative. -Assuming I take the case.
+
+95
+00:04:30,270 --> 00:04:32,146
+-You already took the case. -Says who?
+
+96
+00:04:32,230 --> 00:04:34,440
+Says me. I'm the judge.
+
+97
+00:04:48,162 --> 00:04:50,081
+Once we make a deal with a pharmaceutical company,
+
+98
+00:04:50,164 --> 00:04:54,002
+then I'll have the resources to launch my new persona as a spokesperson.
+
+99
+00:04:54,252 --> 00:04:57,672
+Talk shows, reality shows, uh, photo ops in Africa,
+
+100
+00:04:57,755 --> 00:05:00,633
+a constant reminder of the message of hope that I represent.
+
+101
+00:05:01,050 --> 00:05:02,927
+-I'm welling up. -I can see you're cynical.
+
+102
+00:05:03,177 --> 00:05:04,220
+We'll make a good team.
+
+103
+00:05:05,555 --> 00:05:06,389
+(clears throat)
+
+104
+00:05:06,472 --> 00:05:08,433
+-Dr. Freemont? -Hello, Simon.
+
+105
+00:05:08,516 --> 00:05:09,809
+You two know each other?
+
+106
+00:05:09,892 --> 00:05:11,769
+We know each other quite well, don't we, Simon?
+
+107
+00:05:11,853 --> 00:05:14,731
+-Who is this man, Simon? -My internist.
+
+108
+00:05:15,440 --> 00:05:18,401
+-Have I got it again? -No, uh, that's not it.
+
+109
+00:05:19,319 --> 00:05:22,488
+Okay, will somebody tell me what the hell is going on here?
+
+110
+00:05:22,572 --> 00:05:24,490
+Mr. Griffin is trying to sell his blood.
+
+111
+00:05:24,574 --> 00:05:26,159
+-That can't happen. -Why not?
+
+112
+00:05:26,242 --> 00:05:27,368
+Because I own it.
+
+113
+00:05:28,911 --> 00:05:30,204
+You own my blood?
+
+114
+00:05:30,288 --> 00:05:33,082
+I applied for a patent on your DNA, and I got it.
+
+115
+00:05:33,166 --> 00:05:36,377
+So, yes, I own it.
+
+116
+00:05:38,588 --> 00:05:40,465
+WOMAN: I go to Newton College. It's an excellent school.
+
+117
+00:05:40,548 --> 00:05:41,841
+I have no issue with them.
+
+118
+00:05:41,924 --> 00:05:45,678
+It's the sorority I belong to, or used to, I should say, Gamma Kappa Tau.
+
+119
+00:05:45,762 --> 00:05:49,265
+It's a national sorority, and recently, the national officers visited campus
+
+120
+00:05:49,349 --> 00:05:51,351
+and conducted some sort of campus survey.
+
+121
+00:05:51,434 --> 00:05:53,353
+If I start to talk too fast, just tell me.
+
+122
+00:05:53,436 --> 00:05:55,146
+I tend to speed up towards the middle of paragraphs.
+
+123
+00:05:55,229 --> 00:05:56,647
+-It's fine. -(sighs)
+
+124
+00:05:56,731 --> 00:05:58,566
+Anyways, according to this campus poll,
+
+125
+00:05:58,649 --> 00:06:02,945
+the members of Gamma Kappa Tau at Newton were perceived as socially awkward.
+
+126
+00:06:03,696 --> 00:06:07,158
+As a result, the national officer sort of directed the campus chapter
+
+127
+00:06:07,241 --> 00:06:09,827
+to clean up its image, so to speak. Mint?
+
+128
+00:06:10,328 --> 00:06:11,662
+No, thanks.
+
+129
+00:06:12,121 --> 00:06:14,415
+Anyway, we all got interviewed,
+
+130
+00:06:14,499 --> 00:06:17,251
+after which, about half of us were invited to leave,
+
+131
+00:06:17,335 --> 00:06:19,253
+told to leave, I should say.
+
+132
+00:06:19,337 --> 00:06:21,589
+Mainly, it was a group of thin, pretty,
+
+133
+00:06:21,672 --> 00:06:23,049
+-popular girls who got to stay. -(sighs)
+
+134
+00:06:23,132 --> 00:06:25,301
+The rest of us got bounced.
+
+135
+00:06:26,135 --> 00:06:28,971
+What reason did they give for kicking you out?
+
+136
+00:06:29,263 --> 00:06:32,058
+They said that we failed to live up to the sorority's criteria,
+
+137
+00:06:32,141 --> 00:06:35,061
+and when I pushed them on it, I can be a little pushy,
+
+138
+00:06:35,728 --> 00:06:38,981
+they added that to my list of offenses. "Too pushy."
+
+139
+00:06:40,358 --> 00:06:41,567
+I think it's wrong.
+
+140
+00:06:43,403 --> 00:06:44,237
+Can you help me?
+
+141
+00:06:46,447 --> 00:06:48,533
+-I'll help you. -(sighs)
+
+142
+00:06:58,126 --> 00:07:00,753
+Denise, um, I-I have this, uh...
+
+143
+00:07:07,718 --> 00:07:08,553
+Ah.
+
+144
+00:07:16,436 --> 00:07:18,271
+Under the law, you're completely guilty.
+
+145
+00:07:19,897 --> 00:07:21,441
+I wish I could be more optimistic.
+
+146
+00:07:23,609 --> 00:07:24,527
+Alan...
+
+147
+00:07:26,154 --> 00:07:29,532
+Do you think I came to you for an interpretation of the law?
+
+148
+00:07:29,907 --> 00:07:32,326
+I hired you because you get people off.
+
+149
+00:07:32,410 --> 00:07:34,245
+I would like you to get me o...
+
+150
+00:07:36,914 --> 00:07:38,958
+I know you can come up with something.
+
+151
+00:07:40,835 --> 00:07:44,964
+Can we offer any medical reason for you needing to drink this tea?
+
+152
+00:07:48,009 --> 00:07:49,886
+-Stress? -Mm.
+
+153
+00:07:52,597 --> 00:07:56,100
+The DA's immediate boss, um...
+
+154
+00:07:56,184 --> 00:08:00,021
+There's a possibility that he may be on a little witch hunt.
+
+155
+00:08:01,814 --> 00:08:03,274
+We were once involved, briefly.
+
+156
+00:08:03,733 --> 00:08:05,026
+Now we're getting somewhere.
+
+157
+00:08:06,194 --> 00:08:08,696
+-It ended poorly? -For him.
+
+158
+00:08:09,238 --> 00:08:10,781
+But he's not the guy handling this.
+
+159
+00:08:10,865 --> 00:08:12,366
+The case went to somebody
+
+160
+00:08:12,450 --> 00:08:15,661
+who would love to make a name for himself by nailing...
+
+161
+00:08:17,079 --> 00:08:17,997
+Convicting me.
+
+162
+00:08:20,791 --> 00:08:23,085
+-Denny, this is-- -Hello.
+
+163
+00:08:23,169 --> 00:08:25,922
+ALAN: Judge Weldon. She's in some legal trouble.
+
+164
+00:08:26,005 --> 00:08:28,424
+We may need to trade on some of your connections.
+
+165
+00:08:28,508 --> 00:08:29,800
+Mm...
+
+166
+00:08:30,885 --> 00:08:34,847
+Yes, now that your legal analysis is out of the way, let's turn to politics.
+
+167
+00:08:34,931 --> 00:08:37,099
+-Who do you know in the DA's office? -I know everybody.
+
+168
+00:08:37,183 --> 00:08:38,518
+I'd like to get to know you better.
+
+169
+00:08:39,393 --> 00:08:41,812
+Denny, we have a bit of a situation here.
+
+170
+00:08:42,271 --> 00:08:43,564
+(growls)
+
+171
+00:08:45,066 --> 00:08:46,067
+Denny?
+
+172
+00:08:48,903 --> 00:08:49,904
+Denny?
+
+173
+00:08:50,238 --> 00:08:51,781
+(growling)
+
+174
+00:08:52,156 --> 00:08:53,407
+You need to fix this.
+
+175
+00:08:53,491 --> 00:08:56,410
+You people are supposed to be so fancy and good.
+
+176
+00:08:56,661 --> 00:09:00,456
+Uh, from what I can tell, the law is not definitive.
+
+177
+00:09:01,123 --> 00:09:02,500
+Anything in your body belongs to you.
+
+178
+00:09:02,583 --> 00:09:05,878
+Once it's excised, the legal status is debatable.
+
+179
+00:09:05,962 --> 00:09:07,797
+That's ridiculous. It's my blood.
+
+180
+00:09:07,880 --> 00:09:10,925
+Yes, but Dr. Freemont has a patent on the DNA.
+
+181
+00:09:11,008 --> 00:09:12,969
+It's my blood.
+
+182
+00:09:13,052 --> 00:09:14,679
+God knows I'm the one who had to suffer with it.
+
+183
+00:09:14,762 --> 00:09:16,055
+Why can't I be the one who...
+
+184
+00:09:17,431 --> 00:09:19,225
+Go ahead, you can say it. "Profits."
+
+185
+00:09:19,308 --> 00:09:20,518
+-(sighs) -The pharmaceutical companies
+
+186
+00:09:20,601 --> 00:09:22,311
+think that's a lovely word.
+
+187
+00:09:22,395 --> 00:09:23,396
+What are my options?
+
+188
+00:09:24,730 --> 00:09:29,986
+Well, first thing, we could go to court and challenge the doctor's claim.
+
+189
+00:09:30,069 --> 00:09:33,739
+Although as crazy as it may seem, public policy may side with him,
+
+190
+00:09:33,823 --> 00:09:34,824
+since he's in it for the cure,
+
+191
+00:09:34,907 --> 00:09:37,994
+and you, as you say, mainly just want to be rich.
+
+192
+00:09:43,499 --> 00:09:46,210
+For the purposes of this meeting, let me do the talking.
+
+193
+00:09:46,294 --> 00:09:47,837
+Oh, of course. I would never...
+
+194
+00:09:48,546 --> 00:09:50,965
+(clears throat) Hello, my name is...
+
+195
+00:09:53,634 --> 00:09:54,885
+-You? -(purrs softly)
+
+196
+00:09:55,344 --> 00:09:57,513
+Good morning. Jerry Espenson, Pat Ontario.
+
+197
+00:09:57,597 --> 00:10:00,641
+She's the national president of the sorority Gamma Kappa Tau.
+
+198
+00:10:00,725 --> 00:10:01,726
+How may we help you?
+
+199
+00:10:02,310 --> 00:10:03,227
+Well, uh...
+
+200
+00:10:04,770 --> 00:10:08,149
+Your client, or an agent thereof,
+
+201
+00:10:08,232 --> 00:10:11,110
+expelled my client for being socially awkward.
+
+202
+00:10:11,193 --> 00:10:13,613
+-Uh, that's not exactly true. -Pat...
+
+203
+00:10:13,863 --> 00:10:15,781
+That allegation is without basis.
+
+204
+00:10:15,865 --> 00:10:19,577
+I'm sorry, but leaving the merits aside, what remedy is your client seeking here?
+
+205
+00:10:19,660 --> 00:10:21,329
+Does she long to become a member of a club
+
+206
+00:10:21,412 --> 00:10:23,164
+that's not terribly enthusiastic to have her?
+
+207
+00:10:26,500 --> 00:10:27,335
+That was mean.
+
+208
+00:10:27,418 --> 00:10:28,836
+My intent is only to be pragmatic.
+
+209
+00:10:28,919 --> 00:10:30,796
+Lawsuits are very costly.
+
+210
+00:10:30,880 --> 00:10:34,759
+I'm just looking to appreciate what it is your client is specifically after.
+
+211
+00:10:37,970 --> 00:10:40,264
+-Ten million dollars. -(squeaks)
+
+212
+00:10:41,432 --> 00:10:43,601
+-Be serious, please. -Fifteen million.
+
+213
+00:10:43,684 --> 00:10:44,727
+(chuckles)
+
+214
+00:10:44,810 --> 00:10:47,146
+-Clarence... May I call you Clarence? -Twenty!
+
+215
+00:10:48,147 --> 00:10:49,815
+Let's go. I'm done.
+
+216
+00:10:49,899 --> 00:10:53,110
+You are a mean, mean, mean woman.
+
+217
+00:11:19,095 --> 00:11:21,764
+It seems Denny has struck out with his connections.
+
+218
+00:11:21,847 --> 00:11:23,474
+Unless I'm making one here.
+
+219
+00:11:23,557 --> 00:11:28,604
+My only play is to convince this district attorney not to bring charges.
+
+220
+00:11:28,688 --> 00:11:29,980
+How do you plan to do that?
+
+221
+00:11:30,064 --> 00:11:31,857
+Well, you say he's a political creature.
+
+222
+00:11:31,941 --> 00:11:33,693
+You're a very influential judge.
+
+223
+00:11:33,776 --> 00:11:36,987
+Alan, if these charges stick, I won't be a judge any longer.
+
+224
+00:11:37,071 --> 00:11:38,739
+Gloria, I don't know what else to tell you.
+
+225
+00:11:38,823 --> 00:11:41,450
+We face a very difficult row here.
+
+226
+00:11:42,368 --> 00:11:43,452
+Who else have you slept with?
+
+227
+00:11:44,370 --> 00:11:46,288
+Didn't Mitt ever want to make you one of his wives?
+
+228
+00:11:46,580 --> 00:11:48,958
+Okay, that you'll get letters for.
+
+229
+00:11:50,626 --> 00:11:52,712
+Hold on just a second here.
+
+230
+00:11:52,795 --> 00:11:57,049
+You're saying that man owns that man's blood?
+
+231
+00:11:57,133 --> 00:11:58,592
+Not exactly, Your Honor.
+
+232
+00:11:58,676 --> 00:11:59,635
+What is he, a vampire?
+
+233
+00:12:00,344 --> 00:12:02,263
+-Oh, we're in for an adventure. -I heard that!
+
+234
+00:12:03,013 --> 00:12:06,016
+My client got a patent on Mr. Griffin's blood, which--
+
+235
+00:12:06,100 --> 00:12:06,976
+Is ridiculous.
+
+236
+00:12:07,059 --> 00:12:10,354
+Under the law, once someone removes blood and tissue from your body,
+
+237
+00:12:10,438 --> 00:12:12,481
+you no longer have legal ownership of it.
+
+238
+00:12:12,565 --> 00:12:15,234
+So my client tested it, got a patent--
+
+239
+00:12:15,317 --> 00:12:17,403
+JUDGE SANDERS: Now hold on just a second.
+
+240
+00:12:17,486 --> 00:12:21,198
+You can't take his blood without his consent
+
+241
+00:12:21,282 --> 00:12:22,491
+unless you're the government.
+
+242
+00:12:22,575 --> 00:12:24,785
+I-if this blood is used to find a cure for AIDS,
+
+243
+00:12:24,869 --> 00:12:27,079
+my client should be entitled to profit participation.
+
+244
+00:12:27,163 --> 00:12:30,374
+And the cost of drug research will be so exponentially multiplied,
+
+245
+00:12:30,458 --> 00:12:31,751
+we won't develop cures for anything.
+
+246
+00:12:31,834 --> 00:12:34,587
+Yes! And then we can all go to the Academy Awards
+
+247
+00:12:34,670 --> 00:12:37,381
+and wear new ribbons that say, "Let's save big pharmaceutical."
+
+248
+00:12:37,465 --> 00:12:41,510
+Hold on just a second. Did this man win an Oscar?
+
+249
+00:12:43,387 --> 00:12:47,099
+Judge, this is a very complicated case.
+
+250
+00:12:47,183 --> 00:12:50,394
+He is using my client's excised blood and tissue.
+
+251
+00:12:50,478 --> 00:12:53,355
+Moreover, he's basically gotten a patent on the DNA,
+
+252
+00:12:53,439 --> 00:12:56,442
+which prevents my client from ever marketing his own blood.
+
+253
+00:12:57,109 --> 00:12:59,153
+I want to hear from this vampire doctor.
+
+254
+00:12:59,236 --> 00:13:01,030
+Get him up on the stand.
+
+255
+00:13:09,997 --> 00:13:12,625
+How could you, of all people, take this case?
+
+256
+00:13:12,708 --> 00:13:15,669
+What's that supposed to mean, I'm socially awkward?
+
+257
+00:13:15,753 --> 00:13:17,213
+Or does it mean a lawyer should never take a side
+
+258
+00:13:17,296 --> 00:13:18,839
+he doesn't personally agree with?
+
+259
+00:13:18,923 --> 00:13:21,383
+That would quite limit the field of opportunity, wouldn't it?
+
+260
+00:13:21,467 --> 00:13:23,761
+And for a socially awkward lawyer--
+
+261
+00:13:23,844 --> 00:13:25,930
+Well, he should grab any case he can get, shouldn't he?
+
+262
+00:13:26,013 --> 00:13:28,557
+-I thought you were a nice person. -I am.
+
+263
+00:13:30,434 --> 00:13:33,270
+Look, my client doesn't want this kind of publicity.
+
+264
+00:13:33,354 --> 00:13:35,981
+Make me a reasonable offer, and let's go home.
+
+265
+00:13:38,984 --> 00:13:39,944
+Fifty million.
+
+266
+00:13:47,660 --> 00:13:48,619
+(squeaks)
+
+267
+00:13:54,166 --> 00:13:55,167
+Denise?
+
+268
+00:13:56,710 --> 00:14:00,506
+Thanks for the, uh, antitrust research. It was very helpful.
+
+269
+00:14:01,382 --> 00:14:02,216
+Good.
+
+270
+00:14:05,302 --> 00:14:06,262
+(clears throat)
+
+271
+00:14:06,345 --> 00:14:11,517
+I couldn't help but overhear the deafening silence.
+
+272
+00:14:12,351 --> 00:14:14,478
+Is everything all right between you and Brad?
+
+273
+00:14:15,020 --> 00:14:17,106
+He wants to get married in full military uniform.
+
+274
+00:14:17,189 --> 00:14:21,652
+He wants us to take our vows with a sword at his side.
+
+275
+00:14:22,611 --> 00:14:26,407
+-Well, if it's important to him-- -Paul, my family is very antiwar.
+
+276
+00:14:26,490 --> 00:14:27,908
+The whole country...
+
+277
+00:14:29,326 --> 00:14:32,121
+Pro-war or not, it's a very painful topic,
+
+278
+00:14:32,204 --> 00:14:37,084
+and I don't want it to cast this huge pall over my wedding ceremony.
+
+279
+00:14:37,167 --> 00:14:39,920
+The country is not anti-military.
+
+280
+00:14:40,004 --> 00:14:42,923
+I know this. Uh, but, look...
+
+281
+00:14:43,924 --> 00:14:48,095
+I am proud of Brad being a marine, Paul. I am.
+
+282
+00:14:48,178 --> 00:14:50,514
+But I don't want a full color guard at my wedding.
+
+283
+00:14:50,598 --> 00:14:51,599
+I just-- I don't.
+
+284
+00:15:02,109 --> 00:15:06,238
+There are over 350 million tissue samples from 180 million Americans
+
+285
+00:15:06,322 --> 00:15:08,032
+stored in labs and hospitals in this country.
+
+286
+00:15:08,115 --> 00:15:10,993
+They've been used to develop everything from the HIV test,
+
+287
+00:15:11,076 --> 00:15:13,162
+to vaccines, cancer treatments.
+
+288
+00:15:13,245 --> 00:15:15,831
+You don't have to get permission from the patient to use their tissue?
+
+289
+00:15:15,915 --> 00:15:19,168
+We do. It's part of the standardized form you sign when you get medical treatment.
+
+290
+00:15:19,627 --> 00:15:21,211
+He signed that form, by the way.
+
+291
+00:15:21,295 --> 00:15:23,589
+Along with a zillion others you jammed in front of my face.
+
+292
+00:15:23,672 --> 00:15:24,590
+Sit down, you.
+
+293
+00:15:25,382 --> 00:15:27,843
+LAWYER: Doctor, if Mr. Griffin is allowed
+
+294
+00:15:27,927 --> 00:15:31,597
+to reclaim the rights to his discarded blood and tissue
+
+295
+00:15:31,680 --> 00:15:34,600
+and sell them to a pharmaceutical company, what will happen?
+
+296
+00:15:34,975 --> 00:15:36,602
+Well, I work under a federal grant,
+
+297
+00:15:36,685 --> 00:15:38,562
+which means any fruits of my work belong to the government.
+
+298
+00:15:38,646 --> 00:15:42,149
+The cures we come up with will belong to the public, as they should.
+
+299
+00:15:42,232 --> 00:15:44,234
+You think this could lead to a cure?
+
+300
+00:15:44,401 --> 00:15:45,653
+DR. FREEMONT: I don't know. It could.
+
+301
+00:15:45,945 --> 00:15:49,490
+His blood seroconverted. The HIV vanished.
+
+302
+00:15:49,573 --> 00:15:51,033
+That's only happened once before.
+
+303
+00:15:51,116 --> 00:15:54,703
+If we can find out how, imagine.
+
+304
+00:15:55,287 --> 00:15:58,499
+Okay, but Mr. Griffin wants to let the research teams
+
+305
+00:15:58,582 --> 00:16:01,293
+from the pharmaceutical companies figure out how.
+
+306
+00:16:01,377 --> 00:16:03,545
+If the pharmaceutical company does the research,
+
+307
+00:16:03,837 --> 00:16:04,880
+it'll be a trade secret,
+
+308
+00:16:04,964 --> 00:16:07,299
+and they won't have to share with anyone, and they won't,
+
+309
+00:16:07,383 --> 00:16:09,176
+not till they get all their patents in place,
+
+310
+00:16:09,259 --> 00:16:11,428
+and they'll be able to charge whatever they want.
+
+311
+00:16:11,929 --> 00:16:13,472
+It won't be a nickel a pill.
+
+312
+00:16:15,891 --> 00:16:17,393
+It's just not appropriate, Denny.
+
+313
+00:16:17,476 --> 00:16:22,898
+To privately lust after a woman, fine, to send a signal conveying as much, okay,
+
+314
+00:16:22,982 --> 00:16:26,527
+but growling and clawing at her crosses a line.
+
+315
+00:16:26,610 --> 00:16:29,113
+-But I love this woman. -I thought you loved Bethany.
+
+316
+00:16:29,196 --> 00:16:31,198
+Well, I love this one now.
+
+317
+00:16:31,281 --> 00:16:32,449
+I have a fickle heart.
+
+318
+00:16:32,533 --> 00:16:36,453
+-Well, you need to stay away from her. -Why? Give me one good reason.
+
+319
+00:16:36,912 --> 00:16:38,789
+Okay. Dibs.
+
+320
+00:16:39,456 --> 00:16:40,457
+Well, that's not fair.
+
+321
+00:16:40,541 --> 00:16:42,793
+-I growled first. -(chuckles) Denny...
+
+322
+00:16:42,876 --> 00:16:44,795
+I have a prior relationship with her.
+
+323
+00:16:44,878 --> 00:16:46,005
+Prior but not current.
+
+324
+00:16:46,797 --> 00:16:48,841
+-Well... -Well, what?
+
+325
+00:16:50,134 --> 00:16:54,680
+Maybe I'd like to... keep current.
+
+326
+00:16:57,016 --> 00:16:58,058
+You like this woman?
+
+327
+00:16:59,768 --> 00:17:00,686
+Well...
+
+328
+00:17:03,147 --> 00:17:04,023
+Yes.
+
+329
+00:17:16,535 --> 00:17:20,080
+So did you tell Denise why wearing the uniform is important to you?
+
+330
+00:17:20,164 --> 00:17:21,915
+Well, that's the whole point. I shouldn't have to.
+
+331
+00:17:21,999 --> 00:17:23,667
+The fact that I wanted to, that should be enough.
+
+332
+00:17:23,751 --> 00:17:26,086
+Well, that is not exactly the way marriage works, Brad.
+
+333
+00:17:26,170 --> 00:17:28,714
+-You need to communicate. -I did.
+
+334
+00:17:28,797 --> 00:17:30,132
+I told her that I want to wear it.
+
+335
+00:17:30,215 --> 00:17:31,675
+No, you need to tell her why.
+
+336
+00:17:31,759 --> 00:17:34,178
+You need to communicate your feelings.
+
+337
+00:17:34,261 --> 00:17:36,513
+Look, Paul, I'm not gonna get all girlie, okay?
+
+338
+00:17:36,597 --> 00:17:38,223
+Oh, dear God, Brad.
+
+339
+00:17:38,307 --> 00:17:40,851
+If you cannot tell Denise what and how you're feeling,
+
+340
+00:17:40,934 --> 00:17:43,520
+you should not be getting married.
+
+341
+00:17:47,858 --> 00:17:50,319
+The same thing supposedly happened at DePaul University.
+
+342
+00:17:50,402 --> 00:17:52,404
+The campus survey said the sisters of Gamma Kappa Tau
+
+343
+00:17:52,488 --> 00:17:53,614
+were considered socially awkward.
+
+344
+00:17:53,697 --> 00:17:56,617
+Apparently "misfit" wasn't the image the sorority wanted to project.
+
+345
+00:17:56,700 --> 00:17:58,702
+That is exactly what happened with us.
+
+346
+00:17:58,786 --> 00:18:02,039
+You mentioned you pressured them for a specific reason.
+
+347
+00:18:02,122 --> 00:18:04,750
+Yes, they said we failed to fulfill our recruitment duties,
+
+348
+00:18:04,833 --> 00:18:07,044
+but nobody in our sorority ever did much in the way of recruiting.
+
+349
+00:18:07,127 --> 00:18:09,505
+What they meant by recruitment was be pretty and popular,
+
+350
+00:18:09,588 --> 00:18:10,881
+so that other girls would want to join.
+
+351
+00:18:10,964 --> 00:18:13,342
+Objection. Speculation. Foundation. Argumentative.
+
+352
+00:18:13,425 --> 00:18:15,219
+(as Clevant) Make up yo' mind, Jerry!
+
+353
+00:18:17,513 --> 00:18:19,056
+The objection is overruled.
+
+354
+00:18:21,517 --> 00:18:22,726
+(as Clarence) Th-thank you, Marcie.
+
+355
+00:18:23,936 --> 00:18:26,438
+I could be wrong, but when one goes about trying to join a sorority,
+
+356
+00:18:26,522 --> 00:18:27,773
+you basically hope the girls there
+
+357
+00:18:27,856 --> 00:18:29,733
+like you enough to invite you to be a member.
+
+358
+00:18:29,817 --> 00:18:31,110
+-Am I right? -I suppose.
+
+359
+00:18:31,193 --> 00:18:32,861
+Did you know what the specific criteria were
+
+360
+00:18:32,945 --> 00:18:33,946
+when you initially interviewed?
+
+361
+00:18:34,947 --> 00:18:37,866
+-No, I-I figured-- -They either liked you, or they don't.
+
+362
+00:18:37,950 --> 00:18:39,076
+-Right. -And they did.
+
+363
+00:18:39,827 --> 00:18:41,203
+Now they don't.
+
+364
+00:18:42,287 --> 00:18:44,623
+They bounced me for being socially off!
+
+365
+00:18:44,706 --> 00:18:47,376
+-JERRY: Did anyone say that to you? -MARCIE: I'm not stupid.
+
+366
+00:18:47,459 --> 00:18:49,586
+After the campus survey, they wanted to change their image, so--
+
+367
+00:18:49,670 --> 00:18:52,214
+What was the image before you initially interviewed, if you know?
+
+368
+00:18:52,297 --> 00:18:53,257
+-Well-- -That this was a place
+
+369
+00:18:53,340 --> 00:18:54,633
+for the socially off?
+
+370
+00:18:54,883 --> 00:18:55,717
+No.
+
+371
+00:18:55,801 --> 00:18:57,136
+So when you said, "change their image,"
+
+372
+00:18:57,219 --> 00:18:59,096
+did you really mean to say "conform with their image?"
+
+373
+00:18:59,513 --> 00:19:00,806
+-I'm confused. -(as Clevant) Sit down.
+
+374
+00:19:00,889 --> 00:19:03,851
+-Objection! -You're objecting to your own question?
+
+375
+00:19:03,934 --> 00:19:07,146
+He just told me to sit down in a menacing tone.
+
+376
+00:19:08,730 --> 00:19:11,024
+-I didn't hear anything. -MARCIE: Oh, my.
+
+377
+00:19:11,108 --> 00:19:14,486
+If you hear voices, they'd never let you into Gamma Kappa Tau.
+
+378
+00:19:14,570 --> 00:19:17,447
+(high-pitched guffawing)
+
+379
+00:19:18,031 --> 00:19:19,324
+(chuckling)
+
+380
+00:19:21,743 --> 00:19:22,744
+(stops laughing)
+
+381
+00:19:23,203 --> 00:19:25,289
+Sorry. I have a funny laugh.
+
+382
+00:19:27,082 --> 00:19:28,500
+They didn't like that either.
+
+383
+00:19:32,212 --> 00:19:34,006
+-Drop the charges? -Yes.
+
+384
+00:19:34,756 --> 00:19:38,218
+She had a 20-ounce bag of hallucinogens in her chambers.
+
+385
+00:19:38,302 --> 00:19:39,219
+It was tea.
+
+386
+00:19:39,678 --> 00:19:42,639
+(chuckles) Not to mention, there's no real proof it was hers.
+
+387
+00:19:42,723 --> 00:19:44,683
+-I have the confession of the clerk. -That's it?
+
+388
+00:19:44,766 --> 00:19:48,604
+The linchpin of your case is the naked, hallucinating dancing man
+
+389
+00:19:48,687 --> 00:19:51,899
+who will say just about anything to temper his embarrassment,
+
+390
+00:19:51,982 --> 00:19:53,901
+let alone criminal charges.
+
+391
+00:19:54,985 --> 00:19:56,236
+Are you really gonna challenge this?
+
+392
+00:19:56,320 --> 00:19:59,489
+Look, you've had many cases before Judge Weldon.
+
+393
+00:19:59,573 --> 00:20:01,909
+She's a fair and talented jurist.
+
+394
+00:20:01,992 --> 00:20:04,995
+In fact, you've won many cases before Judge Weldon,
+
+395
+00:20:05,078 --> 00:20:07,247
+as you've amassed your impressive record,
+
+396
+00:20:07,331 --> 00:20:10,459
+which, as I see it, is about one high-profile conviction away
+
+397
+00:20:10,542 --> 00:20:12,711
+-from political advancement. -Not about that.
+
+398
+00:20:12,794 --> 00:20:14,296
+Well, here's what it could be about,
+
+399
+00:20:14,379 --> 00:20:17,090
+and please stop me if you've already considered this
+
+400
+00:20:17,174 --> 00:20:19,718
+and said, "Hell, it's only my career."
+
+401
+00:20:19,801 --> 00:20:23,764
+A judge with a criminal conviction, one for using hallucinogens no less,
+
+402
+00:20:23,847 --> 00:20:26,141
+presents all kinds of problems.
+
+403
+00:20:26,225 --> 00:20:29,394
+One might have to wonder, was she on the whoopee tea
+
+404
+00:20:29,478 --> 00:20:31,813
+while presiding over previous cases?
+
+405
+00:20:31,897 --> 00:20:35,025
+Imagine all the felons sitting in jail
+
+406
+00:20:35,108 --> 00:20:38,320
+salivating at the chance to overturn their convictions.
+
+407
+00:20:39,196 --> 00:20:41,490
+Quite a few of your convictions, maybe.
+
+408
+00:20:41,573 --> 00:20:43,992
+So much for the impressive record.
+
+409
+00:20:45,285 --> 00:20:49,122
+But I am a little concerned about your boss.
+
+410
+00:20:49,957 --> 00:20:53,460
+You do know he and the judge used to be romantically entwined?
+
+411
+00:20:54,544 --> 00:20:56,380
+But who really worries about that,
+
+412
+00:20:56,463 --> 00:21:01,385
+given your larger concern of alienating all those other state court judges,
+
+413
+00:21:01,468 --> 00:21:06,515
+who tend to get constipated and vengeful whenever one of their own is targeted?
+
+414
+00:21:06,598 --> 00:21:09,685
+What needs to come first here is principle,
+
+415
+00:21:09,768 --> 00:21:12,938
+certainly not political pragmatism.
+
+416
+00:21:13,021 --> 00:21:16,358
+If that were in play, we never would have gotten this far, would we?
+
+417
+00:21:21,738 --> 00:21:24,241
+First of all, I signed a stack of papers. I didn't read any of them.
+
+418
+00:21:24,783 --> 00:21:26,034
+-Why not? -SIMON: Does anybody?
+
+419
+00:21:26,118 --> 00:21:29,121
+Doctors say, "Sign here or we won't treat you." That isn't duress?
+
+420
+00:21:29,705 --> 00:21:31,999
+Plus, I had just gotten news I was HIV positive.
+
+421
+00:21:32,082 --> 00:21:33,792
+I-I was in total shock.
+
+422
+00:21:34,543 --> 00:21:36,461
+And if you maintained ownership
+
+423
+00:21:36,545 --> 00:21:39,047
+of your discarded blood and tissue, what would you do with it?
+
+424
+00:21:39,131 --> 00:21:40,590
+I would sell it to a pharmaceutical company,
+
+425
+00:21:40,674 --> 00:21:43,302
+which would likely increase the chances of discovering a cure.
+
+426
+00:21:43,385 --> 00:21:46,555
+Private enterprise versus the government? It's not even close.
+
+427
+00:21:47,389 --> 00:21:49,016
+Look how the government has spent our money.
+
+428
+00:21:49,766 --> 00:21:53,812
+Did you take time out to be grateful for this cure?
+
+429
+00:21:53,895 --> 00:21:55,522
+Or did you immediately phone your accountant?
+
+430
+00:21:56,815 --> 00:21:59,192
+When was the last time you had a deadly disease?
+
+431
+00:21:59,276 --> 00:22:01,528
+I didn't, and I count my blessings.
+
+432
+00:22:01,611 --> 00:22:03,363
+Just wonder if you count yours.
+
+433
+00:22:04,906 --> 00:22:08,201
+If I strike you as having a psychological deficit or two,
+
+434
+00:22:08,285 --> 00:22:11,538
+if I come off as being a little bitter--
+
+435
+00:22:11,621 --> 00:22:14,291
+LAWYER: You're bitter? You just dodged a death sentence.
+
+436
+00:22:14,374 --> 00:22:16,460
+Maybe it's me, but I'd think your heart might be instilled
+
+437
+00:22:16,543 --> 00:22:18,837
+-with some sense of charity. -Charity?
+
+438
+00:22:18,920 --> 00:22:20,464
+-SHIRLEY: Simon. -SIMON: Let me tell you something.
+
+439
+00:22:20,547 --> 00:22:23,467
+For two years, I was shunned, discriminated against,
+
+440
+00:22:23,550 --> 00:22:25,719
+-made to feel like a leper. -Simon.
+
+441
+00:22:25,802 --> 00:22:29,348
+Do you have any idea how society treats people with HIV?
+
+442
+00:22:29,973 --> 00:22:33,018
+It's not charitable, and if you're expecting me to s...
+
+443
+00:22:38,357 --> 00:22:39,566
+(scoffs)
+
+444
+00:22:52,662 --> 00:22:56,792
+Clarence, how's your trial with Jerry going?
+
+445
+00:22:58,668 --> 00:23:01,421
+-He's mean. -I'm sorry?
+
+446
+00:23:03,715 --> 00:23:04,674
+Jerry Espenson.
+
+447
+00:23:05,384 --> 00:23:06,718
+He's not a nice person.
+
+448
+00:23:07,427 --> 00:23:10,430
+Maybe he's just acting how he thinks lawyers should act,
+
+449
+00:23:10,514 --> 00:23:13,016
+but... it's mean.
+
+450
+00:23:14,476 --> 00:23:15,394
+Oh.
+
+451
+00:23:18,188 --> 00:23:19,189
+Clevant spoke today...
+
+452
+00:23:21,108 --> 00:23:22,067
+in court.
+
+453
+00:23:24,903 --> 00:23:28,073
+I didn't mean to really speak as him.
+
+454
+00:23:28,156 --> 00:23:30,450
+I just... did.
+
+455
+00:23:31,284 --> 00:23:32,911
+I can be tougher as him.
+
+456
+00:23:37,707 --> 00:23:39,543
+I have to cross the sorority woman tomorrow.
+
+457
+00:23:39,626 --> 00:23:41,753
+I think I'll do better as Clevant.
+
+458
+00:23:43,672 --> 00:23:46,842
+Clarence, I'm not gonna tell you what to do,
+
+459
+00:23:46,925 --> 00:23:49,261
+but if you start speaking as Clevant,
+
+460
+00:23:49,344 --> 00:23:52,514
+you could lose credibility with the judge.
+
+461
+00:23:52,597 --> 00:23:55,976
+That won't serve your client.
+
+462
+00:23:57,519 --> 00:24:02,774
+I'm not sure I can cross this woman.
+
+463
+00:24:02,858 --> 00:24:04,151
+I think you can.
+
+464
+00:24:04,568 --> 00:24:05,402
+(chuckles)
+
+465
+00:24:07,487 --> 00:24:08,488
+Clarence...
+
+466
+00:24:09,531 --> 00:24:10,407
+(sighs)
+
+467
+00:24:11,032 --> 00:24:11,867
+I think you can.
+
+468
+00:24:39,895 --> 00:24:43,356
+Sororities are like any club. You choose people you want for members.
+
+469
+00:24:43,440 --> 00:24:48,361
+Some of these people, like Ms. Cooper, had been chosen and were then disinvited.
+
+470
+00:24:48,445 --> 00:24:51,948
+And like any club, sometimes you choose the wrong members.
+
+471
+00:24:52,032 --> 00:24:54,701
+This goes on in country clubs, bridge clubs.
+
+472
+00:24:54,784 --> 00:24:58,121
+Look, if they're social in nature, which sororities are,
+
+473
+00:24:58,205 --> 00:25:00,290
+their social skills come into play.
+
+474
+00:25:00,373 --> 00:25:03,585
+So you're admitting their social awkwardness
+
+475
+00:25:03,668 --> 00:25:05,670
+was the cause for their discharge?
+
+476
+00:25:05,754 --> 00:25:06,713
+It was a factor.
+
+477
+00:25:06,796 --> 00:25:09,508
+-Bad for the image. -(chuckles) In so many words.
+
+478
+00:25:09,591 --> 00:25:12,260
+And before you all wave your arms in dismay, let me tell you,
+
+479
+00:25:12,344 --> 00:25:15,722
+every fraternity, every sorority works exactly the same way.
+
+480
+00:25:15,805 --> 00:25:18,934
+You populate the franchise with kids who socialize well together.
+
+481
+00:25:19,017 --> 00:25:23,188
+In success, it becomes a place where incoming freshman want to join.
+
+482
+00:25:23,271 --> 00:25:25,148
+They all trade on image.
+
+483
+00:25:25,607 --> 00:25:28,485
+And your image is beautiful people?
+
+484
+00:25:28,568 --> 00:25:31,905
+Attractive is perhaps a nicer image than unattractive.
+
+485
+00:25:31,988 --> 00:25:33,823
+But mainly, the image is social.
+
+486
+00:25:33,907 --> 00:25:36,660
+Antisocial people don't best accomplish that.
+
+487
+00:25:36,743 --> 00:25:39,371
+You didn't get rid of my client for being antisocial.
+
+488
+00:25:39,454 --> 00:25:41,665
+It's because she was socially awkward.
+
+489
+00:25:42,165 --> 00:25:45,502
+PAT: Look, I didn't make that decision personally, so I can't be sure,
+
+490
+00:25:45,585 --> 00:25:48,296
+but if somebody is standing at a party not talking to anybody,
+
+491
+00:25:48,380 --> 00:25:51,883
+the distinction between socially awkward and antisocial
+
+492
+00:25:51,967 --> 00:25:53,718
+is a tough one to draw.
+
+493
+00:25:53,802 --> 00:25:54,844
+CLARENCE: And looks?
+
+494
+00:25:54,928 --> 00:25:57,305
+You like your sorority sisters to be pretty.
+
+495
+00:25:57,806 --> 00:25:59,766
+That's not necessarily a criterion.
+
+496
+00:25:59,849 --> 00:26:02,686
+I think if you were to do an analysis, you'd probably discover
+
+497
+00:26:02,769 --> 00:26:05,522
+good-looking people tend to be more socially outgoing.
+
+498
+00:26:05,605 --> 00:26:07,816
+What about values?
+
+499
+00:26:07,899 --> 00:26:09,776
+Of course we want people of good values.
+
+500
+00:26:09,859 --> 00:26:11,736
+You consider it good values...
+
+501
+00:26:12,612 --> 00:26:14,906
+to throw somebody out of your club because she's shy?
+
+502
+00:26:14,990 --> 00:26:18,535
+As I said, the main point of the club is social,
+
+503
+00:26:18,618 --> 00:26:20,036
+fun to be around.
+
+504
+00:26:20,495 --> 00:26:24,499
+If a member suddenly suffered from depression, out she goes?
+
+505
+00:26:26,668 --> 00:26:27,544
+That isn't fair.
+
+506
+00:26:27,627 --> 00:26:29,713
+Well, if she were no longer fun to be around--
+
+507
+00:26:29,796 --> 00:26:32,966
+Objection. He's totally twisting her words, Your Honor.
+
+508
+00:26:36,678 --> 00:26:40,473
+(as Clevant) Would you ever take somebody with Asperger's?
+
+509
+00:26:40,557 --> 00:26:42,475
+-Objection! -If they made funny sounds
+
+510
+00:26:42,559 --> 00:26:45,520
+and walked around with their hands on their thighs?
+
+511
+00:26:45,604 --> 00:26:47,230
+Cheap shot, cheap shot!
+
+512
+00:26:47,314 --> 00:26:49,733
+-(as Clarence) I was just asking what-- -You made it personal against me!
+
+513
+00:26:49,816 --> 00:26:52,152
+-No, no, I was-- -Yes, you did, you, you...
+
+514
+00:26:52,611 --> 00:26:54,112
+You fat boy!
+
+515
+00:26:55,030 --> 00:26:56,072
+What did you call me?
+
+516
+00:26:56,156 --> 00:26:58,116
+You attack me, I'll attack you right back.
+
+517
+00:26:58,199 --> 00:26:59,200
+-(grunts) -(gasps)
+
+518
+00:26:59,284 --> 00:27:00,827
+I won't be attacked. I won't be offended.
+
+519
+00:27:00,910 --> 00:27:02,579
+I won't be picked on like that. Do you hear me?
+
+520
+00:27:02,662 --> 00:27:03,830
+(as Clevant) Now you look here, you...
+
+521
+00:27:06,791 --> 00:27:09,044
+(as Clarence) I will try my case. You try yours.
+
+522
+00:27:09,669 --> 00:27:12,005
+(confident voice) Yeah, well, here's the thing about that, pal.
+
+523
+00:27:12,088 --> 00:27:14,132
+Once I get done with you, I...
+
+524
+00:27:21,306 --> 00:27:22,766
+(as Clevant) Don't forget your little hop, bro!
+
+525
+00:27:23,266 --> 00:27:24,351
+(hoots)
+
+526
+00:27:34,653 --> 00:27:36,237
+I'm supposed to meet Alan.
+
+527
+00:27:36,321 --> 00:27:37,530
+He asked me to take over.
+
+528
+00:27:38,073 --> 00:27:39,199
+Did he ask you to take my hand?
+
+529
+00:27:39,282 --> 00:27:44,371
+Gloria, I know a fantastic little rehab, very romantic.
+
+530
+00:27:45,080 --> 00:27:46,915
+And if the hallucinogens don't get you in,
+
+531
+00:27:47,832 --> 00:27:50,669
+I know some wonderful ethnic slurs.
+
+532
+00:27:51,336 --> 00:27:53,213
+Do you think it's right to be hitting on me?
+
+533
+00:27:53,797 --> 00:27:54,714
+It feels right.
+
+534
+00:27:55,048 --> 00:27:57,258
+-And what would Alan think? -Alan who?
+
+535
+00:27:57,342 --> 00:28:00,679
+Greenspan, a man considerably sexier than you.
+
+536
+00:28:00,762 --> 00:28:02,180
+I knew you were there.
+
+537
+00:28:02,263 --> 00:28:04,140
+I need to talk to my client, Denny. Get out.
+
+538
+00:28:04,224 --> 00:28:06,476
+-Your client is my client. -Please get out.
+
+539
+00:28:10,897 --> 00:28:12,148
+You upset with me?
+
+540
+00:28:14,109 --> 00:28:16,277
+-Alan, sometimes the mad cow just-- -Out.
+
+541
+00:28:27,747 --> 00:28:29,749
+The plaintiff wants to make this case about,
+
+542
+00:28:29,833 --> 00:28:32,544
+did Simon Griffin, who has a graduate degree,
+
+543
+00:28:32,752 --> 00:28:34,963
+know what he was signing when he allowed Dr. Freemont
+
+544
+00:28:35,046 --> 00:28:37,298
+to use his blood in medical research?
+
+545
+00:28:37,382 --> 00:28:41,010
+Let me tell you what this should really be about; three numbers.
+
+546
+00:28:41,219 --> 00:28:43,847
+Forty, four and three,
+
+547
+00:28:43,930 --> 00:28:45,515
+like a locker combination.
+
+548
+00:28:45,807 --> 00:28:48,351
+Forty million people have AIDS worldwide.
+
+549
+00:28:48,435 --> 00:28:51,771
+Four million were newly diagnosed last year alone,
+
+550
+00:28:51,855 --> 00:28:53,398
+and three million died.
+
+551
+00:28:53,481 --> 00:28:58,194
+Simon Griffin's blood has the potential to make that locker combination
+
+552
+00:28:58,278 --> 00:29:01,197
+zero, zero and zero.
+
+553
+00:29:01,281 --> 00:29:04,701
+Now we don't often get the chance to make someone do the right thing.
+
+554
+00:29:04,784 --> 00:29:06,619
+Most of the time people do the wrong thing,
+
+555
+00:29:06,703 --> 00:29:10,373
+like pharmaceutical companies charging $15,000 a year
+
+556
+00:29:10,457 --> 00:29:13,376
+for AIDS medication it costs them $350 to make.
+
+557
+00:29:13,460 --> 00:29:18,131
+India brought them to task for that, and now it's sold there at cost.
+
+558
+00:29:18,214 --> 00:29:20,008
+This is AIDS, Your Honor.
+
+559
+00:29:20,550 --> 00:29:25,764
+And the world is standing up and saying you don't get to make your fortune
+
+560
+00:29:25,847 --> 00:29:28,892
+off the impending deaths of 40 million people.
+
+561
+00:29:29,684 --> 00:29:32,187
+Taking something from someone else for the greater good--
+
+562
+00:29:32,270 --> 00:29:34,731
+we have a name for that. It's called eminent domain.
+
+563
+00:29:34,814 --> 00:29:39,110
+If you have a property, a-a home that's in the way of a planned freeway,
+
+564
+00:29:39,194 --> 00:29:41,654
+the government can just come right in and take it.
+
+565
+00:29:42,238 --> 00:29:44,783
+If-if we can do that to facilitate traffic,
+
+566
+00:29:44,866 --> 00:29:47,076
+then why don't we do it to cure AIDS?
+
+567
+00:29:47,410 --> 00:29:52,999
+Why don't we just say, "Too bad, Simon, but the laws that protect everybody else
+
+568
+00:29:53,082 --> 00:29:55,335
+don't protect you because... (chuckles)
+
+569
+00:29:55,418 --> 00:29:58,671
+...well, you have something that we really, really want,
+
+570
+00:29:58,755 --> 00:30:01,049
+so we're just going to come in and take it."
+
+571
+00:30:02,175 --> 00:30:04,803
+Does anyone here remember the flu vaccine crisis
+
+572
+00:30:04,886 --> 00:30:05,929
+a couple of years ago?
+
+573
+00:30:06,012 --> 00:30:07,222
+That was the government's baby.
+
+574
+00:30:08,014 --> 00:30:11,059
+The flu kills 36,000 Americans a year.
+
+575
+00:30:11,142 --> 00:30:15,230
+And yet, the government left 30 million without vaccinations.
+
+576
+00:30:15,313 --> 00:30:16,397
+(chuckles) Oops.
+
+577
+00:30:17,273 --> 00:30:19,275
+So even if you don't like Simon Griffin,
+
+578
+00:30:19,359 --> 00:30:21,402
+-you may think-- -He's an ass.
+
+579
+00:30:22,362 --> 00:30:23,988
+Yes, he is.
+
+580
+00:30:24,405 --> 00:30:27,951
+And if you were in his position, maybe you would be totally selfless,
+
+581
+00:30:28,034 --> 00:30:31,246
+but Simon Griffin isn't saying no one can test him.
+
+582
+00:30:31,329 --> 00:30:35,166
+He's just saying he wants to choose who does it.
+
+583
+00:30:36,459 --> 00:30:39,170
+And he doesn't want to choose the same bunch
+
+584
+00:30:39,254 --> 00:30:41,297
+that was in charge of the flu.
+
+585
+00:30:47,053 --> 00:30:52,100
+I imagine in a moment of calm reflection or sound judgment,
+
+586
+00:30:52,183 --> 00:30:55,979
+the district attorney simply saw his way to dropping the charges.
+
+587
+00:30:56,396 --> 00:30:58,398
+Oh, thank God.
+
+588
+00:30:58,481 --> 00:30:59,816
+Let's leave God out of it.
+
+589
+00:31:00,775 --> 00:31:02,193
+You can thank me, Gloria.
+
+590
+00:31:04,737 --> 00:31:05,947
+How about...
+
+591
+00:31:06,364 --> 00:31:08,366
+I invite you over for a cup of tea?
+
+592
+00:31:09,617 --> 00:31:11,911
+I'm not a great fan of hallucinogens.
+
+593
+00:31:11,995 --> 00:31:15,456
+That commercial with the frying egg had a profound effect on me.
+
+594
+00:31:15,540 --> 00:31:16,541
+(laughs)
+
+595
+00:31:21,379 --> 00:31:22,505
+So...
+
+596
+00:31:24,799 --> 00:31:26,050
+What would you like me to do?
+
+597
+00:31:30,889 --> 00:31:32,765
+Would you like me to do it right here?
+
+598
+00:31:34,893 --> 00:31:36,561
+I would like you to have dinner with me.
+
+599
+00:31:38,646 --> 00:31:40,940
+And if it goes well, perhaps another one.
+
+600
+00:31:41,524 --> 00:31:43,985
+And if that one goes well, maybe a third,
+
+601
+00:31:44,068 --> 00:31:48,781
+after which I might kiss you at your front door.
+
+602
+00:31:52,452 --> 00:31:54,120
+-You want to-- -Date.
+
+603
+00:31:56,080 --> 00:31:59,250
+I'd like to go out with you.
+
+604
+00:32:05,548 --> 00:32:08,927
+Are you sure you wouldn't rather just rip my clothes off?
+
+605
+00:32:14,140 --> 00:32:15,058
+Positive.
+
+606
+00:32:16,267 --> 00:32:17,101
+(clicks tongue)
+
+607
+00:32:17,685 --> 00:32:21,064
+Could I at least give you an advance on that third date?
+
+608
+00:32:22,607 --> 00:32:23,566
+Well, if you must.
+
+609
+00:32:39,248 --> 00:32:40,166
+(door slams)
+
+610
+00:32:41,292 --> 00:32:42,627
+I guess Denny didn't like it.
+
+611
+00:32:51,761 --> 00:32:52,845
+(seagull calls)
+
+612
+00:32:58,685 --> 00:33:00,228
+Mr. Bell, we'll hear from you.
+
+613
+00:33:01,145 --> 00:33:02,730
+(purrs)
+
+614
+00:33:03,022 --> 00:33:04,357
+-(grunts) -(hoots)
+
+615
+00:33:13,074 --> 00:33:13,992
+(clears throat)
+
+616
+00:33:15,410 --> 00:33:19,205
+College is a place where we teach our children,
+
+617
+00:33:20,248 --> 00:33:21,958
+believing they are our future.
+
+618
+00:33:22,458 --> 00:33:25,837
+Do we really want a future of social intolerance,
+
+619
+00:33:26,796 --> 00:33:29,340
+where people are ostracized for being shy,
+
+620
+00:33:30,216 --> 00:33:33,928
+where the beautiful and the popular are celebrated,
+
+621
+00:33:34,345 --> 00:33:38,641
+and the less attractive and the awkward are scorned?
+
+622
+00:33:39,392 --> 00:33:44,772
+Gamma Kappa Tau is a national club promoting a message that is as intolerant
+
+623
+00:33:44,856 --> 00:33:46,607
+as it should be unacceptable.
+
+624
+00:33:46,691 --> 00:33:51,070
+I suppose it's one thing if they never wanted to invite Marcie Cooper in.
+
+625
+00:33:51,154 --> 00:33:53,489
+But having invited her,
+
+626
+00:33:54,240 --> 00:33:58,453
+to throw her out on grounds of social unfitness...
+
+627
+00:34:00,705 --> 00:34:01,664
+shame on them.
+
+628
+00:34:21,768 --> 00:34:24,729
+College is also about preparing students for the outside world.
+
+629
+00:34:25,354 --> 00:34:27,482
+Last time I checked, it's pretty tough out there.
+
+630
+00:34:28,357 --> 00:34:31,486
+There's the old adage, "Nice guys finish last."
+
+631
+00:34:32,236 --> 00:34:33,529
+There's some truth to that.
+
+632
+00:34:35,448 --> 00:34:39,535
+I happen to know opposing counsel is a fundamentally kind man,
+
+633
+00:34:40,620 --> 00:34:41,621
+sensitive.
+
+634
+00:34:43,247 --> 00:34:46,501
+He chose to exploit my Asperger's syndrome to win this case.
+
+635
+00:34:47,835 --> 00:34:48,961
+My very best friend,
+
+636
+00:34:49,253 --> 00:34:51,756
+a lawyer that I had a case against not too long ago,
+
+637
+00:34:51,839 --> 00:34:54,550
+he, too, exploited my Asperger's.
+
+638
+00:34:54,634 --> 00:34:56,719
+He's a very good man...
+
+639
+00:34:58,012 --> 00:35:01,432
+who opted for cruelty as a strategy.
+
+640
+00:35:07,063 --> 00:35:09,774
+If Marcie Cooper comes out of this experience
+
+641
+00:35:09,857 --> 00:35:11,609
+thinking that people can be cruel,
+
+642
+00:35:12,485 --> 00:35:13,903
+even the kind, sensitive ones...
+
+643
+00:35:15,404 --> 00:35:18,533
+if she's learned that she will be judged not simply on merit
+
+644
+00:35:18,616 --> 00:35:21,285
+or the content of her character,
+
+645
+00:35:21,369 --> 00:35:25,123
+but on how she looks and socializes with others,
+
+646
+00:35:25,665 --> 00:35:29,836
+she's gotten an education, one that will serve her in life.
+
+647
+00:35:32,088 --> 00:35:33,589
+This is a free society.
+
+648
+00:35:33,673 --> 00:35:35,091
+People get to choose their friends.
+
+649
+00:35:35,174 --> 00:35:37,093
+Clubs get to choose their members.
+
+650
+00:35:37,176 --> 00:35:39,846
+Sometimes it's very ugly and unfair.
+
+651
+00:35:42,140 --> 00:35:44,851
+That's life.
+
+652
+00:36:13,963 --> 00:36:15,673
+-Hey. -Hey.
+
+653
+00:36:26,184 --> 00:36:28,978
+M-my dad served in Vietnam.
+
+654
+00:36:29,687 --> 00:36:31,981
+He put his life on the line.
+
+655
+00:36:33,566 --> 00:36:35,860
+But instead of coming home to a hero's welcome,
+
+656
+00:36:35,943 --> 00:36:39,739
+he found a country that was either ashamed of the war
+
+657
+00:36:40,406 --> 00:36:42,158
+or just wanted to deny it,
+
+658
+00:36:43,159 --> 00:36:44,076
+deny him.
+
+659
+00:36:44,619 --> 00:36:48,873
+And I fear that our soldiers in Iraq could face the same thing.
+
+660
+00:36:51,042 --> 00:36:54,670
+And we seem to be in such a hurry for this thing to be over with,
+
+661
+00:36:54,754 --> 00:36:56,547
+so we can go back to pretending...
+
+662
+00:37:00,468 --> 00:37:04,639
+See, in Vietnam, soldiers didn't survive.
+
+663
+00:37:07,183 --> 00:37:08,684
+Today they do.
+
+664
+00:37:09,852 --> 00:37:15,608
+And they come home missing legs and arms and eyes...
+
+665
+00:37:15,900 --> 00:37:17,652
+You know, and not much to cling to.
+
+666
+00:37:22,573 --> 00:37:25,868
+They need us to be proud of them, you know?
+
+667
+00:37:25,952 --> 00:37:27,286
+And they need us to show it...
+
+668
+00:37:31,666 --> 00:37:32,833
+Every chance we get.
+
+669
+00:37:45,763 --> 00:37:46,681
+(door closes)
+
+670
+00:37:49,308 --> 00:37:52,353
+Truth be told, I couldn't understand
+
+671
+00:37:52,436 --> 00:37:55,690
+what the hell anybody was talking about in this case.
+
+672
+00:37:56,816 --> 00:38:01,320
+It was clear to me that Mr. Griffin, as I said, was an ass.
+
+673
+00:38:01,988 --> 00:38:08,369
+The idea of one person getting a patent on somebody else's DNA, well... (chuckles)
+
+674
+00:38:08,995 --> 00:38:12,123
+You don't have to be a senile old goat
+
+675
+00:38:12,206 --> 00:38:15,251
+to be befuddled by that. (chuckles)
+
+676
+00:38:16,002 --> 00:38:19,964
+But the most confusing thing of all
+
+677
+00:38:20,298 --> 00:38:24,885
+is the idea that AIDS maybe can be cured
+
+678
+00:38:24,969 --> 00:38:29,015
+and progress is repeatedly being stalled
+
+679
+00:38:29,765 --> 00:38:33,561
+by a bunch of drug companies and scientists
+
+680
+00:38:33,644 --> 00:38:36,314
+going for patents and fighting over profits.
+
+681
+00:38:37,273 --> 00:38:40,693
+I don't doubt the sincerity of the doctor.
+
+682
+00:38:40,776 --> 00:38:43,487
+Legally, I suppose, he does have a patent,
+
+683
+00:38:44,196 --> 00:38:49,535
+but I keep coming back to, this is Simon Griffin's blood,
+
+684
+00:38:50,578 --> 00:38:52,163
+and he's an ass.
+
+685
+00:38:53,331 --> 00:38:56,542
+I rule in favor of the doctor.
+
+686
+00:38:56,876 --> 00:38:57,835
+Adjourned.
+
+687
+00:38:57,918 --> 00:39:00,046
+(gallery murmuring indistinctly)
+
+688
+00:39:04,550 --> 00:39:06,677
+What the... What just happened?
+
+689
+00:39:06,761 --> 00:39:08,554
+He played the ass card.
+
+690
+00:39:19,440 --> 00:39:22,068
+-Has the jury reached a verdict? -We have, Your Honor.
+
+691
+00:39:23,152 --> 00:39:26,530
+In the matter of Marcie Cooper vs. Gamma Kappa Tau Sorority,
+
+692
+00:39:26,614 --> 00:39:28,824
+we the jury find in favor of the defendant.
+
+693
+00:39:29,617 --> 00:39:30,701
+JUDGE: Ladies and gentlemen of the jury...
+
+694
+00:39:30,785 --> 00:39:31,911
+-(hoots) -...thank you for your service.
+
+695
+00:39:31,994 --> 00:39:33,287
+-(bangs gavel) -JUDGE: You're dismissed.
+
+696
+00:39:34,663 --> 00:39:35,539
+I'm sorry.
+
+697
+00:39:37,708 --> 00:39:40,378
+Well, you tried.
+
+698
+00:39:40,961 --> 00:39:42,838
+You fought, Marcie. That's what's important.
+
+699
+00:39:43,089 --> 00:39:45,508
+-You didn't sit back and take it. -MARCIE: Yeah.
+
+700
+00:39:46,926 --> 00:39:49,178
+I sure could have used that 50 million, though.
+
+701
+00:39:49,261 --> 00:39:52,098
+(high-pitched guffaws)
+
+702
+00:40:15,454 --> 00:40:20,000
+So... Hands beat Clarence?
+
+703
+00:40:21,961 --> 00:40:22,920
+Were they any good?
+
+704
+00:40:25,172 --> 00:40:29,260
+They were both excellent, tough, shrewd, mercenary,
+
+705
+00:40:30,010 --> 00:40:31,846
+all the ideals we aspire to.
+
+706
+00:40:31,929 --> 00:40:33,472
+It saddened me beyond belief.
+
+707
+00:40:34,890 --> 00:40:36,392
+Well, look on the bright side.
+
+708
+00:40:37,435 --> 00:40:38,811
+Judge Gloria Weldon.
+
+709
+00:40:43,774 --> 00:40:46,235
+You know, Denny, I didn't appreciate you hitting on her
+
+710
+00:40:46,318 --> 00:40:48,988
+after I specifically told you I was interested in her.
+
+711
+00:40:51,991 --> 00:40:53,784
+Alan, I wouldn't move in on your girl.
+
+712
+00:40:53,868 --> 00:40:56,662
+I was just trying to get there first to make her my girl.
+
+713
+00:40:57,204 --> 00:40:58,664
+Well, she is my girl.
+
+714
+00:40:58,747 --> 00:41:01,459
+Got it? (clears throat)
+
+715
+00:41:02,293 --> 00:41:03,961
+You went after Shirley when I told you not to.
+
+716
+00:41:04,044 --> 00:41:05,504
+Fine. I'll stay away from Shirley.
+
+717
+00:41:05,588 --> 00:41:08,132
+-You stay away from Gloria. -Mm-hmm. Mm.
+
+718
+00:41:12,011 --> 00:41:12,928
+You like this woman?
+
+719
+00:41:15,431 --> 00:41:16,849
+-Do you love her? -(chuckles)
+
+720
+00:41:18,601 --> 00:41:20,561
+Denny, I haven't even had a date with her.
+
+721
+00:41:20,644 --> 00:41:22,771
+But you think you could love her. That's what this is all about.
+
+722
+00:41:25,149 --> 00:41:27,818
+It's been so long since I let myself love a woman,
+
+723
+00:41:27,902 --> 00:41:28,861
+I wouldn't even know.
+
+724
+00:41:30,237 --> 00:41:33,324
+It's... terrifying.
+
+725
+00:41:34,992 --> 00:41:38,204
+But that's the best part, being on the high wire.
+
+726
+00:41:39,497 --> 00:41:41,207
+It's good to be in love, Alan.
+
+727
+00:41:41,957 --> 00:41:43,250
+You aren't just saying that?
+
+728
+00:41:45,419 --> 00:41:46,337
+It's everything.
+
+729
+00:41:49,131 --> 00:41:51,800
+Just don't let her cut into our special time.
+
+730
+00:41:51,884 --> 00:41:52,718
+I would never.
+
+731
+00:41:52,801 --> 00:41:54,803
+'Cause that's what they like to do, women, you know?
+
+732
+00:41:54,887 --> 00:41:56,805
+First thing, just cut you off from your friends.
+
+733
+00:41:56,889 --> 00:41:57,765
+Not gonna happen.
+
+734
+00:41:57,848 --> 00:41:58,849
+You tell her right from the start,
+
+735
+00:41:58,933 --> 00:42:01,060
+-I come first. -Done.
+
+736
+00:42:01,143 --> 00:42:03,020
+-If I need a sleepover-- -You get priority.
+
+737
+00:42:04,730 --> 00:42:06,524
+-Promise? -Promise.
+
+738
+00:42:11,153 --> 00:42:12,696
+She's a beautiful woman, Alan.
+
+739
+00:42:16,283 --> 00:42:17,159
+Yes, she is.
+
+740
+00:42:32,591 --> 00:42:33,801
+NARRATOR: Next on Boston Legal...
+
+741
+00:42:33,884 --> 00:42:35,636
+(chuckles) I've completely forgotten what it's about.
+
+742
+00:42:35,719 --> 00:42:39,181
+It's about you suing the government for Guantanamo abuses.
+
+743
+00:42:39,265 --> 00:42:40,933
+Don't you be taking your pants off for her.
+
+744
+00:42:41,016 --> 00:42:43,644
+-Take your pants off. -I beg your pardon?
+
+745
+00:42:43,727 --> 00:42:45,813
+You've already got a judge. Let me take this one.
+
+746
+00:42:45,896 --> 00:42:47,856
+No, I don't want you compromising my case.
+
+747
+00:42:48,357 --> 00:42:49,984
+Je-Jerry.
+
+748
+00:42:50,067 --> 00:42:52,528
+-I want my job back. -Why would you want to come back?
+
+749
+00:42:53,153 --> 00:42:54,196
+I miss the camaraderie.
+
+750
+00:42:54,280 --> 00:42:55,864
+He tried to kill you.
+
+751
+00:42:55,948 --> 00:42:57,700
+Wa-- (clicks tongue) Not really.
+
+752
+00:42:57,783 --> 00:43:00,619
+Shirley Schmidt has conditioned my reentry on your opinion.
+
+753
+00:43:00,703 --> 00:43:02,580
+I'll give it to you now. No.
+
+754
+00:43:04,123 --> 00:43:06,709
+(theme music playing)
+
