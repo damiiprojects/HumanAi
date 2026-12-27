@@ -1,0 +1,2645 @@
+﻿1
+00:00:07,440 --> 00:00:10,000
+A NETFLIX SERIES
+
+2
+00:00:34,440 --> 00:00:37,960
+<i>Code. It can be beautiful.</i>
+
+3
+00:00:39,440 --> 00:00:43,960
+<i>When I learned my first programming
+language, I saw that it was... pure.</i>
+
+4
+00:00:45,040 --> 00:00:50,520
+<i>No ambiguities.
+Nothing to interpret, nothing to convey.</i>
+
+5
+00:00:50,600 --> 00:00:52,000
+<i>It just... is.</i>
+
+6
+00:00:53,000 --> 00:00:55,000
+<i>And for me, it's part of my DNA.</i>
+
+7
+00:00:56,240 --> 00:01:02,880
+<i>The world we live in is incomplete.
+Fragile. Out of focus.</i>
+
+8
+00:01:03,760 --> 00:01:07,760
+<i>In the binary world,
+there are only ones and zeros.</i>
+
+9
+00:01:09,000 --> 00:01:10,840
+<i>That... is perfection.</i>
+
+10
+00:01:12,640 --> 00:01:15,600
+<i>All you need to get started is an idea.</i>
+
+11
+00:01:16,280 --> 00:01:19,920
+<i>And then slowly, one command at a time,</i>
+
+12
+00:01:20,520 --> 00:01:23,040
+<i>you create something new.</i>
+
+13
+00:01:23,120 --> 00:01:25,760
+<i>Something pure and... true,</i>
+
+14
+00:01:26,480 --> 00:01:27,880
+<i>that didn't exist before.</i>
+
+15
+00:01:29,960 --> 00:01:34,680
+<i>Something that never lies and
+never pretends to be something it isn't.</i>
+
+16
+00:01:41,880 --> 00:01:44,920
+<i>A universe out of nothing.</i>
+
+17
+00:01:54,760 --> 00:02:01,320
+You take the ugly chaotic world we live in
+and you make it perfect.
+
+18
+00:02:02,400 --> 00:02:04,720
+Andreas? Andreas?
+
+19
+00:02:05,520 --> 00:02:07,800
+You were going to show us
+the latest updates.
+
+20
+00:02:13,639 --> 00:02:16,600
+Anyone could have answered
+their questions. In their sleep.
+
+21
+00:02:17,880 --> 00:02:19,320
+No one cares about my ideas.
+
+22
+00:02:19,400 --> 00:02:23,120
+We are interested in your ideas. But
+we're also interested in making a profit.
+
+23
+00:02:23,200 --> 00:02:24,920
+Yeah, I get that. Check this out.
+
+24
+00:02:25,000 --> 00:02:25,840
+What is this?
+
+25
+00:02:25,920 --> 00:02:28,520
+I've started constructing
+a more immersive open-world experience.
+
+26
+00:02:28,600 --> 00:02:33,240
+This can give our users something
+to aspire to, to dream about, to create...
+
+27
+00:02:33,320 --> 00:02:36,440
+Well, our users are
+12- and 13-year-old girls. Get it?
+
+28
+00:02:36,520 --> 00:02:40,920
+All they have to do is play with the dolls
+and buy our fucking add-ons.
+
+29
+00:02:41,440 --> 00:02:45,320
+Fame, fashion and friends, Andreas.
+Don't forget that.
+
+30
+00:02:46,040 --> 00:02:50,760
+Oh, sorry... This is Daniel.
+Daniel's going to be a consultant here.
+
+31
+00:02:50,840 --> 00:02:53,920
+Daniel gets business. Listen to him, okay?
+
+32
+00:02:59,760 --> 00:03:01,320
+I like what you said. Nice.
+
+33
+00:03:01,400 --> 00:03:02,720
+Yeah, but who cares?
+
+34
+00:03:02,800 --> 00:03:05,160
+-He just wants to sell more add-ons.
+-Can I see?
+
+35
+00:03:10,960 --> 00:03:13,600
+I just thought a tech start-up
+would be different.
+
+36
+00:03:13,680 --> 00:03:16,920
+That they would be interested
+in some new ideas. Take some risks.
+
+37
+00:03:17,480 --> 00:03:21,080
+This is awesome. How did you get the dolls
+to react so quickly?
+
+38
+00:03:21,160 --> 00:03:24,840
+I've built a new layer,
+so now there's a feedback loop
+
+39
+00:03:24,920 --> 00:03:27,880
+to anticipate what users want
+before they want it.
+
+40
+00:03:28,640 --> 00:03:29,680
+Right.
+
+41
+00:03:29,760 --> 00:03:33,240
+But, don't worry, it hasn't gone
+through the boss, so I'll delete it.
+
+42
+00:03:34,080 --> 00:03:38,920
+Why? It's brilliant. If Mattias doesn't
+appreciate it, that's his problem.
+
+43
+00:03:40,880 --> 00:03:43,720
+-Except he is the boss.
+-So? "Unboss" him then.
+
+44
+00:03:43,800 --> 00:03:48,960
+If you want to be creative, quit.
+Do your own thing, be your own boss.
+
+45
+00:03:49,040 --> 00:03:54,320
+People like me, we don't run businesses.
+We consult, advise, maybe are CTOs.
+
+46
+00:03:54,400 --> 00:03:56,560
+Says who? I just did it,
+
+47
+00:03:56,640 --> 00:04:00,280
+started a tech company with only coders.
+Sold it for 10 million.
+
+48
+00:04:04,040 --> 00:04:05,320
+Worth considering.
+
+49
+00:04:39,200 --> 00:04:41,960
+So this is your place?
+What are you reading?
+
+50
+00:04:43,560 --> 00:04:48,040
+<i>The Gutenberg Galaxy.</i>
+Marshall McLuhan. What's it about?
+
+51
+00:04:50,120 --> 00:04:51,520
+It's about...
+
+52
+00:04:51,600 --> 00:04:54,760
+how technology made it possible
+for knowledge to spread in new ways.
+
+53
+00:04:55,680 --> 00:04:58,560
+There was no point in learning to read
+when there were no books.
+
+54
+00:04:59,880 --> 00:05:00,720
+Right.
+
+55
+00:05:00,800 --> 00:05:03,680
+But then a whole new wave
+of information came along and so...
+
+56
+00:05:04,680 --> 00:05:07,160
+Everyone could have access to it
+if they wanted to.
+
+57
+00:05:07,240 --> 00:05:08,840
+Access made people consume more?
+
+58
+00:05:09,480 --> 00:05:11,880
+Exactly. Mattias and the others
+will never get it.
+
+59
+00:05:13,360 --> 00:05:16,640
+They think they get it,
+but we've grown up with technology.
+
+60
+00:05:16,720 --> 00:05:19,360
+It's been a part of us
+since before we could even talk.
+
+61
+00:05:19,440 --> 00:05:22,720
+We can't let them decide
+what we do with it.
+
+62
+00:05:25,280 --> 00:05:26,320
+Check this out.
+
+63
+00:05:27,880 --> 00:05:32,000
+This is a streaming system for free music.
+It's exactly what you're talking about.
+
+64
+00:05:32,080 --> 00:05:34,440
+A way to listen
+to every song ever released,
+
+65
+00:05:34,520 --> 00:05:37,200
+so that everyone in the world
+can have access to all music.
+
+66
+00:05:39,480 --> 00:05:42,600
+Nice. But you do know
+we already have Pirate Bay, right?
+
+67
+00:05:42,680 --> 00:05:46,000
+Glad you brought that up. Tell me
+how to download a song from Pirate Bay.
+
+68
+00:05:46,080 --> 00:05:48,760
+That's easy as pie.
+You just go to the website,
+
+69
+00:05:48,840 --> 00:05:52,280
+search for the torrent you want,
+download it, open it in a client...
+
+70
+00:05:52,360 --> 00:05:57,000
+Quite a few different files, right?
+You have to go through them one by one.
+
+71
+00:05:57,080 --> 00:06:01,520
+Yes. True. So you sort out what
+you don't want and then it downloads...
+
+72
+00:06:01,600 --> 00:06:03,640
+If it downloads and isn't a virus.
+
+73
+00:06:04,280 --> 00:06:07,160
+Then you have to decide
+which folder, what to name it,
+
+74
+00:06:07,240 --> 00:06:09,960
+how to list the songs
+so they play in the right order,
+
+75
+00:06:10,040 --> 00:06:11,760
+sorting them by artist or album...
+
+76
+00:06:11,840 --> 00:06:14,840
+and all of this you have to store
+on your hard drive.
+
+77
+00:06:23,280 --> 00:06:25,680
+This is what I'm talking about.
+All this enthusiasm,
+
+78
+00:06:25,760 --> 00:06:29,000
+all what Pirate Bay has built,
+we're taking to a whole new level.
+
+79
+00:06:30,720 --> 00:06:33,440
+It's what the world needs,
+freedom from record companies.
+
+80
+00:06:34,600 --> 00:06:36,240
+It will be better than Pirate Bay.
+
+81
+00:06:36,320 --> 00:06:38,280
+At the start, we were just an idea...
+
+82
+00:06:38,360 --> 00:06:43,080
+It's beautiful, but it'll never work.
+Your investors will make you compromise.
+
+83
+00:06:43,160 --> 00:06:46,760
+Good thing I'm the investor then.
+Everything I earn will be put into it.
+
+84
+00:06:47,720 --> 00:06:50,560
+Every day... Every day
+that we stand up to them,
+
+85
+00:06:50,640 --> 00:06:53,440
+the authorities begin to realize
+that we're unstoppable.
+
+86
+00:06:53,520 --> 00:06:54,840
+Yes!
+
+87
+00:06:54,920 --> 00:06:57,960
+You know what we're doing here?
+We're creating history.
+
+88
+00:07:01,320 --> 00:07:04,600
+Look... Come with me
+and I'll show you. All right?
+
+89
+00:07:17,920 --> 00:07:18,880
+This is yours?
+
+90
+00:07:19,800 --> 00:07:21,480
+Welcome to Spotify headquarters!
+
+91
+00:07:21,560 --> 00:07:23,960
+Here we'll build
+the world's most beautiful music site.
+
+92
+00:07:25,400 --> 00:07:28,360
+-And you want me?
+-I want you to help me.
+
+93
+00:07:29,440 --> 00:07:32,640
+To help me build the kind of company
+that can create brilliance.
+
+94
+00:07:34,160 --> 00:07:35,160
+Okay...
+
+95
+00:07:36,960 --> 00:07:38,560
+Oh, that's Martin. Martin!
+
+96
+00:07:40,840 --> 00:07:44,320
+Don't worry, he... He looks like
+one of them, but he's one of us.
+
+97
+00:07:44,400 --> 00:07:47,920
+Andreas, nice to meet you!
+My name is Martin Lorentzon.
+
+98
+00:07:48,000 --> 00:07:49,280
+Andreas.
+
+99
+00:07:49,360 --> 00:07:50,480
+I know your boss.
+
+100
+00:07:50,560 --> 00:07:53,000
+He says you're incredibly good,
+but a pain in the ass.
+
+101
+00:07:53,840 --> 00:07:56,680
+We need a pain in the ass.
+I want people who think in new ways,
+
+102
+00:07:56,760 --> 00:07:59,360
+who understand that a new era
+requires new approaches.
+
+103
+00:08:00,160 --> 00:08:01,240
+Welcome aboard.
+
+104
+00:08:02,760 --> 00:08:03,960
+Welcome aboard?
+
+105
+00:08:04,040 --> 00:08:06,320
+You are employee number one. CTO.
+
+106
+00:08:06,400 --> 00:08:08,880
+You'll own more of it
+than anyone except me and Martin.
+
+107
+00:08:09,920 --> 00:08:11,960
+So how should we design it?
+What do you need?
+
+108
+00:08:14,320 --> 00:08:16,840
+Okay. The coders will sit in the middle.
+
+109
+00:08:16,920 --> 00:08:19,440
+Everything flows from here,
+the ideas, the creativity.
+
+110
+00:08:21,520 --> 00:08:26,920
+We're going to need more ethernet cables,
+and power straight down from the ceiling.
+
+111
+00:08:27,000 --> 00:08:31,840
+And everyone on the team will be equal.
+No hierarchy, no titles.
+
+112
+00:08:31,920 --> 00:08:35,360
+If two people think differently,
+it shouldn't matter who is higher up.
+
+113
+00:08:36,200 --> 00:08:39,039
+Best idea wins, no matter what.
+
+114
+00:08:40,400 --> 00:08:41,760
+So who will be on the team?
+
+115
+00:08:42,919 --> 00:08:46,039
+You have to let me handpick them.
+We can't use regular coders.
+
+116
+00:08:46,120 --> 00:08:49,440
+To make the best site in the world,
+we need the elite.
+
+117
+00:08:49,520 --> 00:08:51,680
+People who would never join
+a regular start-up.
+
+118
+00:08:54,360 --> 00:08:57,280
+We need Gunnar Kreitz.
+I met him at uni - computer science.
+
+119
+00:08:57,360 --> 00:08:59,040
+<i>The best programmer in the world.</i>
+
+120
+00:08:59,120 --> 00:09:00,960
+<i>And Fredrik Niemelä, prodigy.</i>
+
+121
+00:09:01,040 --> 00:09:03,760
+<i>The only one with a team
+that could challenge Gunnar's.</i>
+
+122
+00:09:03,840 --> 00:09:07,920
+<i>Jon Åslund,
+Mattias Arrelid, Andreas Mattsson.</i>
+
+123
+00:09:08,000 --> 00:09:09,880
+And a great designer, too...
+
+124
+00:09:10,720 --> 00:09:12,560
+<i>Rasmus Andersson would be perfect.</i>
+
+125
+00:09:14,320 --> 00:09:17,440
+We'll create the world's best coding team.
+
+126
+00:09:18,280 --> 00:09:20,880
+Like seven samurai, but coders.
+
+127
+00:09:23,240 --> 00:09:24,280
+This'll be great!
+
+128
+00:09:24,360 --> 00:09:26,200
+God, you look so handsome.
+
+129
+00:09:26,280 --> 00:09:29,240
+Brilliant, then! Okay, here we go...
+
+130
+00:09:31,560 --> 00:09:34,800
+There it is! The money picture! That's it.
+
+131
+00:09:42,040 --> 00:09:44,920
+Spotify is about one thing.
+
+132
+00:09:49,320 --> 00:09:50,360
+Access.
+
+133
+00:09:50,960 --> 00:09:55,640
+Access gives freedom. Access makes users
+independent of the music industry...
+
+134
+00:09:55,720 --> 00:09:58,920
+And speed. If there's one thing users hate
+
+135
+00:09:59,000 --> 00:10:01,440
+about Pandora or Last FM,
+it's the buffering.
+
+136
+00:10:01,520 --> 00:10:03,840
+You don't use Google
+because it's the best,
+
+137
+00:10:03,920 --> 00:10:05,880
+you use it because it's the fastest.
+
+138
+00:10:05,960 --> 00:10:09,520
+If we are to succeed with Spotify,
+speed is key. Don't forget that!
+
+139
+00:10:13,360 --> 00:10:15,640
+-Access and speed.
+-Mhm. Let's do this!
+
+140
+00:10:15,720 --> 00:10:17,000
+Yes!
+
+141
+00:10:24,760 --> 00:10:29,200
+<i>When you start programming,
+you realize there are no shortcuts.</i>
+
+142
+00:10:29,280 --> 00:10:31,960
+<i>You have to dare to get your hands dirty.</i>
+
+143
+00:10:32,040 --> 00:10:33,640
+<i>A little code under your fingernails.</i>
+
+144
+00:10:35,840 --> 00:10:39,320
+<i>A computer is like a child
+who doesn't know anything.</i>
+
+145
+00:10:39,400 --> 00:10:43,520
+<i>I have to teach her.
+And what I say means anything.</i>
+
+146
+00:10:45,080 --> 00:10:48,480
+<i>If my instructions are illogical,</i>
+
+147
+00:10:48,560 --> 00:10:52,440
+<i>incomplete or inadequate,
+you will get a bug.</i>
+
+148
+00:10:52,520 --> 00:10:56,200
+<i>And the bug
+may cause the program to crash.</i>
+
+149
+00:11:07,880 --> 00:11:09,640
+-Come on!
+-No...
+
+150
+00:11:09,720 --> 00:11:11,880
+-Yes, yes, yes, yes. Come on.
+-No...
+
+151
+00:11:11,960 --> 00:11:13,760
+You must. Come, come, come!
+
+152
+00:11:18,480 --> 00:11:22,680
+Yes, hi! I would like to introduce
+my good friend Andreas.
+
+153
+00:11:22,760 --> 00:11:26,400
+He's the quiet type, but says more
+with his eyes than a thousand words could.
+
+154
+00:11:26,480 --> 00:11:28,600
+Okay. What are his eyes saying right now?
+
+155
+00:11:31,480 --> 00:11:32,840
+Order whatever you want.
+
+156
+00:11:34,280 --> 00:11:35,440
+Hi. Well...
+
+157
+00:11:36,160 --> 00:11:38,040
+He is... Um...
+
+158
+00:11:41,240 --> 00:11:42,280
+So...
+
+159
+00:11:44,520 --> 00:11:45,360
+So...?
+
+160
+00:11:45,440 --> 00:11:48,640
+Have you looked
+at any congestion control algorithms?
+
+161
+00:11:49,760 --> 00:11:52,280
+-No. No.
+-No.
+
+162
+00:11:52,360 --> 00:11:55,680
+That has to be the weirdest
+pick-up line in world history.
+
+163
+00:11:56,840 --> 00:12:00,360
+Eh... What...
+What are you interested in? Beer?
+
+164
+00:12:01,200 --> 00:12:04,960
+Medical science. I study.
+I only work here at weekends.
+
+165
+00:12:05,040 --> 00:12:07,760
+Okay. Yeah, right, cell biology.
+
+166
+00:12:08,880 --> 00:12:11,040
+-Okay.
+-So what are you having?
+
+167
+00:12:12,680 --> 00:12:15,200
+Give me something you would go for.
+
+168
+00:12:16,000 --> 00:12:17,000
+Okay.
+
+169
+00:12:21,560 --> 00:12:24,640
+So, so... Cell biology. Tell me about it.
+
+170
+00:12:25,480 --> 00:12:29,080
+The cell is the most remarkable
+of all organisms in biology.
+
+171
+00:12:29,160 --> 00:12:30,560
+Yeah?
+
+172
+00:12:30,640 --> 00:12:33,720
+It recreates itself, regulates itself.
+
+173
+00:12:34,480 --> 00:12:39,840
+It's like a little factory that produces
+whatever is needed to keep it going,
+
+174
+00:12:39,920 --> 00:12:43,960
+and it renews parts that need to be
+replaced. It kind of services itself.
+
+175
+00:12:46,400 --> 00:12:50,680
+And if needed, the production
+can be changed in an instant.
+
+176
+00:12:50,760 --> 00:12:54,440
+All the recipes needed to produce
+what the factory creates
+
+177
+00:12:54,520 --> 00:12:56,680
+are encoded in the cell's genome.
+
+178
+00:12:57,200 --> 00:12:59,880
+And the cool thing about it all
+
+179
+00:13:01,160 --> 00:13:05,600
+is that it doesn't
+need any... blueprints or...
+
+180
+00:13:05,680 --> 00:13:10,320
+...builders or material...
+
+181
+00:13:39,200 --> 00:13:40,240
+That was beautiful.
+
+182
+00:13:45,040 --> 00:13:45,920
+Thanks.
+
+183
+00:13:47,720 --> 00:13:48,760
+So...
+
+184
+00:13:53,520 --> 00:13:55,600
+What would you say if I asked you out?
+
+185
+00:14:12,640 --> 00:14:14,640
+Khovd? What the hell is that?
+
+186
+00:14:14,720 --> 00:14:19,040
+No clue, but we have to go there.
+We have to go to Mongolia.
+
+187
+00:14:19,120 --> 00:14:19,960
+Okay.
+
+188
+00:14:20,040 --> 00:14:21,920
+The globe decides. That's the rule.
+
+189
+00:14:22,640 --> 00:14:26,920
+So, tell me... What were you tech nerds
+celebrating at the bar tonight?
+
+190
+00:14:27,000 --> 00:14:28,840
+A new streaming service.
+
+191
+00:14:28,920 --> 00:14:31,000
+Is there any action in that?
+
+192
+00:14:31,600 --> 00:14:36,640
+Well, yes, actually.
+The record companies and the pirates...
+
+193
+00:14:37,600 --> 00:14:38,920
+They all try to stop us.
+
+194
+00:14:40,360 --> 00:14:44,360
+So Spotify will create
+a world without intermediaries.
+
+195
+00:14:44,920 --> 00:14:50,880
+Where music can flow freely,
+like water or electricity.
+
+196
+00:14:52,080 --> 00:14:54,640
+Where people can upload,
+listen to whatever they want...
+
+197
+00:14:55,560 --> 00:14:59,760
+Create, share, whatever they want...
+It won't cost anything.
+
+198
+00:15:01,560 --> 00:15:02,880
+That was beautiful.
+
+199
+00:15:17,640 --> 00:15:18,480
+It's ready.
+
+200
+00:15:20,200 --> 00:15:21,040
+Test it.
+
+201
+00:15:29,880 --> 00:15:31,680
+MITT SJATTE SINNE - PETTER
+
+202
+00:15:39,680 --> 00:15:41,200
+Go on, test something else.
+
+203
+00:15:50,480 --> 00:15:52,360
+Unbelievable!
+
+204
+00:15:53,280 --> 00:15:57,160
+We've built a smoother, faster P2P system.
+
+205
+00:15:57,240 --> 00:16:01,840
+We've greatly reduced the delay,
+and, well, now the searches are...
+
+206
+00:16:01,920 --> 00:16:02,920
+It's too slow.
+
+207
+00:16:06,520 --> 00:16:08,960
+This is something of a masterpiece.
+
+208
+00:16:09,040 --> 00:16:10,440
+But I don't care!
+
+209
+00:16:10,520 --> 00:16:12,560
+500 milliseconds is too slow.
+
+210
+00:16:13,400 --> 00:16:17,320
+Why would I bother clicking on a song
+if I have to wait 500 milliseconds for it?
+
+211
+00:16:20,560 --> 00:16:22,840
+-How long is acceptable?
+-Zero!
+
+212
+00:16:27,760 --> 00:16:32,560
+<i>Zero? That's impossible
+and Daniel knew that, too.</i>
+
+213
+00:16:32,640 --> 00:16:35,960
+<i>The delay between
+when you click on a link on the internet</i>
+
+214
+00:16:36,040 --> 00:16:41,200
+<i>and when content is sent from a server,
+is affected by several factors.</i>
+
+215
+00:16:41,280 --> 00:16:45,000
+<i>It depends on the amount of content,
+but also the type of internet connection,</i>
+
+216
+00:16:45,080 --> 00:16:50,360
+<i>the load on the network, the distance
+a signal has to travel in a cable.</i>
+
+217
+00:16:52,200 --> 00:16:58,320
+<i>I could streamline by adapting
+the structure and finding some shortcuts,</i>
+
+218
+00:16:58,400 --> 00:17:02,880
+<i>but really it's just the amount of content
+that you have control over.</i>
+
+219
+00:17:06,560 --> 00:17:11,920
+Daniel! Look at this, only 12 month's
+warranty and it's at 75,000.
+
+220
+00:17:12,000 --> 00:17:14,400
+-Hell...
+-That's a colossal amount.
+
+221
+00:17:22,200 --> 00:17:23,119
+Andreas!
+
+222
+00:17:30,480 --> 00:17:33,920
+Okay, here's the deal...
+We can't afford to do this on servers.
+
+223
+00:17:38,560 --> 00:17:40,200
+I've built the system on CP servers.
+
+224
+00:17:40,280 --> 00:17:43,400
+We can't afford as many servers
+as we would need to scale up.
+
+225
+00:17:44,600 --> 00:17:46,560
+You have to build it as a P2P network.
+
+226
+00:18:01,680 --> 00:18:04,400
+So... Why am I totally speechless
+right now?
+
+227
+00:18:05,520 --> 00:18:09,280
+Okay, to explain, I need
+to get a bit technical. Try to keep up.
+
+228
+00:18:09,360 --> 00:18:11,880
+To build a streaming service
+like Spotify in 2006,
+
+229
+00:18:11,960 --> 00:18:14,520
+you really only had two options.
+
+230
+00:18:14,600 --> 00:18:18,320
+Number one: To use servers.
+Okay, I'm a server.
+
+231
+00:18:18,400 --> 00:18:20,880
+This is me. I have access to a database.
+
+232
+00:18:20,960 --> 00:18:23,600
+You can think of it as a big pile of CDs.
+
+233
+00:18:23,680 --> 00:18:28,880
+My only job is to serve you songs
+from these CDs. This is you.
+
+234
+00:18:29,800 --> 00:18:33,240
+When you ask me to,
+I'll pick a CD out of the pile,
+
+235
+00:18:33,320 --> 00:18:38,600
+and send you the song you want,
+from beginning to end, a bit at a time,
+
+236
+00:18:38,680 --> 00:18:42,200
+just like you're used to listening
+to music, but as fast as hell!
+
+237
+00:18:42,280 --> 00:18:43,960
+The problem is that it's expensive.
+
+238
+00:18:44,040 --> 00:18:46,760
+Servers are expensive to buy,
+and more expensive to run.
+
+239
+00:18:46,840 --> 00:18:49,200
+They use a lot of electricity,
+and they get hot,
+
+240
+00:18:49,280 --> 00:18:53,720
+so you need more electricity to run
+the fans that cool the servers. Okay.
+
+241
+00:18:53,800 --> 00:18:57,760
+That's why Daniel asked me a moment ago
+to use option number two,
+
+242
+00:18:57,840 --> 00:18:59,360
+building a peer-to-peer network.
+
+243
+00:19:01,160 --> 00:19:02,280
+I'll explain that, too.
+
+244
+00:19:03,520 --> 00:19:05,320
+Okay, peer-to-peer was the invention
+
+245
+00:19:05,400 --> 00:19:07,480
+that laid the foundation
+for all the services
+
+246
+00:19:07,560 --> 00:19:11,120
+like Kazaa, Napster, Limewire
+and of course Pirate Bay.
+
+247
+00:19:11,200 --> 00:19:14,560
+Now we don't have a server anymore,
+just a bunch of confused users,
+
+248
+00:19:14,640 --> 00:19:18,160
+who are somehow connected
+to each other via the internet.
+
+249
+00:19:18,240 --> 00:19:21,120
+All the internet-connected computers
+on this network
+
+250
+00:19:21,200 --> 00:19:23,960
+are each other's equals. They are peers.
+
+251
+00:19:24,560 --> 00:19:27,600
+Okay. The problem is
+that when we lost the server,
+
+252
+00:19:27,680 --> 00:19:30,160
+we lost contact with the database.
+
+253
+00:19:30,240 --> 00:19:32,640
+The whole world's music
+is no longer available.
+
+254
+00:19:32,720 --> 00:19:36,400
+But the users have
+a few different records each,
+
+255
+00:19:36,480 --> 00:19:38,720
+and if they're willing
+to share with each other,
+
+256
+00:19:38,800 --> 00:19:41,560
+we have a nice communist society
+on the internet,
+
+257
+00:19:41,640 --> 00:19:44,960
+but unlike communism,
+this idea really works.
+
+258
+00:19:45,040 --> 00:19:49,680
+Now, when you want a specific song,
+you first ask your neighbors,
+
+259
+00:19:49,760 --> 00:19:52,080
+"Please, do any of you have the song?"
+
+260
+00:19:52,160 --> 00:19:56,000
+There are billions of songs and only a few
+neighbors, so they'll probably say no.
+
+261
+00:19:56,080 --> 00:19:58,920
+But they can ask their neighbors,
+who ask their neighbors,
+
+262
+00:19:59,000 --> 00:20:02,880
+until you finally find someone who has
+the song and starts sending it to you.
+
+263
+00:20:04,000 --> 00:20:06,840
+Spotify doesn't have to buy
+lots of expensive servers,
+
+264
+00:20:06,920 --> 00:20:13,480
+but the disadvantage is
+that it takes an agonizingly long time.
+
+265
+00:20:13,560 --> 00:20:16,360
+It's a cheap solution, not a good one.
+
+266
+00:20:16,440 --> 00:20:18,560
+Had Daniel been a coder,
+he would have known,
+
+267
+00:20:18,640 --> 00:20:21,280
+that he was asking me for the impossible.
+
+268
+00:20:23,160 --> 00:20:24,920
+He has a tendency to do that.
+
+269
+00:20:29,200 --> 00:20:30,160
+I'll try.
+
+270
+00:20:42,640 --> 00:20:44,280
+-Hi!
+-Hello...
+
+271
+00:20:44,360 --> 00:20:45,840
+-Hungry?
+-Yeah.
+
+272
+00:20:45,920 --> 00:20:46,760
+Good!
+
+273
+00:20:48,400 --> 00:20:49,240
+Sorry...
+
+274
+00:20:52,120 --> 00:20:52,960
+Hello?
+
+275
+00:20:53,040 --> 00:20:54,280
+<i>You must come. Bring your laptop.</i>
+
+276
+00:20:54,360 --> 00:20:55,520
+What? Why?
+
+277
+00:20:55,600 --> 00:20:59,160
+<i>I know where Per Sundin is tonight.
+We have a chance to pitch.</i>
+
+278
+00:21:00,000 --> 00:21:02,840
+Yes. I have to go.
+
+279
+00:21:02,920 --> 00:21:04,320
+What? Now?
+
+280
+00:21:04,400 --> 00:21:05,400
+Yes. Sorry.
+
+281
+00:21:22,600 --> 00:21:27,920
+I'm trying to speed it up, but I'm kind
+of working against the very essence of...
+
+282
+00:21:28,000 --> 00:21:29,800
+You can do it.
+
+283
+00:21:31,560 --> 00:21:34,120
+We should get some experts
+to check if it's even possible...
+
+284
+00:21:34,200 --> 00:21:36,240
+Andreas, of course it's possible.
+
+285
+00:21:36,320 --> 00:21:38,240
+If anyone can do it, it's you. Okay?
+
+286
+00:21:42,880 --> 00:21:46,080
+I should be able
+to optimize the search itself.
+
+287
+00:21:46,160 --> 00:21:47,040
+Great!
+
+288
+00:21:47,120 --> 00:21:50,200
+But even so, there are ten more layers
+that are too slow...
+
+289
+00:21:50,880 --> 00:21:51,920
+There he is!
+
+290
+00:21:53,840 --> 00:21:55,360
+Give me your laptop.
+
+291
+00:22:09,720 --> 00:22:14,520
+Free? What the hell makes you
+think I'd be interested in free music?
+
+292
+00:22:15,320 --> 00:22:18,400
+What the hell is wrong
+with your generation? Huh?
+
+293
+00:22:19,520 --> 00:22:21,160
+Music can never be free.
+
+294
+00:22:21,240 --> 00:22:22,840
+If I get another one
+of these fucking pitches,
+
+295
+00:22:23,480 --> 00:22:27,280
+I'm gonna make it my personal mission
+to crush your little shitty companies.
+
+296
+00:22:27,360 --> 00:22:28,560
+You got that?
+
+297
+00:22:29,640 --> 00:22:32,040
+I hope I've been
+very, very, very clear with you.
+
+298
+00:22:56,480 --> 00:23:02,000
+Just make it fast, Andreas.
+I want him to come crawling back.
+
+299
+00:23:14,400 --> 00:23:17,040
+<i>-Did he really throw it on the ground?
+-Yeah...</i>
+
+300
+00:23:18,200 --> 00:23:19,200
+Why?
+
+301
+00:23:20,000 --> 00:23:22,880
+He is... a little unstable right now.
+
+302
+00:23:26,200 --> 00:23:27,600
+He wants it to be faster.
+
+303
+00:23:28,400 --> 00:23:31,480
+I don't even know
+if it's theoretically possible.
+
+304
+00:23:32,400 --> 00:23:33,240
+So...
+
+305
+00:23:36,360 --> 00:23:40,080
+Sometimes when the heart
+can't pump blood fast enough,
+
+306
+00:23:40,160 --> 00:23:42,840
+the body finds ways to compensate.
+
+307
+00:23:44,280 --> 00:23:46,560
+The arteries sort of reshape themselves
+
+308
+00:23:46,640 --> 00:23:49,000
+to create the pressure
+the circulatory system needs.
+
+309
+00:23:51,440 --> 00:23:54,920
+So I don't know, but maybe you can
+come up with an invention or something?
+
+310
+00:24:20,000 --> 00:24:22,600
+<i>The battle between
+the record companies and Pirate Bay</i>
+
+311
+00:24:22,680 --> 00:24:24,000
+<i>has now entered a new phase.</i>
+
+312
+00:24:24,560 --> 00:24:28,880
+<i>At five o'clock this morning, police
+led by prosecutor Henrik Pontén</i>
+
+313
+00:24:28,960 --> 00:24:33,320
+<i>stormed the underground bunker
+where Pirate Bay had its servers.</i>
+
+314
+00:24:33,400 --> 00:24:36,640
+<i>What do you think
+about the Pirate Bay raid?</i>
+
+315
+00:24:36,720 --> 00:24:38,960
+<i>It's welcome but late.</i>
+
+316
+00:24:39,040 --> 00:24:43,240
+<i>It's nice that the Swedish Government
+has realized they're not freedom fighters,</i>
+
+317
+00:24:43,320 --> 00:24:45,440
+<i>just ordinary criminals.</i>
+
+318
+00:24:46,240 --> 00:24:48,360
+<i>I hope they get the punishment
+they deserve.</i>
+
+319
+00:24:49,840 --> 00:24:52,640
+<i>We continue with foreign news.</i>
+
+320
+00:24:52,720 --> 00:24:56,400
+<i>Hurricane Katrina,
+which hit last week in Louisiana,</i>
+
+321
+00:24:56,480 --> 00:24:59,520
+<i>has caused $60 billion worth of damage.</i>
+
+322
+00:24:59,600 --> 00:25:04,560
+<i>Around 600 people are still missing,
+and the number of deaths...</i>
+
+323
+00:25:04,640 --> 00:25:07,440
+...that Pirate Bay
+had everything in one place.
+
+324
+00:25:07,520 --> 00:25:08,960
+Pirate Bay being prosecuted?
+
+325
+00:25:09,040 --> 00:25:10,960
+The record companies pushed for this.
+
+326
+00:25:11,760 --> 00:25:12,680
+Yes, and?
+
+327
+00:25:12,760 --> 00:25:15,680
+They're pushing for it, and Sundin
+as well. We have to negotiate.
+
+328
+00:25:16,480 --> 00:25:18,080
+We'll have to talk to them.
+
+329
+00:25:18,160 --> 00:25:21,000
+No! They're the bad guys here,
+not Pirate Bay.
+
+330
+00:25:22,160 --> 00:25:24,440
+We've all used these websites
+since we were kids.
+
+331
+00:25:25,000 --> 00:25:27,720
+We know the people who created them,
+we respect them.
+
+332
+00:25:27,800 --> 00:25:28,920
+Yes.
+
+333
+00:25:32,080 --> 00:25:36,840
+The people who create the technology
+you need, care about things like this.
+
+334
+00:25:37,440 --> 00:25:39,400
+They care about who'll control it.
+
+335
+00:25:39,480 --> 00:25:42,360
+I came to Spotify
+because culture should be free.
+
+336
+00:25:42,440 --> 00:25:45,320
+Andreas, Spotify is a business.
+
+337
+00:25:46,600 --> 00:25:47,840
+A business?
+
+338
+00:25:47,920 --> 00:25:52,000
+I don't want to be part of a business that
+compromises with the record companies.
+
+339
+00:25:52,080 --> 00:25:57,200
+If we make a deal with them, we do it
+on our terms, not theirs. Or not at all.
+
+340
+00:26:10,800 --> 00:26:12,840
+I think it was at this moment,
+
+341
+00:26:12,920 --> 00:26:17,600
+when I confronted Daniel, that the whole
+dynamic at Spotify began to change.
+
+342
+00:26:17,680 --> 00:26:21,520
+What did I tell you?
+A company needs one leader.
+
+343
+00:26:21,600 --> 00:26:24,200
+It's okay,
+Andreas just needs to get it out.
+
+344
+00:26:25,800 --> 00:26:27,680
+Hey, I met a friend from Gothenburg,
+
+345
+00:26:27,760 --> 00:26:30,760
+who said he worked with a crazy coder,
+like you and Andreas.
+
+346
+00:26:30,840 --> 00:26:31,840
+Who?
+
+347
+00:26:32,480 --> 00:26:34,240
+Ludvig Strigeus.
+
+348
+00:26:39,600 --> 00:26:44,680
+...because in principle, it's trial
+and error, that seemed to work the best.
+
+349
+00:26:44,760 --> 00:26:45,960
+Maybe we can work on that.
+
+350
+00:26:46,040 --> 00:26:51,400
+Or working on this peer-search
+might also be something that we...
+
+351
+00:27:00,200 --> 00:27:01,160
+Hey, Ludvig.
+
+352
+00:27:02,880 --> 00:27:04,840
+-Hello.
+-Hi.
+
+353
+00:27:04,920 --> 00:27:06,960
+I heard about your work. Sounds cool.
+
+354
+00:27:07,840 --> 00:27:10,880
+So, now you guys
+can all welcome Ludvig to the team.
+
+355
+00:27:10,960 --> 00:27:13,760
+He's just agreed to join Spotify
+as a consultant.
+
+356
+00:27:14,360 --> 00:27:17,600
+And we are very grateful
+and happy about that!
+
+357
+00:27:17,680 --> 00:27:21,000
+-Great!
+-Welcome!
+
+358
+00:27:23,520 --> 00:27:25,040
+It is interesting.
+
+359
+00:27:28,120 --> 00:27:30,040
+Can we talk for a minute?
+
+360
+00:27:38,400 --> 00:27:43,040
+Ludvig Strigeus? Without saying anything,
+not asking, consulting?
+
+361
+00:27:43,600 --> 00:27:47,600
+You should be thanking me. No one knows
+peer-to-peer better than Ludvig.
+
+362
+00:27:48,800 --> 00:27:53,560
+Okay. Fine, but, uh...
+Is this because I expressed my opinion?
+
+363
+00:27:53,640 --> 00:27:59,440
+No, Andreas. We just bought uTorrent from
+Ludvig. We'll be able to use his code.
+
+364
+00:28:00,120 --> 00:28:03,120
+Hey! He's still part of your team.
+You're the CTO.
+
+365
+00:28:05,240 --> 00:28:06,080
+Why didn't you ask me?
+
+366
+00:28:07,600 --> 00:28:11,720
+The best idea wins, right? Your policy.
+He'll run the front end, you the back end.
+
+367
+00:28:46,320 --> 00:28:50,160
+Andreas. How long are you going
+to be like this?
+
+368
+00:28:53,120 --> 00:28:55,200
+Go to sleep. I need to think about things.
+
+369
+00:29:36,200 --> 00:29:37,080
+What's up?
+
+370
+00:29:37,160 --> 00:29:39,200
+-Gunnar has an idea.
+-Yeah?
+
+371
+00:29:39,280 --> 00:29:43,160
+What if this speed problem
+can't be solved with P2P?
+
+372
+00:29:43,840 --> 00:29:46,720
+It's possible with a server,
+but Daniel said we have to use P2P.
+
+373
+00:29:46,800 --> 00:29:50,680
+We'll use P2P. That's what works best
+and that's the way it should be.
+
+374
+00:29:51,960 --> 00:29:53,480
+But let's say this, um...
+
+375
+00:29:54,960 --> 00:29:56,240
+Fredrik likes Otis Redding.
+
+376
+00:29:57,240 --> 00:30:02,200
+The system can figure out that he likes
+Marvin Gaye and Wilson Pickett, too.
+
+377
+00:30:02,280 --> 00:30:08,440
+The system prepares and uploads them,
+and then buffers the songs when it's time.
+
+378
+00:30:08,520 --> 00:30:10,760
+We're prepared before the search.
+
+379
+00:30:10,840 --> 00:30:12,320
+But 10% of the time
+
+380
+00:30:12,400 --> 00:30:15,240
+he decides he doesn't want to listen
+to Detroit Soul anymore.
+
+381
+00:30:15,320 --> 00:30:18,880
+He wants to listen to something else,
+Vivaldi or Megadeth.
+
+382
+00:30:18,960 --> 00:30:22,280
+It takes too long.
+A peer-to-peer system can't do it.
+
+383
+00:30:22,360 --> 00:30:24,400
+No, exactly - boom!
+
+384
+00:30:24,480 --> 00:30:26,880
+We switch from a peer-to-peer system
+to a server.
+
+385
+00:30:29,960 --> 00:30:31,240
+Just for that one search.
+
+386
+00:30:32,640 --> 00:30:33,920
+Just for that search.
+
+387
+00:30:35,920 --> 00:30:41,280
+Like a body switching systems to keep
+blood pressure steady. Nice one, Gunnar!
+
+388
+00:30:54,440 --> 00:30:55,720
+We have a hybrid system.
+
+389
+00:30:57,120 --> 00:30:58,360
+Okay...
+
+390
+00:30:58,440 --> 00:31:00,960
+Essentially, it's still peer-to-peer.
+
+391
+00:31:01,040 --> 00:31:03,120
+It's convenient and easy to scale up.
+
+392
+00:31:04,040 --> 00:31:08,560
+But 10% of the time, only when needed,
+we have the option to switch to a server,
+
+393
+00:31:08,640 --> 00:31:12,720
+load the first few seconds from there
+and then switch back to peer-to-peer.
+
+394
+00:31:18,720 --> 00:31:22,520
+Even unexpected searches are saved.
+Next time the system works better.
+
+395
+00:31:33,760 --> 00:31:34,880
+It's amazing.
+
+396
+00:31:36,080 --> 00:31:38,880
+It's the most sophisticated
+music player ever built.
+
+397
+00:31:39,960 --> 00:31:43,480
+It's smart, it's smooth, it's fast.
+
+398
+00:31:49,880 --> 00:31:50,800
+Wow!
+
+399
+00:31:53,200 --> 00:31:57,600
+It's too slow. On unexpected searches
+there is a slight delay.
+
+400
+00:32:00,960 --> 00:32:02,960
+Now we're at 250 milliseconds.
+
+401
+00:32:03,560 --> 00:32:07,760
+The human ear perceives anything under 200
+milliseconds as instantaneous.
+
+402
+00:32:08,640 --> 00:32:11,960
+-That's 0,05 seconds...
+-And that's not good enough.
+
+403
+00:32:12,040 --> 00:32:14,640
+This is because of the TCP/IP.
+
+404
+00:32:14,720 --> 00:32:19,640
+I don't know if you know how it works,
+but basically it's internet architecture.
+
+405
+00:32:19,720 --> 00:32:22,080
+We have to wait for an ACK
+from the client,
+
+406
+00:32:22,160 --> 00:32:24,760
+otherwise we get packet loss.
+That's a red light.
+
+407
+00:32:24,840 --> 00:32:26,520
+It is your job to find a way.
+
+408
+00:32:26,600 --> 00:32:29,240
+But that's how
+the whole fucking internet works!
+
+409
+00:32:30,520 --> 00:32:32,560
+You're asking for the impossible!
+
+410
+00:32:34,960 --> 00:32:38,520
+If we design a car,
+we can make the engine bigger
+
+411
+00:32:38,600 --> 00:32:40,400
+and the wheels spin faster,
+
+412
+00:32:40,480 --> 00:32:42,600
+but we can't build a new road,
+
+413
+00:32:42,680 --> 00:32:44,960
+because you don't understand
+the technology!
+
+414
+00:32:50,400 --> 00:32:51,960
+Listen, Andreas...
+
+415
+00:32:55,000 --> 00:32:56,840
+I gave you this opportunity.
+
+416
+00:32:58,320 --> 00:32:59,680
+I backed you.
+
+417
+00:33:01,760 --> 00:33:04,320
+So either you build the player I want...
+
+418
+00:33:06,800 --> 00:33:08,000
+...or you can leave.
+
+419
+00:34:06,480 --> 00:34:07,520
+How are you?
+
+420
+00:34:10,920 --> 00:34:14,080
+Daniel is the boss. Everyone knows that.
+
+421
+00:34:15,800 --> 00:34:16,840
+The boss...
+
+422
+00:34:18,560 --> 00:34:19,679
+Andreas...
+
+423
+00:34:22,600 --> 00:34:23,679
+I know.
+
+424
+00:34:27,600 --> 00:34:28,960
+When I was a kid...
+
+425
+00:34:30,520 --> 00:34:31,960
+I have always been the nerd.
+
+426
+00:34:33,679 --> 00:34:37,199
+And... I tried, I...
+
+427
+00:34:39,080 --> 00:34:41,760
+At school, I was too much and too little,
+
+428
+00:34:41,840 --> 00:34:47,360
+and I had to learn to accept that people
+like me, we don't have friends.
+
+429
+00:34:50,840 --> 00:34:53,920
+But I fantasized...
+
+430
+00:34:54,760 --> 00:35:01,280
+about finding my gang. My avengers.
+
+431
+00:35:02,240 --> 00:35:07,280
+People who thought like me,
+who wanted the same things as me.
+
+432
+00:35:10,480 --> 00:35:14,160
+Well... Maybe I'm just too...
+
+433
+00:35:39,800 --> 00:35:40,960
+Give me that.
+
+434
+00:35:43,040 --> 00:35:44,120
+Okay.
+
+435
+00:35:44,200 --> 00:35:47,680
+We know that when our server
+starts sending data to the client,
+
+436
+00:35:47,760 --> 00:35:52,000
+it's like when a car pulls up
+at an intersection and gets a red light.
+
+437
+00:35:52,080 --> 00:35:57,120
+But what do you do
+when you see the light about to turn red?
+
+438
+00:36:01,480 --> 00:36:02,640
+You accelerate.
+
+439
+00:36:03,240 --> 00:36:06,680
+The idea is to slow down,
+but everyone speeds up.
+
+440
+00:36:07,440 --> 00:36:10,160
+-But we can't...?
+-Yes, we can.
+
+441
+00:36:10,240 --> 00:36:11,440
+We clone the TCP/IP,
+
+442
+00:36:11,520 --> 00:36:14,560
+and we do our own implementation
+of flow and congestion control.
+
+443
+00:36:14,640 --> 00:36:18,920
+A big fucking congestion window
+and no slow start at all.
+
+444
+00:36:19,000 --> 00:36:19,920
+Exactly.
+
+445
+00:36:20,000 --> 00:36:23,160
+Our only problem is that the timeout
+is too strict for our purpose.
+
+446
+00:36:23,240 --> 00:36:26,680
+It tries to save us from sending data
+faster than the network can handle.
+
+447
+00:36:26,760 --> 00:36:31,720
+Yes, of course we will get some packet
+loss, but nobody needs to know about that.
+
+448
+00:36:31,800 --> 00:36:34,160
+What does that mean in plain language?
+
+449
+00:36:34,240 --> 00:36:37,200
+Okay, here's the deal.
+The Internet is built to be perfect.
+
+450
+00:36:37,280 --> 00:36:38,520
+No data should be lost.
+
+451
+00:36:38,600 --> 00:36:40,920
+For the vast majority of purposes,
+that's absolutely perfect.
+
+452
+00:36:41,000 --> 00:36:46,000
+The defense industry built it.
+They have to stop at the red light.
+
+453
+00:36:46,080 --> 00:36:49,760
+Because if they accidentally crash,
+all the data is lost.
+
+454
+00:36:50,560 --> 00:36:53,320
+But fuck that. Fuck the Pentagon.
+
+455
+00:36:54,120 --> 00:36:57,360
+We're Spotify, if we crash a little bit,
+it doesn't matter.
+
+456
+00:36:58,080 --> 00:37:01,400
+The tiny part of the song that gets lost,
+no one will notice it.
+
+457
+00:37:02,000 --> 00:37:03,880
+It's simply not audible.
+
+458
+00:37:04,480 --> 00:37:08,120
+We will build the first protocol
+that breaks the rules.
+
+459
+00:37:08,200 --> 00:37:11,200
+The world's first
+to be imperfect on purpose.
+
+460
+00:37:11,280 --> 00:37:14,240
+When we see the red light,
+we won't slow down.
+
+461
+00:37:14,320 --> 00:37:15,520
+We will accelerate.
+
+462
+00:37:17,880 --> 00:37:22,480
+If we lose a tiny part of the song,
+we don't care.
+
+463
+00:37:27,320 --> 00:37:28,240
+Let's do it!
+
+464
+00:37:43,600 --> 00:37:45,160
+This is a brand new protocol.
+
+465
+00:37:45,240 --> 00:37:47,800
+Gunnar and Fredrik applied
+for a patent this morning.
+
+466
+00:37:49,560 --> 00:37:53,840
+Whatever happens, we've created
+a nice little piece of computer history.
+
+467
+00:37:53,920 --> 00:37:55,960
+A unique network protocol.
+
+468
+00:37:57,200 --> 00:38:04,120
+The best-designed, most user-friendly,
+most complete music player ever.
+
+469
+00:38:34,840 --> 00:38:38,240
+LA TRAVIATA
+
+470
+00:39:09,160 --> 00:39:11,360
+It's fucking perfect!
+
+471
+00:39:11,440 --> 00:39:12,720
+Yes!
+
+472
+00:39:13,760 --> 00:39:15,080
+Wicked!
+
+473
+00:39:31,000 --> 00:39:34,040
+Shit, you guys should be so proud! Wow.
+
+474
+00:39:35,040 --> 00:39:36,400
+We got it!
+
+475
+00:40:25,160 --> 00:40:27,520
+Thanks. Does Lisa still work here?
+
+476
+00:40:27,600 --> 00:40:29,160
+She's taken a few weeks off.
+
+477
+00:40:29,760 --> 00:40:31,720
+I'm not sure when she'll be back.
+
+478
+00:40:32,320 --> 00:40:33,160
+Okay, thanks.
+
+479
+00:40:33,240 --> 00:40:36,080
+-Have you heard Ama's fancy new title?
+-No.
+
+480
+00:40:36,160 --> 00:40:39,040
+Vice President of Engineering at Spotify.
+
+481
+00:40:39,120 --> 00:40:40,680
+Daniel is reorganizing.
+
+482
+00:40:40,760 --> 00:40:44,240
+Fredrik has also been given a new title:
+Product Development Director.
+
+483
+00:40:45,520 --> 00:40:46,480
+Congratulations.
+
+484
+00:40:50,080 --> 00:40:50,960
+Daniel?
+
+485
+00:40:51,040 --> 00:40:54,320
+-Can I have a quick word?
+-Sure.
+
+486
+00:40:54,400 --> 00:40:55,440
+Reorganization?
+
+487
+00:40:55,520 --> 00:40:58,240
+Yes. It's needed after two years.
+
+488
+00:40:58,320 --> 00:41:01,400
+So you are giving everyone titles?
+
+489
+00:41:01,480 --> 00:41:04,480
+Head of Engineering, Vice President?
+
+490
+00:41:05,600 --> 00:41:08,000
+Isn't that what we weren't supposed to do?
+
+491
+00:41:08,080 --> 00:41:10,000
+This will make everything more efficient.
+
+492
+00:41:10,080 --> 00:41:13,360
+I want everyone to report to me,
+the whole coding team.
+
+493
+00:41:13,440 --> 00:41:16,320
+Report to you? This is about you... again?
+
+494
+00:41:17,200 --> 00:41:20,720
+I have to sell this idea,
+so I have to have some control.
+
+495
+00:41:20,800 --> 00:41:23,560
+I know what we need
+and I need people to get that.
+
+496
+00:41:25,880 --> 00:41:28,960
+Well, I think you're so busy
+being the boss
+
+497
+00:41:29,040 --> 00:41:31,800
+that you're missing what Spotify is,
+and what it could be.
+
+498
+00:41:31,880 --> 00:41:35,400
+-I don't know what that means.
+-I was your first employee for a reason.
+
+499
+00:41:35,480 --> 00:41:37,720
+Andreas, maybe life
+isn't about employment.
+
+500
+00:41:38,760 --> 00:41:41,200
+Maybe it's about a special project
+that you get to do,
+
+501
+00:41:41,280 --> 00:41:45,080
+and when it's done, then...
+It is what it is.
+
+502
+00:41:54,680 --> 00:41:57,000
+-Martin!
+-Hi!
+
+503
+00:42:00,680 --> 00:42:03,520
+Sophia... Who is she?
+
+504
+00:42:03,600 --> 00:42:05,600
+Petra Hansson, she's a lawyer.
+
+505
+00:42:07,120 --> 00:42:08,760
+But we've already got a lawyer.
+
+506
+00:42:10,000 --> 00:42:13,240
+Petra will handle the deal
+with the record companies.
+
+507
+00:42:24,480 --> 00:42:28,400
+Daniel. We have some new functionality
+that I think you'll want to see.
+
+508
+00:42:29,480 --> 00:42:30,360
+On the left,
+
+509
+00:42:30,440 --> 00:42:34,120
+the artist page is as before,
+and on the right, as it is now.
+
+510
+00:42:35,400 --> 00:42:37,480
+Our beta testers have given us user data
+
+511
+00:42:37,560 --> 00:42:39,600
+that allows us to customize
+the whole experience for them.
+
+512
+00:42:40,680 --> 00:42:43,800
+-This is fucking good!
+-Yes, this is unbelievable.
+
+513
+00:42:43,880 --> 00:42:47,600
+It finally gives us a real edge
+over the record companies.
+
+514
+00:42:48,360 --> 00:42:50,800
+-I'm not giving this to them.
+-No.
+
+515
+00:42:50,880 --> 00:42:55,400
+-Why not? These are great prospects for...
+-We'd be playing right into their hands.
+
+516
+00:42:55,480 --> 00:42:59,280
+The whole point of Spotify was
+to share power more equally in the market.
+
+517
+00:42:59,360 --> 00:43:01,480
+We can't give the record companies
+more power.
+
+518
+00:43:02,640 --> 00:43:07,680
+Please, Daniel, they own the music
+you're collecting data from.
+
+519
+00:43:07,760 --> 00:43:08,640
+Yes...
+
+520
+00:43:08,720 --> 00:43:12,400
+This is how it is:
+We will have to pay their one-off fee.
+
+521
+00:43:13,120 --> 00:43:16,240
+The question is if we can keep
+any level free at all.
+
+522
+00:43:16,320 --> 00:43:19,520
+What? Are you discussing a paywall here?
+
+523
+00:43:19,600 --> 00:43:23,080
+We're discussing whether we can keep
+any part of Spotify free.
+
+524
+00:43:23,840 --> 00:43:26,480
+The music is already free,
+it's already on Pirate Bay.
+
+525
+00:43:26,560 --> 00:43:27,880
+Okay, Andreas, can we...
+
+526
+00:43:27,960 --> 00:43:29,120
+No, hang on.
+
+527
+00:43:29,200 --> 00:43:32,600
+When we started this,
+we all agreed that it had to be free.
+
+528
+00:43:32,680 --> 00:43:35,160
+The younger generation
+expects it to be free.
+
+529
+00:43:35,240 --> 00:43:37,480
+Okay, you've pitched this
+as a teenage dream.
+
+530
+00:43:37,560 --> 00:43:39,720
+You want to do it your way, the easy way.
+
+531
+00:43:39,800 --> 00:43:42,120
+But it's not a sustainable business model.
+
+532
+00:43:42,200 --> 00:43:44,240
+That's why we're trying to find one now.
+
+533
+00:43:44,320 --> 00:43:49,720
+We launched with an idea, a principle.
+I don't know if you understand that.
+
+534
+00:43:50,480 --> 00:43:53,720
+-Good luck taking it to the bank.
+-The bank? The bank?
+
+535
+00:43:53,800 --> 00:43:57,120
+Why do you let the bank run your life?
+Who cares what they think?
+
+536
+00:43:57,720 --> 00:43:59,360
+Now, listen.
+
+537
+00:43:59,440 --> 00:44:02,520
+Either you accept that you have
+to make major concessions,
+
+538
+00:44:02,600 --> 00:44:05,520
+or we're done working together.
+
+539
+00:44:27,320 --> 00:44:30,560
+Okay. Then we're done here.
+
+540
+00:44:39,840 --> 00:44:41,360
+-Thank you.
+-What are you doing?
+
+541
+00:44:41,440 --> 00:44:43,680
+It's been great,
+but I can't work like this.
+
+542
+00:44:48,400 --> 00:44:49,520
+Petra!
+
+543
+00:44:54,080 --> 00:44:55,320
+Good.
+
+544
+00:44:56,480 --> 00:44:58,160
+Daniel, we have the technology now.
+
+545
+00:44:59,000 --> 00:45:01,960
+We've built something beautiful
+that everyone would want to use.
+
+546
+00:45:02,040 --> 00:45:03,440
+We don't have any money.
+
+547
+00:45:04,240 --> 00:45:06,320
+-We'll go bankrupt.
+-No, we won't.
+
+548
+00:45:06,960 --> 00:45:10,320
+It'll be a bit tough, but if we
+launch now, even without rights,
+
+549
+00:45:10,400 --> 00:45:12,720
+we'll crush other streaming services
+within weeks.
+
+550
+00:45:12,800 --> 00:45:15,360
+The record companies
+will sue our asses off.
+
+551
+00:45:15,440 --> 00:45:18,280
+They need us. We will be too big to fail.
+
+552
+00:45:19,600 --> 00:45:21,320
+I want Petra to come back.
+
+553
+00:45:23,480 --> 00:45:24,400
+What?
+
+554
+00:45:25,560 --> 00:45:27,240
+I want Petra to come back.
+
+555
+00:45:48,960 --> 00:45:52,320
+It's still Spotify. It's still our thing.
+
+556
+00:45:52,400 --> 00:45:55,920
+Really? Daniel only gave up 20%
+of the company.
+
+557
+00:46:03,840 --> 00:46:05,120
+-Coming?
+-No.
+
+558
+00:46:14,960 --> 00:46:16,360
+Three bottles of champagne.
+
+559
+00:46:19,200 --> 00:46:20,720
+-Are you okay?
+-No.
+
+560
+00:46:24,120 --> 00:46:26,760
+Tech is changing.
+But people will always be people.
+
+561
+00:46:28,480 --> 00:46:31,680
+They need a leader, a star
+that shines brighter than the others.
+
+562
+00:46:33,000 --> 00:46:35,920
+No, this is the opposite
+of what we said we would do.
+
+563
+00:46:36,000 --> 00:46:37,320
+This is reality, Andreas.
+
+564
+00:46:38,040 --> 00:46:41,120
+Stop fighting it,
+and you'll get rich as hell from this.
+
+565
+00:46:41,960 --> 00:46:43,960
+Huh? Show some leadership, come on.
+
+566
+00:46:44,040 --> 00:46:48,040
+It's not that, we have a responsibility.
+It was you, me and Daniel in the office.
+
+567
+00:46:50,480 --> 00:46:53,160
+I own more of Spotify
+than anyone else after you two.
+
+568
+00:46:53,240 --> 00:46:54,160
+No, you don't.
+
+569
+00:46:55,800 --> 00:46:57,800
+We needed Ludvig, so we gave him 5%.
+
+570
+00:47:16,120 --> 00:47:17,160
+<i>Code.</i>
+
+571
+00:47:17,760 --> 00:47:18,960
+<i>It can be beautiful.</i>
+
+572
+00:47:20,640 --> 00:47:23,800
+<i>When I learned
+my first programming language,</i>
+
+573
+00:47:23,880 --> 00:47:27,800
+<i>I saw that it was... pure. No ambiguities.</i>
+
+574
+00:47:29,000 --> 00:47:34,520
+<i>Spotify was the purest,
+most beautiful thing I ever created.</i>
+
+575
+00:47:35,320 --> 00:47:38,640
+<i>Yet all the layers of code,
+all the algorithms,</i>
+
+576
+00:47:38,720 --> 00:47:41,480
+<i>turned out to be more and more inadequate,</i>
+
+577
+00:47:41,560 --> 00:47:44,520
+<i>and more illogical than I could bear.</i>
+
+578
+00:47:45,640 --> 00:47:50,320
+<i>There were bugs that left me stuck
+in perpetual segmentation errors.</i>
+
+579
+00:47:50,960 --> 00:47:54,480
+<i>I was in the wrong place in the memory.</i>
+
+580
+00:47:54,560 --> 00:47:58,280
+<i>It was time to do a hard reset
+of the whole system</i>
+
+581
+00:47:59,320 --> 00:48:02,360
+<i>and realize that everyone is disposable.</i>
+
+582
+00:48:27,560 --> 00:48:29,680
+That's not exactly how it happened...
+
+583
+00:50:19,440 --> 00:50:23,000
+{\an8}Subtitle translation by: Hiventy
+
