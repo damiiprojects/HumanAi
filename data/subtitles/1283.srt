@@ -1,0 +1,2884 @@
+﻿1
+00:00:01,042 --> 00:00:02,544
+MALE NARRATOR: Previously on Boston Legal...
+
+2
+00:00:03,044 --> 00:00:05,672
+-I met somebody wonderful. -Fab. And?
+
+3
+00:00:05,755 --> 00:00:09,968
+And she's suing me for sexual assault.
+
+4
+00:00:10,051 --> 00:00:12,178
+You need to talk directly to her and hope she's persuaded.
+
+5
+00:00:12,262 --> 00:00:13,513
+Do we have a chance of getting back?
+
+6
+00:00:13,596 --> 00:00:15,056
+-Yeah. I'd really like that. -(chuckles)
+
+7
+00:00:16,016 --> 00:00:19,227
+Mr. Shore, you came down here from Massachusetts?
+
+8
+00:00:19,310 --> 00:00:21,187
+-Yes. -You know what I'd like to propose?
+
+9
+00:00:21,271 --> 00:00:23,023
+I'd like to propose that you've got a problem
+
+10
+00:00:23,106 --> 00:00:25,150
+with the death penalty in general.
+
+11
+00:00:26,151 --> 00:00:27,652
+Now, is that why you came here, sir?
+
+12
+00:00:27,736 --> 00:00:29,863
+I have a problem with the state executing a man
+
+13
+00:00:29,946 --> 00:00:30,989
+with diminished capacity.
+
+14
+00:00:44,544 --> 00:00:45,545
+(bell dings)
+
+15
+00:00:56,639 --> 00:00:59,017
+-Jerry? -Katie, hello. Welcome. Hello.
+
+16
+00:00:59,100 --> 00:01:01,102
+-Everything all right? -Yes, hello. Welcome.
+
+17
+00:01:01,186 --> 00:01:03,354
+Jerry, your face is beet red. Are you sure you're okay?
+
+18
+00:01:03,438 --> 00:01:04,397
+I'm fine.
+
+19
+00:01:04,939 --> 00:01:06,107
+I'm not sure you are.
+
+20
+00:01:07,192 --> 00:01:08,818
+Look at his face. He's completely scarlet.
+
+21
+00:01:08,902 --> 00:01:09,819
+I'm fine!
+
+22
+00:01:10,862 --> 00:01:12,072
+Jerry, look at me.
+
+23
+00:01:12,572 --> 00:01:14,074
+-Has he been drinking? -(scoffs)
+
+24
+00:01:15,075 --> 00:01:17,327
+-What's going on, Jerry? -Nothin'!
+
+25
+00:01:17,702 --> 00:01:18,620
+(chuckles) Jerry.
+
+26
+00:01:23,291 --> 00:01:24,626
+I lost my cherry.
+
+27
+00:01:25,835 --> 00:01:27,629
+-(popping) -(mouthing words)
+
+28
+00:01:30,632 --> 00:01:32,008
+(chuckles)
+
+29
+00:01:34,344 --> 00:01:36,930
+Okay, but first, I'm assuming the sex was safe.
+
+30
+00:01:37,013 --> 00:01:37,972
+Of course.
+
+31
+00:01:39,557 --> 00:01:41,559
+Why are you looking at me like I've done something bad?
+
+32
+00:01:41,643 --> 00:01:44,145
+I thought sex was supposed to be something wonderful.
+
+33
+00:01:44,229 --> 00:01:45,772
+Well, it is, it is!
+
+34
+00:01:47,774 --> 00:01:50,860
+-Was it? -Yes! It was tender.
+
+35
+00:01:51,402 --> 00:01:52,320
+It was lovely.
+
+36
+00:01:53,655 --> 00:01:55,949
+It was everything I ever imagined.
+
+37
+00:01:56,825 --> 00:01:58,243
+And it was with Dana?
+
+38
+00:01:58,743 --> 00:02:00,620
+Of course it was with Dana. She's my girlfriend.
+
+39
+00:02:00,703 --> 00:02:02,747
+-(knocking on door) -Alan? Ah.
+
+40
+00:02:02,831 --> 00:02:04,833
+Could I steal you for a second? It's important.
+
+41
+00:02:05,250 --> 00:02:06,709
+I lost my cherry. (pops)
+
+42
+00:02:09,379 --> 00:02:10,213
+Alan.
+
+43
+00:02:11,589 --> 00:02:12,423
+Hmm.
+
+44
+00:02:14,509 --> 00:02:15,885
+(laughing)
+
+45
+00:02:18,429 --> 00:02:20,390
+-What's going on? -We have a new client.
+
+46
+00:02:20,473 --> 00:02:22,350
+He raped an eight-year-old girl. He's been convicted.
+
+47
+00:02:22,433 --> 00:02:23,852
+His lawyer's come to us to handle his appeal.
+
+48
+00:02:23,935 --> 00:02:25,520
+-Specifically, she asked for you. -I'll pass.
+
+49
+00:02:26,354 --> 00:02:27,981
+The man has been sentenced to death, Alan.
+
+50
+00:02:29,482 --> 00:02:31,651
+The appeal is before the United States Supreme Court.
+
+51
+00:02:33,194 --> 00:02:35,655
+The United States Supreme Court.
+
+52
+00:02:37,740 --> 00:02:41,161
+(theme music playing)
+
+53
+00:03:07,729 --> 00:03:09,564
+The argument is scheduled for Wednesday.
+
+54
+00:03:09,647 --> 00:03:11,107
+I brought all the files up with me.
+
+55
+00:03:11,191 --> 00:03:12,233
+-So-- -This Wednesday?
+
+56
+00:03:12,817 --> 00:03:14,736
+Isn't this a little last-minute?
+
+57
+00:03:14,819 --> 00:03:16,905
+Well, the truth is, I planned to argue it myself.
+
+58
+00:03:16,988 --> 00:03:18,531
+But I've tried three cases in my life
+
+59
+00:03:18,615 --> 00:03:19,949
+and I'm not ready for the Supreme Court.
+
+60
+00:03:20,950 --> 00:03:22,202
+And you think he is?
+
+61
+00:03:22,285 --> 00:03:24,495
+I've read the transcript from his death case in Texas.
+
+62
+00:03:24,579 --> 00:03:25,830
+You're what I'm looking for.
+
+63
+00:03:27,457 --> 00:03:30,376
+I have a flight waiting to Louisiana. That's where the client is.
+
+64
+00:03:30,460 --> 00:03:31,669
+I'd like for you to meet him.
+
+65
+00:03:32,212 --> 00:03:33,213
+(sighs)
+
+66
+00:03:35,340 --> 00:03:37,217
+-Did he do it? -He says he didn't.
+
+67
+00:03:37,926 --> 00:03:39,552
+He has an I.Q. of 70. So...
+
+68
+00:03:39,636 --> 00:03:42,096
+Well, executions of the mentally disabled are unconstitutional.
+
+69
+00:03:42,180 --> 00:03:44,599
+He was never officially pronounced disabled.
+
+70
+00:03:44,682 --> 00:03:47,644
+A 70 I.Q. only puts him in range. But in Louisiana--
+
+71
+00:03:47,727 --> 00:03:50,188
+-He could be governor. -I'm from Louisiana.
+
+72
+00:03:52,065 --> 00:03:52,899
+I'm sorry.
+
+73
+00:03:53,233 --> 00:03:54,651
+It's just when it comes to jokes or women,
+
+74
+00:03:54,734 --> 00:03:55,985
+I can never resist the cheap ones.
+
+75
+00:03:57,820 --> 00:03:58,655
+Are you cheap?
+
+76
+00:04:00,156 --> 00:04:01,115
+A-After you meet the client,
+
+77
+00:04:01,199 --> 00:04:02,659
+I've arranged for the mooters to be here tonight.
+
+78
+00:04:03,201 --> 00:04:05,119
+-The mooters? -A law firm that preps lawyers
+
+79
+00:04:05,203 --> 00:04:06,829
+to argue before the Supreme Court.
+
+80
+00:04:06,913 --> 00:04:09,165
+Most have argued there themselves, clerked for the justices.
+
+81
+00:04:09,249 --> 00:04:11,960
+They'll tell you how they think, how each one will likely vote.
+
+82
+00:04:12,335 --> 00:04:14,087
+They'll put you through a mini boot camp to make sure you're ready.
+
+83
+00:04:14,754 --> 00:04:16,172
+(laughs) In just two days?
+
+84
+00:04:17,131 --> 00:04:18,132
+In just two days.
+
+85
+00:04:18,883 --> 00:04:19,717
+(chuckles)
+
+86
+00:04:21,386 --> 00:04:23,429
+Fired up? Ready to go?
+
+87
+00:04:39,237 --> 00:04:42,156
+The fact that the Supreme Court is even willing to listen to your case
+
+88
+00:04:42,240 --> 00:04:43,574
+is a very good thing.
+
+89
+00:04:44,242 --> 00:04:45,743
+Will I get to go home?
+
+90
+00:04:47,245 --> 00:04:48,913
+No, Lenny.
+
+91
+00:04:48,997 --> 00:04:52,041
+You'll probably never get to go home. I explained this.
+
+92
+00:04:52,125 --> 00:04:56,296
+This is, oh, uh, to stop them from executing you.
+
+93
+00:04:57,839 --> 00:05:01,175
+I never was arrested for a crime before.
+
+94
+00:05:02,218 --> 00:05:03,136
+You can check.
+
+95
+00:05:03,219 --> 00:05:06,347
+I never ever been arrested or convicted or anything.
+
+96
+00:05:07,307 --> 00:05:09,434
+-Will you tell them that? -I will.
+
+97
+00:05:10,268 --> 00:05:13,730
+And I didn't do what they said I did. I promise.
+
+98
+00:05:15,064 --> 00:05:16,607
+Make sure you tell them that.
+
+99
+00:05:17,442 --> 00:05:18,693
+That's really important.
+
+100
+00:05:20,194 --> 00:05:22,947
+That's really... important.
+
+101
+00:05:38,212 --> 00:05:40,798
+-Call her? -Well, it wouldn't be the worst idea.
+
+102
+00:05:41,966 --> 00:05:43,176
+What should I say?
+
+103
+00:05:43,259 --> 00:05:45,970
+Well, perhaps exactly what you shared with Alan and me,
+
+104
+00:05:46,054 --> 00:05:49,349
+that you found it tender, loving, magical.
+
+105
+00:05:50,308 --> 00:05:51,309
+Okay.
+
+106
+00:05:51,392 --> 00:05:53,686
+-(knocking on door) -(gasps)
+
+107
+00:05:54,395 --> 00:05:56,356
+-Hi, Jerry. -Dana, hello, welcome.
+
+108
+00:05:56,439 --> 00:05:57,398
+I was just about to call you
+
+109
+00:05:57,482 --> 00:05:59,609
+to tell you the sex was tender, loving and magical.
+
+110
+00:06:01,986 --> 00:06:04,072
+Oh. (popping)
+
+111
+00:06:04,572 --> 00:06:06,157
+-I'm sorry. -That's okay.
+
+112
+00:06:07,575 --> 00:06:09,118
+I'll give you some privacy.
+
+113
+00:06:14,791 --> 00:06:16,709
+I just came by to say the same thing, Jerry.
+
+114
+00:06:18,878 --> 00:06:21,964
+-Last night was really special for me. -It was?
+
+115
+00:06:22,382 --> 00:06:24,342
+It was everything that making love should be.
+
+116
+00:06:25,426 --> 00:06:27,470
+You were caring, respectful...
+
+117
+00:06:29,305 --> 00:06:30,264
+You're a wonderful man.
+
+118
+00:06:32,517 --> 00:06:33,643
+You're a wonderful woman.
+
+119
+00:06:36,604 --> 00:06:37,814
+(both laugh)
+
+120
+00:06:50,159 --> 00:06:50,993
+Wow.
+
+121
+00:06:53,746 --> 00:06:54,664
+What a day.
+
+122
+00:06:56,249 --> 00:06:57,583
+And it isn't even over yet.
+
+123
+00:06:59,293 --> 00:07:00,128
+(sighs)
+
+124
+00:07:07,009 --> 00:07:08,010
+What?
+
+125
+00:07:08,970 --> 00:07:10,430
+Little field trip, Alan?
+
+126
+00:07:12,265 --> 00:07:14,976
+You think you're going to the Supreme Court without me?
+
+127
+00:07:16,060 --> 00:07:17,770
+Denny, this isn't your kind of case.
+
+128
+00:07:18,020 --> 00:07:19,564
+If it's before the Supreme Court, it's my kind of case.
+
+129
+00:07:19,647 --> 00:07:20,857
+The client raped a child.
+
+130
+00:07:20,940 --> 00:07:22,859
+(whispers) It's not about the client. It's about me!
+
+131
+00:07:24,277 --> 00:07:25,862
+-Denny-- -The only thing missing from my legacy
+
+132
+00:07:25,945 --> 00:07:27,488
+is an appearance before the highest court in the land.
+
+133
+00:07:27,864 --> 00:07:30,366
+My best friend has the power to make that happen,
+
+134
+00:07:30,450 --> 00:07:32,326
+and he didn't tell me.
+
+135
+00:07:33,744 --> 00:07:37,373
+Denny, the Supreme Court isn't the place for my nonsense,
+
+136
+00:07:37,457 --> 00:07:40,126
+much less... yours.
+
+137
+00:07:42,044 --> 00:07:42,879
+I can behave.
+
+138
+00:07:43,463 --> 00:07:44,881
+-Ah. -I can suck it up one more time.
+
+139
+00:07:44,964 --> 00:07:48,050
+Like I did for my murder trial in January
+
+140
+00:07:48,134 --> 00:07:50,470
+when I rose up and proved to the world--
+
+141
+00:07:51,345 --> 00:07:52,180
+I won that, right?
+
+142
+00:07:52,930 --> 00:07:53,764
+You did.
+
+143
+00:07:54,140 --> 00:07:57,143
+Alan... please.
+
+144
+00:07:58,478 --> 00:08:02,648
+I have actually dreamed about this more than anything.
+
+145
+00:08:04,192 --> 00:08:05,443
+You've never told me that.
+
+146
+00:08:05,526 --> 00:08:07,361
+Well, I never thought I'd have the chance.
+
+147
+00:08:07,987 --> 00:08:11,866
+And, well, I guess I've never wanted to admit to myself
+
+148
+00:08:11,949 --> 00:08:14,785
+that there was anything I hadn't accomplished.
+
+149
+00:08:15,828 --> 00:08:18,456
+But... to have the chance--
+
+150
+00:08:18,539 --> 00:08:22,585
+My God, you and I to do this together.
+
+151
+00:08:22,668 --> 00:08:26,506
+(dramatic music playing)
+
+152
+00:08:27,590 --> 00:08:28,758
+That would be everything.
+
+153
+00:08:31,802 --> 00:08:33,304
+Are you out of your mind?
+
+154
+00:08:33,387 --> 00:08:34,847
+Look, if I do all the talking--
+
+155
+00:08:34,931 --> 00:08:37,934
+Denny Crane before the Supreme Court?
+
+156
+00:08:38,267 --> 00:08:39,227
+We could sell tickets.
+
+157
+00:08:39,560 --> 00:08:43,147
+Alan, this is not the time.
+
+158
+00:08:43,231 --> 00:08:45,191
+And certainly, definitely not the place.
+
+159
+00:08:45,274 --> 00:08:46,943
+How much harm can he really do?
+
+160
+00:08:48,736 --> 00:08:50,530
+Carl, I'll be doing all the arguing.
+
+161
+00:08:50,613 --> 00:08:53,991
+Yes. And as your back is turned to Denny while you argue,
+
+162
+00:08:54,367 --> 00:08:56,536
+who's gonna make sure he keeps his pants up?
+
+163
+00:09:00,164 --> 00:09:01,290
+(Alan sighs)
+
+164
+00:09:03,668 --> 00:09:04,502
+You got plans?
+
+165
+00:09:17,974 --> 00:09:19,725
+Lorraine, hello, welcome. Lips!
+
+166
+00:09:21,435 --> 00:09:23,521
+-Dana. -Lorraine. Hello.
+
+167
+00:09:24,355 --> 00:09:26,649
+-You two know each other? -We do.
+
+168
+00:09:27,066 --> 00:09:28,401
+Uh, we work out at the same gym.
+
+169
+00:09:29,277 --> 00:09:30,987
+How are you two acquainted?
+
+170
+00:09:31,070 --> 00:09:32,029
+Dana's my girlfriend.
+
+171
+00:09:32,655 --> 00:09:36,242
+Is she? Well, congratulations to both of you.
+
+172
+00:09:36,826 --> 00:09:39,203
+-(elevator bell dings) -Well, our reservation's at 6:30.
+
+173
+00:09:39,287 --> 00:09:41,289
+We'd better go, Jerry. (chuckles)
+
+174
+00:09:41,372 --> 00:09:42,456
+It was nice to see you again, Lorraine.
+
+175
+00:09:42,957 --> 00:09:43,916
+You too, Dana.
+
+176
+00:09:50,381 --> 00:09:53,134
+MAN: The moot court will consist of nine mock justices.
+
+177
+00:09:53,217 --> 00:09:55,094
+Treat them as you would the actual justices,
+
+178
+00:09:55,177 --> 00:09:57,763
+which is to say with the utmost respect.
+
+179
+00:09:58,347 --> 00:10:00,391
+You may think you have some idea of what it's like to argue
+
+180
+00:10:00,474 --> 00:10:01,809
+before the Supreme Court.
+
+181
+00:10:02,226 --> 00:10:03,686
+Trust me. You do not.
+
+182
+00:10:04,103 --> 00:10:05,688
+This will be the most difficult,
+
+183
+00:10:05,771 --> 00:10:07,857
+the most high-pressure courtroom experience
+
+184
+00:10:07,940 --> 00:10:09,400
+-you'll ever encounter. -(farts)
+
+185
+00:10:12,111 --> 00:10:13,529
+The justices are intimidating.
+
+186
+00:10:13,613 --> 00:10:16,866
+They're often abrupt, sometimes rude, all formidable.
+
+187
+00:10:16,949 --> 00:10:19,201
+You make a single misstep, you're likely to lose.
+
+188
+00:10:19,285 --> 00:10:22,079
+You have the added pressure of knowing that if you lose,
+
+189
+00:10:22,163 --> 00:10:22,997
+your client dies.
+
+190
+00:10:23,748 --> 00:10:25,374
+(clicks tongue) Okay, first off,
+
+191
+00:10:25,458 --> 00:10:27,418
+know that a criminal defendant has a better chance
+
+192
+00:10:27,501 --> 00:10:29,378
+of getting a presidential pardon
+
+193
+00:10:29,462 --> 00:10:31,005
+than a reversal from the Supreme Court.
+
+194
+00:10:31,380 --> 00:10:32,798
+You need five votes.
+
+195
+00:10:32,882 --> 00:10:35,760
+You're not gonna get Roberts, Scalia, Thomas or Alito.
+
+196
+00:10:35,843 --> 00:10:36,927
+So don't even bother.
+
+197
+00:10:37,011 --> 00:10:40,389
+You should get Ginsburg, Breyer, Souter and Stevens.
+
+198
+00:10:40,473 --> 00:10:43,517
+Kennedy is the swing. You need to focus on Kennedy.
+
+199
+00:10:44,310 --> 00:10:46,979
+Keep your argument focused on constitutional issues.
+
+200
+00:10:47,063 --> 00:10:50,066
+Do not, do not, do not be talking about your client.
+
+201
+00:10:50,358 --> 00:10:52,360
+-Well, if-- -He raped a child.
+
+202
+00:10:52,443 --> 00:10:56,238
+If this turns on whether they care about him, you lose.
+
+203
+00:10:56,322 --> 00:10:59,742
+(intense music playing)
+
+204
+00:11:11,796 --> 00:11:14,757
+-What's up? -This needs to be kept confidential.
+
+205
+00:11:16,801 --> 00:11:19,387
+-May I have your word it shall be? -Okay.
+
+206
+00:11:23,391 --> 00:11:26,977
+Jerry's girlfriend, Dana Strickland.
+
+207
+00:11:27,061 --> 00:11:27,895
+What about her?
+
+208
+00:11:29,021 --> 00:11:29,897
+She works for me.
+
+209
+00:11:33,359 --> 00:11:34,402
+I beg your pardon?
+
+210
+00:11:34,485 --> 00:11:36,612
+I didn't entirely give up the brothel business.
+
+211
+00:11:37,363 --> 00:11:38,656
+Only my London office.
+
+212
+00:11:39,990 --> 00:11:40,991
+You're still a madam?
+
+213
+00:11:41,909 --> 00:11:42,743
+I am.
+
+214
+00:11:43,536 --> 00:11:46,831
+And Dana is one of your girls?
+
+215
+00:11:47,456 --> 00:11:49,834
+She is a rather high-priced call girl.
+
+216
+00:11:54,922 --> 00:11:56,924
+May it please the Court, my name is Alan Shore.
+
+217
+00:11:57,007 --> 00:11:59,176
+MOOT COURT COACH: Don't waste time introducing yourself.
+
+218
+00:11:59,260 --> 00:12:00,177
+They'll know who you are.
+
+219
+00:12:00,261 --> 00:12:02,430
+Fine. I'd first like to direct the Court's attention to the fact
+
+220
+00:12:02,513 --> 00:12:04,473
+that my client has an I.Q. of 70, which means--
+
+221
+00:12:04,557 --> 00:12:05,474
+That's not on the table.
+
+222
+00:12:05,558 --> 00:12:07,226
+Well, don't you think you should put it on the table
+
+223
+00:12:07,309 --> 00:12:08,436
+before killing Mr. Serra?
+
+224
+00:12:08,978 --> 00:12:11,272
+You speak with a tone like that, you're done.
+
+225
+00:12:11,772 --> 00:12:13,190
+The only issue here is,
+
+226
+00:12:13,274 --> 00:12:15,943
+is it constitutional to execute for a non-homicide rape?
+
+227
+00:12:16,026 --> 00:12:18,779
+This Court already held in Coker v. Georgia
+
+228
+00:12:18,863 --> 00:12:21,449
+that the death penalty was not authorized in non-homicide rape.
+
+229
+00:12:21,532 --> 00:12:23,868
+That case did not speak to the rape of a child.
+
+230
+00:12:23,951 --> 00:12:26,620
+And also, the Court looked to a national consensus at the time,
+
+231
+00:12:26,704 --> 00:12:29,665
+which was against capital punishment in non-homicide cases.
+
+232
+00:12:29,749 --> 00:12:31,083
+Today the consensus is different.
+
+233
+00:12:31,167 --> 00:12:33,335
+(chuckles) Wait a second. So it's to hell with precedent.
+
+234
+00:12:33,419 --> 00:12:34,712
+You're going to gauge popular opinion.
+
+235
+00:12:34,795 --> 00:12:37,381
+Okay. He's a disaster.
+
+236
+00:12:37,798 --> 00:12:38,632
+(chuckles)
+
+237
+00:12:41,177 --> 00:12:42,011
+My turn.
+
+238
+00:12:45,222 --> 00:12:46,432
+(mouths words)
+
+239
+00:12:49,226 --> 00:12:53,105
+So, Lenny, we argue before the Court tomorrow.
+
+240
+00:12:53,189 --> 00:12:55,441
+They probably won't make a decision right away,
+
+241
+00:12:55,524 --> 00:12:57,610
+so we all have to be patient.
+
+242
+00:12:58,360 --> 00:13:02,156
+What about, you know, that I'm slow? Does that count?
+
+243
+00:13:02,615 --> 00:13:04,992
+It does. They'll put you in charge of FEMA.
+
+244
+00:13:07,036 --> 00:13:10,206
+(clears throat) You'll tell them I didn't do it, right?
+
+245
+00:13:10,289 --> 00:13:12,792
+Lenny, for the purpose of this appeal, they have to assume you did.
+
+246
+00:13:14,585 --> 00:13:16,754
+I want you to tell them I didn't.
+
+247
+00:13:17,713 --> 00:13:20,216
+And I want you to ask them not to kill me.
+
+248
+00:13:22,259 --> 00:13:25,846
+I know some guys want to die. I don't.
+
+249
+00:13:28,140 --> 00:13:29,850
+I need you to tell them that.
+
+250
+00:13:39,652 --> 00:13:40,861
+(humming)
+
+251
+00:13:49,662 --> 00:13:50,663
+Hey, Jerry.
+
+252
+00:13:52,164 --> 00:13:54,917
+-How did your dinner go with Dana? -Splendid, thank you!
+
+253
+00:13:55,000 --> 00:13:55,960
+Splendid!
+
+254
+00:13:56,544 --> 00:13:58,504
+Ah! (chuckles)
+
+255
+00:14:05,803 --> 00:14:06,846
+What's going on?
+
+256
+00:14:07,888 --> 00:14:10,850
+Jerry, you're aware I once ran a brothel in London
+
+257
+00:14:10,933 --> 00:14:11,976
+before coming to America.
+
+258
+00:14:12,643 --> 00:14:13,894
+Yes. Why?
+
+259
+00:14:15,312 --> 00:14:16,230
+I run one in Boston,
+
+260
+00:14:17,106 --> 00:14:20,150
+and New York, and several other large cities.
+
+261
+00:14:21,193 --> 00:14:23,946
+-You do? -It's mostly Internet-based.
+
+262
+00:14:24,029 --> 00:14:27,366
+I rarely meet my employees unless they're extremely high earners.
+
+263
+00:14:29,493 --> 00:14:30,536
+Why are you telling me all this?
+
+264
+00:14:35,416 --> 00:14:36,250
+I've met Dana.
+
+265
+00:14:38,919 --> 00:14:40,045
+And it wasn't at a gym.
+
+266
+00:14:48,596 --> 00:14:51,765
+Many of my employees are in committed relationships.
+
+267
+00:14:51,849 --> 00:14:54,643
+And I don't mean to indict the legitimacy of yours with Dana.
+
+268
+00:14:55,561 --> 00:14:58,188
+I tell you this simply because, well...
+
+269
+00:14:59,565 --> 00:15:02,860
+Katie and I both feel you should know
+
+270
+00:15:02,943 --> 00:15:04,194
+if you don't already.
+
+271
+00:15:04,278 --> 00:15:07,281
+(dramatic music playing)
+
+272
+00:15:15,164 --> 00:15:16,582
+Can you please go away now?
+
+273
+00:15:23,964 --> 00:15:24,798
+For what it's worth,
+
+274
+00:15:24,882 --> 00:15:27,468
+I know Dana to be an honest and honorable person.
+
+275
+00:15:28,177 --> 00:15:31,221
+If she tells you she loves you, I suspect she loves you.
+
+276
+00:15:36,268 --> 00:15:38,395
+Please go away, both of you.
+
+277
+00:16:03,170 --> 00:16:06,674
+(swing music playing)
+
+278
+00:16:06,757 --> 00:16:09,969
+(indistinct chattering)
+
+279
+00:16:13,180 --> 00:16:15,683
+(cheering and applause)
+
+280
+00:16:15,766 --> 00:16:17,267
+Oh, my God.
+
+281
+00:16:17,351 --> 00:16:20,062
+♪ How lucky can one guy be ♪
+
+282
+00:16:20,813 --> 00:16:23,941
+♪ I kissed him and he kissed me ♪
+
+283
+00:16:24,400 --> 00:16:26,110
+♪ Like the fella once said ♪
+
+284
+00:16:26,568 --> 00:16:30,280
+♪ Ain't that a kick in the head ♪
+
+285
+00:16:31,699 --> 00:16:34,159
+♪ The room was completely black ♪
+
+286
+00:16:35,577 --> 00:16:38,080
+♪ I hugged her, she hugged me back ♪
+
+287
+00:16:39,081 --> 00:16:40,624
+♪ Like the sailor said, quote ♪
+
+288
+00:16:41,041 --> 00:16:44,211
+♪ Ain't that a hole in the boat ♪
+
+289
+00:16:46,213 --> 00:16:48,799
+♪ Got sunshine enough to spread ♪
+
+290
+00:16:49,425 --> 00:16:51,093
+Cigars? Scotch?
+
+291
+00:16:51,176 --> 00:16:53,178
+♪ And just like the fella said ♪
+
+292
+00:16:53,262 --> 00:16:54,555
+♪ Tell me quick ♪
+
+293
+00:16:56,640 --> 00:16:57,891
+♪ Ain't love a kick ♪
+
+294
+00:16:58,892 --> 00:16:59,935
+Thank you.
+
+295
+00:17:00,019 --> 00:17:01,562
+♪ Tell me quick ♪
+
+296
+00:17:01,645 --> 00:17:02,563
+(laughter)
+
+297
+00:17:02,646 --> 00:17:03,772
+♪ Ain't love a kick ♪
+
+298
+00:17:04,523 --> 00:17:08,819
+♪ In the head ♪
+
+299
+00:17:13,449 --> 00:17:14,283
+(beeping)
+
+300
+00:17:15,743 --> 00:17:18,162
+We could've gone back to their place for one drink.
+
+301
+00:17:19,329 --> 00:17:21,373
+It's the night before the Supreme Court, and I'm tired.
+
+302
+00:17:21,457 --> 00:17:23,042
+-It's always the night before something. -Yes.
+
+303
+00:17:23,125 --> 00:17:25,252
+Well, the something tomorrow is the highest court,
+
+304
+00:17:25,335 --> 00:17:27,921
+-and a man's life is at stake. -(groans) You used to be fun.
+
+305
+00:17:28,005 --> 00:17:30,007
+Can you begin to appreciate
+
+306
+00:17:30,090 --> 00:17:32,217
+-the gravity of tomorrow's-- -Please.
+
+307
+00:17:32,301 --> 00:17:34,636
+-A man is facing death. -Well, we all gotta die at one point.
+
+308
+00:17:34,720 --> 00:17:35,804
+Shut up!
+
+309
+00:17:37,056 --> 00:17:38,724
+You said you wanted to be part of this case.
+
+310
+00:17:38,807 --> 00:17:40,976
+Well, be part of it, damn it! It's the Supreme Court!
+
+311
+00:17:41,643 --> 00:17:44,396
+It's not enough for you that we're out singing and drinking
+
+312
+00:17:44,480 --> 00:17:45,397
+with the go-go girls!
+
+313
+00:17:45,481 --> 00:17:46,982
+And now you gotta go back to their...
+
+314
+00:17:53,363 --> 00:17:54,198
+Sorry.
+
+315
+00:18:02,372 --> 00:18:03,916
+I don't mean to snap at you.
+
+316
+00:18:13,342 --> 00:18:14,301
+I'm nervous, Denny.
+
+317
+00:18:15,469 --> 00:18:18,722
+I really didn't think I would be, but I'm a little scared to death.
+
+318
+00:18:22,226 --> 00:18:23,185
+I'm sorry.
+
+319
+00:18:30,776 --> 00:18:31,652
+I've been thinking.
+
+320
+00:18:35,155 --> 00:18:36,156
+This kid's...
+
+321
+00:18:38,283 --> 00:18:39,535
+best chance...
+
+322
+00:18:42,579 --> 00:18:43,747
+You should do all the arguing.
+
+323
+00:18:45,374 --> 00:18:48,085
+It's enough that I'm in the room.
+
+324
+00:18:48,168 --> 00:18:50,087
+My legacy will be complete.
+
+325
+00:18:51,880 --> 00:18:53,924
+-Denny-- -(stutters) I'm not ready to go
+
+326
+00:18:54,007 --> 00:18:55,175
+toe-to-toe with Rehnquist.
+
+327
+00:18:56,468 --> 00:18:57,678
+Denny, Rehnquist is dead.
+
+328
+00:18:59,930 --> 00:19:01,098
+Even so.
+
+329
+00:19:01,807 --> 00:19:02,641
+You argue.
+
+330
+00:19:03,142 --> 00:19:05,102
+I'll flirt with Ginsburg from the table.
+
+331
+00:19:06,353 --> 00:19:07,187
+Right.
+
+332
+00:19:11,275 --> 00:19:14,027
+-You sure? -I am.
+
+333
+00:19:16,864 --> 00:19:19,741
+But you gotta do me two favors though.
+
+334
+00:19:20,701 --> 00:19:24,580
+First, I bet 50 grand that we'd get, uh, Clarence Thomas to speak.
+
+335
+00:19:25,122 --> 00:19:26,707
+The man hasn't spoken a single word
+
+336
+00:19:26,790 --> 00:19:30,127
+in 154 cases over two years.
+
+337
+00:19:31,211 --> 00:19:32,504
+Well, mention Anita Hill.
+
+338
+00:19:32,588 --> 00:19:35,382
+-(scoffs) -The porn collection. Bait him a little.
+
+339
+00:19:35,465 --> 00:19:37,217
+I'm not gonna bait a Supreme Court justice.
+
+340
+00:19:39,887 --> 00:19:41,054
+What's the other favor?
+
+341
+00:19:43,140 --> 00:19:43,974
+Kick ass!
+
+342
+00:19:45,434 --> 00:19:47,769
+It's our time in the Great Hall
+
+343
+00:19:47,853 --> 00:19:49,813
+in front of the highest court in the country...
+
+344
+00:19:50,772 --> 00:19:51,815
+maybe the world.
+
+345
+00:19:52,900 --> 00:19:53,901
+Be respectful...
+
+346
+00:19:58,655 --> 00:19:59,656
+(whispers) but kick ass.
+
+347
+00:20:02,117 --> 00:20:03,952
+Be Alan Shore for all you're worth.
+
+348
+00:20:07,372 --> 00:20:09,416
+And you know how they start these sessions?
+
+349
+00:20:10,042 --> 00:20:12,377
+This, uh, clerk, this really pretty woman,
+
+350
+00:20:12,753 --> 00:20:16,798
+she says, "Oh, yes! Oh, yes! Oh, yes!"
+
+351
+00:20:18,008 --> 00:20:19,343
+It's like sex, Alan.
+
+352
+00:20:21,470 --> 00:20:23,472
+It's not "oh, yes." It's "oyez."
+
+353
+00:20:25,224 --> 00:20:27,476
+-What? -Oyez.
+
+354
+00:20:30,938 --> 00:20:34,608
+WOMAN: Oyez. Oyez. Oyez.
+
+355
+00:20:34,691 --> 00:20:37,152
+All persons having business before the honorable,
+
+356
+00:20:37,236 --> 00:20:39,363
+the Supreme Court of the United States,
+
+357
+00:20:39,446 --> 00:20:41,782
+are admonished to draw near and give their attention,
+
+358
+00:20:41,865 --> 00:20:43,909
+for the Court is now sitting.
+
+359
+00:20:43,992 --> 00:20:46,536
+God save the United States and this honorable Court.
+
+360
+00:20:51,875 --> 00:20:54,044
+I had no idea they sat so close.
+
+361
+00:20:56,588 --> 00:20:58,632
+We're here, Alan. We're really here.
+
+362
+00:20:59,007 --> 00:21:03,512
+Look at us in the Supreme Court of the United States.
+
+363
+00:21:05,389 --> 00:21:08,392
+(gasping) I love you, Alan.
+
+364
+00:21:08,850 --> 00:21:09,768
+I love you too, Denny.
+
+365
+00:21:10,394 --> 00:21:11,603
+(clears throat)
+
+366
+00:21:16,441 --> 00:21:18,235
+This morning we will hear arguments
+
+367
+00:21:18,318 --> 00:21:20,862
+in Serra versus the State of Louisiana.
+
+368
+00:21:20,946 --> 00:21:21,989
+Mr. Lazarus.
+
+369
+00:21:24,157 --> 00:21:24,992
+Mr. Chief Justice.
+
+370
+00:21:25,075 --> 00:21:27,202
+How do you distinguish this case from Coker,
+
+371
+00:21:27,286 --> 00:21:29,913
+where we barred the death penalty for non-homicide rape?
+
+372
+00:21:30,247 --> 00:21:31,540
+Well, first, Mr. Chief Justice,
+
+373
+00:21:31,623 --> 00:21:33,834
+Coker was linked to the rape of adult women.
+
+374
+00:21:34,209 --> 00:21:35,335
+Dull. Where's the remote?
+
+375
+00:21:35,419 --> 00:21:36,503
+-Shh. -And second,
+
+376
+00:21:36,586 --> 00:21:40,299
+that ruling relied on the evidence of a national trend against execution
+
+377
+00:21:40,382 --> 00:21:42,134
+for non-homicide cases.
+
+378
+00:21:42,217 --> 00:21:45,762
+Today, five states make child rape a capital offense.
+
+379
+00:21:46,638 --> 00:21:47,973
+We also have the death penalty
+
+380
+00:21:48,056 --> 00:21:51,935
+for air piracy and treason, also non-homicide offenses.
+
+381
+00:21:52,728 --> 00:21:54,396
+When a child is raped,
+
+382
+00:21:54,688 --> 00:21:58,734
+the impact is beyond horrible, beyond repair.
+
+383
+00:21:59,276 --> 00:22:02,321
+And the fact that the raped child doesn't die
+
+384
+00:22:02,404 --> 00:22:04,614
+doesn't make it any less heinous,
+
+385
+00:22:04,698 --> 00:22:08,285
+any less unconscionable, any less unspeakable.
+
+386
+00:22:08,368 --> 00:22:09,202
+-And-- -(farts)
+
+387
+00:22:29,556 --> 00:22:32,100
+-(knocking on door) -Hey, Jerry. Ready for lunch?
+
+388
+00:22:37,397 --> 00:22:38,357
+What's wrong?
+
+389
+00:22:45,572 --> 00:22:49,826
+Lorraine informs me you work as an escort at her service.
+
+390
+00:22:52,371 --> 00:22:53,372
+Is that true, Dana?
+
+391
+00:22:57,876 --> 00:22:58,835
+Is that true, Dana?
+
+392
+00:23:02,756 --> 00:23:05,550
+-Yes. -(exhales)
+
+393
+00:23:11,890 --> 00:23:12,891
+Please leave.
+
+394
+00:23:15,352 --> 00:23:17,479
+Could I have an opportunity to explain?
+
+395
+00:23:17,562 --> 00:23:21,191
+I don't think there's an explanation you could offer I would find satisfactory.
+
+396
+00:23:21,274 --> 00:23:23,151
+-Dana, please leave. -Jerry...
+
+397
+00:23:26,488 --> 00:23:29,074
+I kept part of my life a lie.
+
+398
+00:23:32,911 --> 00:23:35,080
+When I tell you I love you...
+
+399
+00:23:38,458 --> 00:23:40,794
+that isn't a lie.
+
+400
+00:23:44,506 --> 00:23:45,841
+What we had the other night...
+
+401
+00:23:48,343 --> 00:23:49,302
+that was not a lie.
+
+402
+00:23:55,642 --> 00:23:57,727
+(breathes deeply)
+
+403
+00:24:20,500 --> 00:24:23,420
+The punishment is not disproportionate.
+
+404
+00:24:23,503 --> 00:24:26,047
+It reflects the current national consensus.
+
+405
+00:24:26,798 --> 00:24:28,675
+This Court has been criticized recently
+
+406
+00:24:28,758 --> 00:24:31,136
+for not standing up for the little guy.
+
+407
+00:24:31,470 --> 00:24:34,848
+Well, I'm standing here today asking you to stick up
+
+408
+00:24:34,931 --> 00:24:39,603
+for an eight-year-old girl who was raped by the defendant.
+
+409
+00:24:40,812 --> 00:24:43,899
+Okay, Mr. Lazarus, the red light indicates your time is up.
+
+410
+00:24:43,982 --> 00:24:44,858
+Thank you, Mr. Chief Justice.
+
+411
+00:24:47,652 --> 00:24:48,528
+This is it.
+
+412
+00:24:50,238 --> 00:24:52,824
+-I think I'd rather be fishing. -Go get 'em.
+
+413
+00:25:00,957 --> 00:25:02,918
+May it please the Court, Mr. Chief Justice.
+
+414
+00:25:03,418 --> 00:25:08,798
+Currently there are 3,300 people on death row in this country.
+
+415
+00:25:08,882 --> 00:25:12,511
+My client is one of only two who did not commit murder.
+
+416
+00:25:12,594 --> 00:25:14,221
+You here to give us a box score?
+
+417
+00:25:14,888 --> 00:25:17,349
+I'd like to provide a context, Your Honor.
+
+418
+00:25:17,807 --> 00:25:23,355
+In Louisiana, 180 men have been prosecuted for child rape
+
+419
+00:25:23,438 --> 00:25:25,774
+since this law went into effect in 1995.
+
+420
+00:25:25,857 --> 00:25:28,777
+Leonard Serra is the only one facing death.
+
+421
+00:25:28,860 --> 00:25:32,322
+Look, counsel, Louisiana law permits death for child rape.
+
+422
+00:25:32,405 --> 00:25:35,450
+And I would respectfully submit that law is unconstitutional.
+
+423
+00:25:35,784 --> 00:25:36,868
+Based on what?
+
+424
+00:25:36,952 --> 00:25:39,371
+Based on this Court's finding in Coker that the death penalty--
+
+425
+00:25:39,454 --> 00:25:42,040
+That spoke to the rape of an adult, not a child.
+
+426
+00:25:42,123 --> 00:25:43,250
+Maybe you need to read it again.
+
+427
+00:25:45,043 --> 00:25:48,463
+And even if I were to concede your point, which I don't,
+
+428
+00:25:48,547 --> 00:25:50,090
+there's a national consensus now
+
+429
+00:25:50,173 --> 00:25:53,093
+in favor of authorizing the death penalty for non-homicide rape.
+
+430
+00:25:53,176 --> 00:25:55,595
+Why? Because Louisiana passed a barbaric law,
+
+431
+00:25:55,679 --> 00:25:58,014
+joining the ranks of Saudi Arabia, Uganda, China--
+
+432
+00:25:58,098 --> 00:26:00,809
+-And other states in this country who-- -Five.
+
+433
+00:26:00,892 --> 00:26:02,894
+Five states. That's hardly a consensus.
+
+434
+00:26:02,978 --> 00:26:05,146
+And none of those other states authorize death
+
+435
+00:26:05,230 --> 00:26:07,232
+for first-time offenders as Louisiana does.
+
+436
+00:26:07,649 --> 00:26:12,279
+And it should also be noted in your reliance on a national consensus,
+
+437
+00:26:12,362 --> 00:26:14,155
+you look to trends in legislation,
+
+438
+00:26:14,239 --> 00:26:16,950
+laws passed by politicians mostly around election time
+
+439
+00:26:17,033 --> 00:26:19,452
+when they're desperate to appear tough on crime.
+
+440
+00:26:19,953 --> 00:26:23,832
+The people who care the most about the welfare of children,
+
+441
+00:26:23,915 --> 00:26:27,919
+doctors and social workers, the people who actually treat abused kids,
+
+442
+00:26:28,003 --> 00:26:30,880
+have filed amicus briefs asking you to strike down this law.
+
+443
+00:26:30,964 --> 00:26:35,010
+Because they know the death penalty, in fact, does not protect kids at all.
+
+444
+00:26:35,093 --> 00:26:37,053
+But rather, it makes it less likely the children,
+
+445
+00:26:37,137 --> 00:26:38,471
+even if they've been abused,
+
+446
+00:26:38,555 --> 00:26:42,017
+will report the crime, especially if a family member is involved.
+
+447
+00:26:42,100 --> 00:26:45,312
+No kid wants to be responsible for a relative being executed.
+
+448
+00:26:45,645 --> 00:26:47,480
+And children often get it wrong.
+
+449
+00:26:47,564 --> 00:26:50,650
+They are uniquely prone to suggestibility and coercion.
+
+450
+00:26:50,734 --> 00:26:53,320
+Not that the police would ever be guilty of that, of course.
+
+451
+00:26:53,403 --> 00:26:57,490
+But we already have an epidemic of wrongful convictions in this country,
+
+452
+00:26:57,574 --> 00:26:59,868
+as many as 15,000 a year,
+
+453
+00:26:59,951 --> 00:27:02,287
+too many of them ending up on death row.
+
+454
+00:27:02,370 --> 00:27:05,665
+And child rape prosecutions are especially unreliable.
+
+455
+00:27:05,749 --> 00:27:09,836
+And now we want to add the death penalty to make these mistakes irrevocable?
+
+456
+00:27:09,919 --> 00:27:13,506
+Whatever one's feelings are on capital punishment,
+
+457
+00:27:13,590 --> 00:27:15,967
+and I realize with this Court, one seems to be for it,
+
+458
+00:27:16,384 --> 00:27:20,055
+you simply cannot ignore the fact that we often screw it up.
+
+459
+00:27:20,138 --> 00:27:22,349
+We convict the innocent, we botch executions,
+
+460
+00:27:22,641 --> 00:27:26,144
+which is why many states have declared a moratorium on capital punishment.
+
+461
+00:27:26,227 --> 00:27:28,188
+That's your true national consensus.
+
+462
+00:27:28,271 --> 00:27:29,648
+And yet, here comes Louisiana,
+
+463
+00:27:29,731 --> 00:27:33,443
+seeking to expand the death penalty to non-homicide cases.
+
+464
+00:27:33,526 --> 00:27:34,778
+And this is my favorite part,
+
+465
+00:27:34,861 --> 00:27:36,613
+to kill the mentally disabled. Are we serious?
+
+466
+00:27:36,696 --> 00:27:39,658
+This defendant was never officially pronounced disabled.
+
+467
+00:27:39,741 --> 00:27:42,369
+But he is just the same, Your Honor. He has an I.Q. of 70.
+
+468
+00:27:42,744 --> 00:27:45,372
+They're gonna kill him because there was no official pronouncement?
+
+469
+00:27:45,455 --> 00:27:46,998
+The way this goes, counsel,
+
+470
+00:27:47,082 --> 00:27:50,126
+is we work off a record which you are not free to amend.
+
+471
+00:27:50,210 --> 00:27:52,712
+But by "record," you simply mean the conviction.
+
+472
+00:27:52,796 --> 00:27:56,174
+A reading of the entire record shows that he denies his guilt and always has,
+
+473
+00:27:56,257 --> 00:27:57,634
+he has no prior arrests,
+
+474
+00:27:57,717 --> 00:28:00,011
+that the victim never even made the accusation
+
+475
+00:28:00,095 --> 00:28:03,431
+until a full 20 months after the alleged crime.
+
+476
+00:28:03,515 --> 00:28:04,683
+There was no DNA--
+
+477
+00:28:04,766 --> 00:28:07,936
+Factual innocence is not something you get to argue.
+
+478
+00:28:08,019 --> 00:28:09,270
+Well, how silly is that?
+
+479
+00:28:09,938 --> 00:28:12,190
+You're deciding whether or not to kill someone,
+
+480
+00:28:12,273 --> 00:28:14,025
+and his possible innocence is irrelevant?
+
+481
+00:28:14,109 --> 00:28:17,320
+Mr. Shore, I don't like your demeanor, your tone.
+
+482
+00:28:18,071 --> 00:28:20,490
+And I would remind you of where you are.
+
+483
+00:28:20,865 --> 00:28:23,034
+I know exactly where I am, Mr. Chief Justice.
+
+484
+00:28:23,118 --> 00:28:25,370
+I'm in the Supreme Court of the United States.
+
+485
+00:28:25,453 --> 00:28:27,789
+And let me tell you, you folks aren't as hot as all get-out.
+
+486
+00:28:27,872 --> 00:28:28,707
+Dear God.
+
+487
+00:28:28,790 --> 00:28:30,709
+Let's consider your respective Senate confirmations.
+
+488
+00:28:30,792 --> 00:28:32,460
+You all testified under oath
+
+489
+00:28:32,544 --> 00:28:35,714
+that you never actually considered how you would rule on abortion.
+
+490
+00:28:35,797 --> 00:28:36,798
+You must be kidding me.
+
+491
+00:28:36,881 --> 00:28:39,426
+Never gave it a thought! No perjury there?
+
+492
+00:28:39,801 --> 00:28:43,096
+Justice Scalia, you went duck hunting with Vice President Cheney
+
+493
+00:28:43,179 --> 00:28:45,515
+while he was a named defendant in a case before this Court.
+
+494
+00:28:45,598 --> 00:28:47,016
+Congratulations on not getting shot, by the way.
+
+495
+00:28:47,100 --> 00:28:49,728
+But you didn't exactly avoid the appearance of impropriety there.
+
+496
+00:28:50,311 --> 00:28:53,857
+Justice Alito, you were caught hearing a case involving a company
+
+497
+00:28:53,940 --> 00:28:56,234
+you'd invested hundreds of thousands of dollars in.
+
+498
+00:28:56,568 --> 00:28:57,986
+Huh. No conflict of interest there?
+
+499
+00:28:58,069 --> 00:29:00,155
+You also don't recuse yourself in terrorism cases,
+
+500
+00:29:00,447 --> 00:29:02,115
+even though your best friend is Michael Chertoff,
+
+501
+00:29:02,198 --> 00:29:03,575
+head of Homeland Security.
+
+502
+00:29:03,658 --> 00:29:06,035
+Seems to me the Supreme Court of the United States
+
+503
+00:29:06,119 --> 00:29:07,912
+should be made of sterner stuff. Am I right?
+
+504
+00:29:07,996 --> 00:29:09,581
+Justice Thomas, at least put down the magazine.
+
+505
+00:29:09,664 --> 00:29:11,332
+-Hey! -(gasps)
+
+506
+00:29:11,416 --> 00:29:14,127
+I really don't think you mean to come after us, counsel.
+
+507
+00:29:14,210 --> 00:29:15,295
+Oh, but I do.
+
+508
+00:29:15,628 --> 00:29:19,048
+In your short term as chief justice, this Court, with your narrow majority,
+
+509
+00:29:19,132 --> 00:29:21,217
+has turned back the clock on civil rights,
+
+510
+00:29:21,301 --> 00:29:23,386
+school segregation, equal protection,
+
+511
+00:29:23,470 --> 00:29:25,972
+free speech, abortion, campaign finance.
+
+512
+00:29:26,055 --> 00:29:28,641
+You've been overtly and shamelessly pro-business,
+
+513
+00:29:28,725 --> 00:29:32,145
+making it impossible for some plaintiffs to so much as sue corporations,
+
+514
+00:29:32,228 --> 00:29:33,855
+especially big oil and big tobacco.
+
+515
+00:29:33,938 --> 00:29:35,064
+Somebody's gotta go after you.
+
+516
+00:29:35,482 --> 00:29:39,319
+ExxonMobil made over $40 billion in 2007.
+
+517
+00:29:39,402 --> 00:29:40,904
+Forty billion.
+
+518
+00:29:40,987 --> 00:29:43,782
+And yet 19 years after the Valdez oil spill,
+
+519
+00:29:43,865 --> 00:29:46,451
+plaintiffs are still waiting to be fully compensated.
+
+520
+00:29:46,534 --> 00:29:49,662
+Justice Scalia, you want to overturn the verdict altogether,
+
+521
+00:29:49,746 --> 00:29:51,790
+because it's not the company's fault that the ship's captain got drunk?
+
+522
+00:29:51,873 --> 00:29:53,541
+But he was a drunk, and they knew it.
+
+523
+00:29:53,625 --> 00:29:57,337
+Perhaps not the best choice to pilot 53 million gallons of crude oil
+
+524
+00:29:57,420 --> 00:29:58,755
+through an environmentally sensitive area.
+
+525
+00:29:58,838 --> 00:30:00,548
+You are getting so far off point.
+
+526
+00:30:00,632 --> 00:30:02,342
+My point is, who are you people?
+
+527
+00:30:02,675 --> 00:30:05,553
+You've transformed this Court from being a governmental branch
+
+528
+00:30:05,637 --> 00:30:07,680
+devoted to civil rights and liberties
+
+529
+00:30:07,764 --> 00:30:10,767
+into a protector of discrimination, a guardian of government,
+
+530
+00:30:10,850 --> 00:30:13,311
+a slave to moneyed interest and big business.
+
+531
+00:30:13,394 --> 00:30:16,356
+And today, hallelujah, you seek to kill a mentally disabled man.
+
+532
+00:30:16,439 --> 00:30:17,732
+I'm curious, as a group,
+
+533
+00:30:17,816 --> 00:30:19,943
+how many executions have you all actually witnessed?
+
+534
+00:30:22,111 --> 00:30:23,154
+I'm sorry. That's...
+
+535
+00:30:26,407 --> 00:30:27,242
+That's unfair.
+
+536
+00:30:33,456 --> 00:30:34,666
+I've seen five.
+
+537
+00:30:36,042 --> 00:30:38,670
+And it is the most inhumane,
+
+538
+00:30:39,379 --> 00:30:42,382
+cruel and unusual hypocrisy
+
+539
+00:30:42,465 --> 00:30:44,676
+of a system that promises to be just.
+
+540
+00:30:44,759 --> 00:30:47,011
+I'll ask you to leave your personal politics out of this.
+
+541
+00:30:47,095 --> 00:30:48,805
+And I'd ask you to do exactly the same!
+
+542
+00:30:49,264 --> 00:30:52,141
+The Supreme Court was intended to be free
+
+543
+00:30:52,225 --> 00:30:53,643
+and unadulterated by politics.
+
+544
+00:30:53,726 --> 00:30:55,436
+It is now dominated by it.
+
+545
+00:30:55,520 --> 00:30:58,481
+You're handpicked by presidents with ideological agendas,
+
+546
+00:30:58,565 --> 00:31:03,236
+and of the two dozen 5-4 decisions in your 2006-2007 term,
+
+547
+00:31:03,319 --> 00:31:05,780
+19 broke straight across ideological lines.
+
+548
+00:31:05,864 --> 00:31:07,198
+That's politics.
+
+549
+00:31:07,282 --> 00:31:10,702
+And while you claim to be against judicial activism, you rewrote--
+
+550
+00:31:10,785 --> 00:31:11,870
+Uh, check that.
+
+551
+00:31:11,953 --> 00:31:15,039
+Invented new law to decide a presidential election, for God's sake.
+
+552
+00:31:15,123 --> 00:31:16,124
+If that's the way it's gonna be,
+
+553
+00:31:16,207 --> 00:31:18,418
+then at least have the decency to put your names on ballots.
+
+554
+00:31:18,501 --> 00:31:19,836
+like the rest of the politicians,
+
+555
+00:31:19,919 --> 00:31:21,170
+so that we, the people, get a voice!
+
+556
+00:31:21,254 --> 00:31:24,799
+Mr. Shore! You have said quite enough.
+
+557
+00:31:25,508 --> 00:31:28,845
+Now, you might consider using what little time you have remaining
+
+558
+00:31:28,928 --> 00:31:32,599
+to represent your client instead of your own left-wing agenda.
+
+559
+00:31:33,349 --> 00:31:34,183
+Yes.
+
+560
+00:31:40,398 --> 00:31:45,737
+I absolutely cannot stand up here and ask anybody
+
+561
+00:31:45,820 --> 00:31:47,572
+to excuse the rape of a child.
+
+562
+00:31:48,072 --> 00:31:49,198
+If it were my child,
+
+563
+00:31:49,282 --> 00:31:51,409
+I'd want to shoot the son of a bitch in front of the courthouse.
+
+564
+00:31:52,368 --> 00:31:54,495
+But the more evolved response
+
+565
+00:31:54,579 --> 00:31:57,332
+would be to take into account all the circumstances.
+
+566
+00:31:57,415 --> 00:31:59,792
+And to deliberate and decide
+
+567
+00:31:59,876 --> 00:32:02,545
+whether Leonard Serra truly represents
+
+568
+00:32:02,629 --> 00:32:04,464
+the worst of the worst of humanity,
+
+569
+00:32:04,547 --> 00:32:06,257
+for whom we reserve the death penalty.
+
+570
+00:32:09,928 --> 00:32:15,224
+I've been... advised by my advisers not to talk about Leonard.
+
+571
+00:32:15,308 --> 00:32:16,434
+But I am going to talk about him,
+
+572
+00:32:16,517 --> 00:32:19,896
+because Leonard Serra is not in any way the worst.
+
+573
+00:32:19,979 --> 00:32:21,648
+Leonard is not a son of a bitch.
+
+574
+00:32:21,731 --> 00:32:24,525
+Emotionally, intellectually, he is a child.
+
+575
+00:32:25,652 --> 00:32:27,904
+Is this really the person to make an example of?
+
+576
+00:32:28,237 --> 00:32:31,532
+Of all the men Louisiana has prosecuted for child rape
+
+577
+00:32:31,616 --> 00:32:32,742
+since the passage of this law,
+
+578
+00:32:33,034 --> 00:32:34,702
+only Leonard has been sentenced to death.
+
+579
+00:32:34,786 --> 00:32:37,914
+Does it strike any of you as fair that the one guy singled out
+
+580
+00:32:37,997 --> 00:32:39,874
+is the one with an I.Q. of 70, really?
+
+581
+00:32:45,505 --> 00:32:46,631
+Leonard Serra is Black.
+
+582
+00:32:48,549 --> 00:32:50,677
+In Louisiana, historically, it's been Blacks
+
+583
+00:32:50,760 --> 00:32:53,596
+that have been executed for rape in non-homicide cases.
+
+584
+00:32:54,138 --> 00:32:55,139
+In the last hundred years,
+
+585
+00:32:55,223 --> 00:32:58,643
+Louisiana has executed 29 men for rape. All were Black.
+
+586
+00:33:00,853 --> 00:33:04,190
+On the face of this building it reads, "Equal justice under law."
+
+587
+00:33:04,273 --> 00:33:05,608
+I would beg you to honor that.
+
+588
+00:33:09,320 --> 00:33:12,824
+And finally, I'd like to say, despite my tone,
+
+589
+00:33:14,659 --> 00:33:17,870
+I have always been, and still am in...
+
+590
+00:33:19,247 --> 00:33:23,251
+(sighs) enormous awe of this institution.
+
+591
+00:33:25,086 --> 00:33:28,506
+Elected officials represent the will of the American people.
+
+592
+00:33:28,589 --> 00:33:32,301
+But the Supreme Court has always reflected our soul and our...
+
+593
+00:33:33,636 --> 00:33:34,595
+conscience.
+
+594
+00:33:35,888 --> 00:33:37,015
+My conscience.
+
+595
+00:33:37,098 --> 00:33:40,351
+And I hope yours simply cannot reconcile
+
+596
+00:33:40,435 --> 00:33:42,353
+executing a mentally disabled man,
+
+597
+00:33:42,437 --> 00:33:44,272
+whether he was officially pronounced as such or not.
+
+598
+00:33:44,355 --> 00:33:45,481
+We have to be better than that,
+
+599
+00:33:47,734 --> 00:33:50,028
+even if Louisiana isn't.
+
+600
+00:33:53,197 --> 00:33:54,073
+You know, on the...
+
+601
+00:33:55,533 --> 00:33:59,620
+back of this building is that magnificent sculpture,
+
+602
+00:34:00,329 --> 00:34:04,125
+part of which symbolizes the concept of...
+
+603
+00:34:05,168 --> 00:34:07,712
+justice tempered by mercy.
+
+604
+00:34:08,254 --> 00:34:11,549
+If mercy truly lives within these walls,
+
+605
+00:34:11,632 --> 00:34:14,844
+within your hearts as justices, as people,
+
+606
+00:34:15,595 --> 00:34:18,848
+you cannot cause this man to be injected with chemicals
+
+607
+00:34:18,931 --> 00:34:20,141
+for the purpose of killing him
+
+608
+00:34:20,892 --> 00:34:23,102
+for a crime it's very possible he did not commit.
+
+609
+00:34:24,520 --> 00:34:27,774
+He asked me to tell you that, that he... (inhales sharply)
+
+610
+00:34:28,441 --> 00:34:29,275
+did not commit it.
+
+611
+00:34:29,859 --> 00:34:33,821
+He felt it was important that you... know that.
+
+612
+00:34:38,701 --> 00:34:40,620
+He also asked me to tell you...
+
+613
+00:34:43,122 --> 00:34:44,749
+he doesn't want to die.
+
+614
+00:35:27,375 --> 00:35:29,627
+(vehicle tires squeal)
+
+615
+00:35:29,710 --> 00:35:32,421
+How long before they rule? Do we have any idea?
+
+616
+00:35:32,505 --> 00:35:33,798
+Could be weeks, even months.
+
+617
+00:35:33,881 --> 00:35:35,133
+Do I have any chance?
+
+618
+00:35:35,216 --> 00:35:36,300
+-Well-- -I mean, with you.
+
+619
+00:35:37,510 --> 00:35:39,720
+Let's just say Lenny Serra's chances would be better than yours.
+
+620
+00:35:40,179 --> 00:35:41,013
+Tease.
+
+621
+00:35:41,764 --> 00:35:43,224
+Well, this is goodbye then.
+
+622
+00:35:43,516 --> 00:35:45,434
+Yes. Thank you.
+
+623
+00:35:47,562 --> 00:35:49,147
+Listen, I'm not a very sentimental person--
+
+624
+00:35:49,230 --> 00:35:50,940
+If you're gonna say anything mushy, direct it at me.
+
+625
+00:35:52,024 --> 00:35:53,317
+I'll direct it at him.
+
+626
+00:35:55,778 --> 00:35:58,906
+My father tried to discourage me from the practice of law,
+
+627
+00:35:58,990 --> 00:36:02,493
+suggesting that the profession was anything but noble.
+
+628
+00:36:04,912 --> 00:36:06,205
+Listening to you today...
+
+629
+00:36:11,335 --> 00:36:14,714
+Well, good-bye, Alan, and thank you.
+
+630
+00:36:20,386 --> 00:36:22,054
+-Carl. -Audrey.
+
+631
+00:36:35,818 --> 00:36:39,322
+Just to clarify, since you did all the arguing, should we lose,
+
+632
+00:36:39,405 --> 00:36:41,073
+this does not count on my record.
+
+633
+00:36:41,157 --> 00:36:41,991
+Of course not, Denny.
+
+634
+00:36:42,074 --> 00:36:45,077
+I don't plan to end up 18-and-1, if you get my drift.
+
+635
+00:36:45,661 --> 00:36:46,495
+Alan.
+
+636
+00:36:48,080 --> 00:36:48,956
+Uh, one second?
+
+637
+00:36:52,251 --> 00:36:53,502
+For the record,
+
+638
+00:36:53,586 --> 00:36:57,882
+though some lawyers would've found your little performance heroic today,
+
+639
+00:36:57,965 --> 00:37:00,468
+and say, "Wow, you really are something,"
+
+640
+00:37:00,551 --> 00:37:03,221
+be aware it's not the policy of Crane, Poole & Schmidt
+
+641
+00:37:03,304 --> 00:37:08,184
+to attack, dismiss, disrespect the Supreme Court of the United States.
+
+642
+00:37:08,267 --> 00:37:11,562
+And should you ever have opportunity to revisit the Great Hall,
+
+643
+00:37:11,646 --> 00:37:13,898
+you will conduct yourself in a manner more commensurate
+
+644
+00:37:13,981 --> 00:37:16,025
+with the values and policies of this firm.
+
+645
+00:37:16,108 --> 00:37:18,361
+Notwithstanding, there are those who might think
+
+646
+00:37:19,904 --> 00:37:22,865
+you really are something.
+
+647
+00:37:27,203 --> 00:37:28,246
+Got it?
+
+648
+00:37:30,623 --> 00:37:31,624
+Got it.
+
+649
+00:37:43,177 --> 00:37:44,845
+-Hey, Jerry. -Hey.
+
+650
+00:37:47,014 --> 00:37:48,599
+-Talk to Dana? -I did.
+
+651
+00:37:49,308 --> 00:37:52,728
+We're done. Fini, terminare, kaputski.
+
+652
+00:37:53,562 --> 00:37:57,149
+I'm sorry to hear that, even though I'm sure it has to--
+
+653
+00:37:58,859 --> 00:38:00,069
+What is that?
+
+654
+00:38:01,279 --> 00:38:03,155
+That's Patty. We've reconnected.
+
+655
+00:38:04,615 --> 00:38:06,409
+You've r-reconnected with a doll?
+
+656
+00:38:06,993 --> 00:38:07,827
+Yes.
+
+657
+00:38:08,744 --> 00:38:09,954
+Jerry-- (clears throat)
+
+658
+00:38:11,914 --> 00:38:15,543
+Having a relationship with an inanimate friend
+
+659
+00:38:16,377 --> 00:38:18,379
+suggests certain willingness on your part
+
+660
+00:38:18,462 --> 00:38:22,133
+to forsake conventional expectations.
+
+661
+00:38:22,216 --> 00:38:23,843
+Might such an open-mindedness
+
+662
+00:38:23,926 --> 00:38:26,178
+occasion you to consider a relationship with Dana
+
+663
+00:38:26,262 --> 00:38:27,430
+if you two really love each other?
+
+664
+00:38:27,513 --> 00:38:30,141
+Go out with a call girl? Do I look that desperate?
+
+665
+00:38:30,224 --> 00:38:32,476
+You don't seem at all desperate enough to date a doll.
+
+666
+00:38:33,519 --> 00:38:35,855
+I'm not saying it wasn't right to end things with Dana.
+
+667
+00:38:35,938 --> 00:38:37,273
+But I am saying...
+
+668
+00:38:38,899 --> 00:38:40,943
+love is difficult to find.
+
+669
+00:38:42,653 --> 00:38:45,906
+It's very... difficult.
+
+670
+00:38:47,867 --> 00:38:49,493
+Perhaps you might take a day or two
+
+671
+00:38:49,577 --> 00:38:52,038
+before declaring it fini, terminare
+
+672
+00:38:52,121 --> 00:38:53,998
+and especially kaputski.
+
+673
+00:38:54,081 --> 00:38:56,083
+There's a certain finality to ending things in Polish.
+
+674
+00:38:56,167 --> 00:38:58,711
+I'm not gonna date a call girl, okay?
+
+675
+00:39:02,131 --> 00:39:02,965
+Okay.
+
+676
+00:39:05,176 --> 00:39:08,179
+-Well, good night then. -Good night.
+
+677
+00:39:28,616 --> 00:39:30,659
+I thought Scalia would rupture a blood vessel.
+
+678
+00:39:32,119 --> 00:39:33,162
+Did you see Alito?
+
+679
+00:39:33,245 --> 00:39:34,330
+He hasn't been so offended
+
+680
+00:39:34,413 --> 00:39:36,957
+since they let Blacks and girls into Princeton.
+
+681
+00:39:37,333 --> 00:39:39,835
+I didn't really mean to go on the attack. I just...
+
+682
+00:39:41,629 --> 00:39:43,214
+Did I at least make sense?
+
+683
+00:39:45,341 --> 00:39:47,009
+-Eh, not to me. -(sighs)
+
+684
+00:39:48,594 --> 00:39:50,262
+But I'll tell you this. I admire you.
+
+685
+00:39:51,597 --> 00:39:54,266
+To march into the Supreme Court
+
+686
+00:39:54,350 --> 00:39:56,185
+and fight for a principle you believe in.
+
+687
+00:39:56,268 --> 00:39:58,229
+Wow. (inhales sharply)
+
+688
+00:39:58,312 --> 00:40:01,982
+How many people have such a chance and actually seize it?
+
+689
+00:40:07,363 --> 00:40:08,280
+You made me proud.
+
+690
+00:40:12,451 --> 00:40:15,996
+My favorite part was when you got Clarence Thomas to talk.
+
+691
+00:40:16,080 --> 00:40:18,958
+-Wow! -(chuckles)
+
+692
+00:40:19,041 --> 00:40:21,127
+Huh. We got to see the White House.
+
+693
+00:40:21,210 --> 00:40:23,921
+Up close, as close as Ginsburg's mole.
+
+694
+00:40:25,256 --> 00:40:26,173
+Did you see her making eyes at me?
+
+695
+00:40:27,508 --> 00:40:29,093
+Mm, she was hot for me.
+
+696
+00:40:29,718 --> 00:40:30,636
+What woman isn't?
+
+697
+00:40:32,221 --> 00:40:33,347
+It's my curse.
+
+698
+00:40:34,014 --> 00:40:34,849
+Huh!
+
+699
+00:40:34,932 --> 00:40:37,184
+You know, I was thinking about what you said,
+
+700
+00:40:38,310 --> 00:40:39,311
+about mercy.
+
+701
+00:40:41,313 --> 00:40:44,400
+I sometimes wonder whether that'll be part of my legacy.
+
+702
+00:40:46,193 --> 00:40:49,530
+I mean, will someone stand up at my funeral and say,
+
+703
+00:40:49,613 --> 00:40:52,324
+"That man had mercy in his heart"?
+
+704
+00:40:52,867 --> 00:40:53,742
+I will.
+
+705
+00:41:00,958 --> 00:41:03,210
+(sighs) I hope they don't kill that kid.
+
+706
+00:41:03,294 --> 00:41:05,212
+I'm for capital punishment.
+
+707
+00:41:08,591 --> 00:41:09,967
+But I hope they don't kill him.
+
+708
+00:41:12,636 --> 00:41:13,471
+Yeah.
+
+709
+00:41:18,809 --> 00:41:22,104
+I read... somewhere,
+
+710
+00:41:22,980 --> 00:41:27,151
+"Make time to travel with a loved one to a special place."
+
+711
+00:41:27,610 --> 00:41:30,696
+You and I? First, Nimmo Bay.
+
+712
+00:41:31,530 --> 00:41:33,866
+(whispers) And now the Supreme Court.
+
+713
+00:41:35,534 --> 00:41:36,827
+Where to next?
+
+714
+00:41:38,746 --> 00:41:40,206
+I'll think of someplace.
+
+715
+00:41:43,918 --> 00:41:45,503
+'Cause we're not done, Alan.
+
+716
+00:41:47,463 --> 00:41:48,380
+No, we're not.
+
+717
+00:41:55,387 --> 00:41:56,514
+Not even close.
+
+718
+00:41:59,433 --> 00:42:02,019
+-ALAN: Maybe we can go to Wednesdays. -Next week?
+
+719
+00:42:03,312 --> 00:42:04,146
+Why not?
+
+720
+00:42:05,731 --> 00:42:08,692
+DENNY: Wednesdays. I like it.
+
+721
+00:42:15,783 --> 00:42:18,786
+(closing theme playing)
+
